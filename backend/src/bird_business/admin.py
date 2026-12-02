@@ -15,12 +15,14 @@ from bird_business.admin_session import (
     authorized_write,
     same_origin,
 )
+from bird_business.calendar_backgrounds import admin_router as calendar_router
 from bird_business.community import DB, decide_publication, decide_report, moderation_photo
 from bird_business.community_models import Decision
 from bird_business.community_store import one
 
 router = APIRouter(prefix="/admin", include_in_schema=False)
 router.include_router(data_router)
+router.include_router(calendar_router)
 ASSETS = Path(__file__).with_name("admin_web")
 STAFF = "web:admin"
 PAGE_SIZE = 12

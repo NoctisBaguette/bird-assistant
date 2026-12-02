@@ -15,6 +15,8 @@ from bird_business.community_geo import distance_km
 from bird_common.errors import ServiceError
 
 SCHEMA = """
+CREATE TABLE IF NOT EXISTS calendar_backgrounds(id TEXT PRIMARY KEY, metadata TEXT NOT NULL,
+ published INTEGER NOT NULL DEFAULT 0, digest TEXT NOT NULL, jpeg BLOB NOT NULL, updated TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS trip_requests(owner TEXT NOT NULL,created TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS trip_request_time ON trip_requests(created);
 CREATE TABLE IF NOT EXISTS trip_turns(owner TEXT NOT NULL, request TEXT NOT NULL, turn TEXT NOT NULL UNIQUE,

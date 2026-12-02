@@ -39,12 +39,13 @@ function signedIn(csrf) {
   }
 }
 
-async function api(path, body) {
+async function api(path, body, method = "POST") {
   const options = {credentials:"same-origin",cache:"no-store"};
   if (body !== undefined) {
-    options.method = "POST";
-    options.headers = {"Content-Type":"application/json", "X-Review-CSRF":state.csrf};
-    options.body = JSON.stringify(body);
+    options.method = method;
+    options.headers = {"X-Review-CSRF":state.csrf};
+    if (body instanceof FormData) options.body = body;
+    else { options.headers["Content-Type"] = "application/json"; options.body = JSON.stringify(body); }
   }
   const response = await fetch("/admin/" + path, options);
   const result = await response.json();
@@ -150,6 +151,7 @@ async function refresh() {
   const tab = state.tab;
   prepareView();
   try {
+    if (state.view === "calendar") { await refreshCalendar(version); return; }
     if (state.view !== "review") {
       await refreshDirectory(version);
       return;

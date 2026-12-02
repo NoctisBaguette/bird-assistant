@@ -1,6 +1,6 @@
 "use strict";
 
-const directoryViews = {overview:"数据总览", users:"用户目录", groups:"群聊", publications:"发布记录", review:"社区审核"};
+const directoryViews = {calendar:"日历影像", overview:"数据总览", users:"用户目录", groups:"群聊", publications:"发布记录", review:"社区审核"};
 const hints = {users:"昵称、账号或用户编号", groups:"群名称或群编号", publications:"标题或发布编号"};
 const visibility = {public:"公开", friends:"好友", private:"仅自己", everyone:"所有人"};
 
@@ -147,3 +147,44 @@ document.getElementById("search").addEventListener("submit",event=>{
   notice("");
   void refresh();
 });
+
+
+function calendarForm(item) {
+  const form = element("form", "", "calendar-form");
+  const fields = [["title","影像标题",60],["caption","画面说明（保留真实拍摄时间）",160],["credit","摄影者 / 来源署名",160],["source","来源页面 HTTPS 链接",500],["license","许可名称或授权范围",240],["months","适用月份：如 1,2,12；留空全年",35]];
+  for (const [name,title,limit] of fields) {
+    const label = element("label",title), input = element("input");
+    input.name = name; input.maxLength = limit; input.value = name === "months" ? (item?.months || []).join(",") : item?.[name] || "";
+    input.required = !["caption","months"].includes(name);
+    if (name === "source") input.type = "url";
+    label.append(input); form.append(label);
+  }
+  if (!item) {
+    const label=element("label","照片 · JPEG / PNG / WebP，最多 8 MiB"),file=element("input");
+    file.type="file";file.name="photo";file.accept="image/jpeg,image/png,image/webp";file.required=true;label.append(file);form.append(label);
+  }
+  const publishLabel=element("label","向小程序发布"),checkbox=element("input");checkbox.type="checkbox";checkbox.name="published";checkbox.checked=!!item?.published;publishLabel.append(checkbox);form.append(publishLabel);
+  const submit=element("button",item?"保存影像资料":"上传影像","primary");submit.type="submit";form.append(submit);
+  form.addEventListener("submit",async event=>{
+    event.preventDefault();submit.disabled=true;notice("");
+    try {
+      const metadata=Object.fromEntries(fields.map(([name])=>[name,form.elements[name].value.trim()]));
+      const monthText=metadata.months; metadata.months=monthText?monthText.split(/[,，\s]+/).map(Number):[];metadata.published=checkbox.checked;
+      if (metadata.months.some(value=>!Number.isInteger(value)||value<1||value>12)) throw new Error("适用月份请填写 1–12，用逗号分隔。");
+      if (item) await api("calendar-backgrounds/"+encodeURIComponent(item.id),metadata);
+      else {const file=form.elements.photo.files[0];if(!file||file.size>8*1024*1024)throw new Error("请选择不超过 8 MiB 的照片。");const body=new FormData();body.append("metadata",JSON.stringify(metadata));body.append("file",file);await api("calendar-backgrounds",body);}
+      await refresh();notice("影像库已保存，小程序将在下次更新影像库时读取。");
+    } catch(error){notice(error.message);} finally {submit.disabled=false;}
+  });return form;
+}
+async function refreshCalendar(version) {
+  const result=await api("calendar-backgrounds");if(version!==state.version)return;
+  const create=element("details");create.append(element("summary","＋ 添加日历影像"),calendarForm());
+  const nodes=result.items.map(item=>{
+    const card=element("article"),image=element("img");image.src=item.image;image.alt=item.title;image.loading="lazy";image.className="calendar-preview";
+    const details=element("details");details.append(element("summary",item.published?"已发布 · 编辑 / 下架":"未发布 · 编辑 / 发布"),calendarForm(item));
+    const remove=button("移除影像",async()=>{if(!confirm("确定移除此日历影像？小程序可改用其他影像。"))return;remove.disabled=true;try{await api("calendar-backgrounds/"+encodeURIComponent(item.id),{},"DELETE");await refresh();}catch(error){notice(error.message);remove.disabled=false;}},"danger");
+    card.append(element("h3",item.title),image,element("p",item.credit,"meta"),details,remove);return card;
+  });
+  get("list").replaceChildren(element("p","仅上传已取得小程序展示与缩放裁切许可的照片。此图库不读取用户观察原图；最多 60 张。","meta"),create,...nodes);
+}
