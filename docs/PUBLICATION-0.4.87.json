@@ -1,0 +1,1149 @@
+{
+  "version": "0.4.87",
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "status": "source-published-and-verified",
+  "private": {
+    "repository": "NoctisBaguette/bird-assistant-miniprogram",
+    "commit": "e13fe8e29e7322dab51f940da97d54521fa471ed",
+    "tree": "b8d149325c6058dca6ef9cf03676023e0c72a192",
+    "parent": "be942eefa2937e8795c5b9d97d5937b86ad54604",
+    "candidate": "fix/render-quality-investigation",
+    "frozen": "release/experience-0.4.87-20261207"
+  },
+  "team": {
+    "repository": "NoctisBaguette/bird-assistant",
+    "commit": "9b0935a9828a82306238365357a6665aaf89da35",
+    "tree": "5ef9a1fa1045e88a69d3a944ec34f79e001850ae",
+    "parent": "db194e298776db5d06c24d8f2cc6f0f7dcaebbb2",
+    "carrier": "fix/client-delivery-0.4.82-20261207",
+    "alias": "fix/client-delivery-0.4.87-20261207",
+    "upstreamMain": "f41a9bc76b5d2fbc14f61d9b94304dcad12d6f29",
+    "pr": "https://github.com/bird-assistant/bird-assistant/pull/57",
+    "prState": "open; approval required; not merged",
+    "titleAndChineseHandoffVerified": true
+  },
+  "verification": {
+    "version": "0.4.87",
+    "date": "2026-12-07",
+    "timezone": "Asia/Shanghai",
+    "clients": {
+      "private": 1470,
+      "team": 1472,
+      "failures": 0,
+      "skipped": 0,
+      "newBehaviorTests": 22
+    },
+    "nativeCompiler": {
+      "private": {
+        "WXML": 78,
+        "WXSS": 88
+      },
+      "team": {
+        "WXML": 70,
+        "WXSS": 80
+      }
+    },
+    "visual": {
+      "private": {
+        "states": 30,
+        "themes": 2,
+        "profiles": 9,
+        "cases": 540,
+        "flags": 0,
+        "basis": "actual-source projection; not native rendering"
+      },
+      "team": {
+        "states": 30,
+        "themes": 2,
+        "profiles": 9,
+        "cases": 540,
+        "flags": 0,
+        "basis": "actual-source projection; not native rendering"
+      }
+    },
+    "art": {
+      "existingPNGs": 24,
+      "decodedPixelsAlphaDimensionsMetadataUnchanged": true,
+      "bytesSavedPerVariant": 8540,
+      "newTransparentSprites": 2,
+      "nativeCacheBytesVerified": true
+    },
+    "inventory": {
+      "private": {
+        "routes": 45,
+        "packages": [
+          {
+            "name": "main",
+            "rawBytes": 2083699
+          },
+          {
+            "name": "field",
+            "rawBytes": 2072172
+          },
+          {
+            "name": "typography",
+            "rawBytes": 1705826
+          },
+          {
+            "name": "typography-hand",
+            "rawBytes": 1767061
+          },
+          {
+            "name": "typography-brush",
+            "rawBytes": 1950977
+          },
+          {
+            "name": "journal",
+            "rawBytes": 796082
+          },
+          {
+            "name": "paper-art-a",
+            "rawBytes": 1233977
+          },
+          {
+            "name": "paper-art-b",
+            "rawBytes": 1534258
+          },
+          {
+            "name": "paper-art-c",
+            "rawBytes": 1229046
+          },
+          {
+            "name": "typography-running",
+            "rawBytes": 1413952
+          },
+          {
+            "name": "typography-cursive",
+            "rawBytes": 1443166
+          },
+          {
+            "name": "calendar-art",
+            "rawBytes": 762681
+          },
+          {
+            "name": "travel",
+            "rawBytes": 356141
+          },
+          {
+            "name": "encounter",
+            "rawBytes": 79008
+          },
+          {
+            "name": "personal",
+            "rawBytes": 124827
+          }
+        ]
+      },
+      "team": {
+        "routes": 37,
+        "packages": [
+          {
+            "name": "main",
+            "rawBytes": 2094470
+          },
+          {
+            "name": "field",
+            "rawBytes": 2072172
+          },
+          {
+            "name": "journal",
+            "rawBytes": 795728
+          },
+          {
+            "name": "calendar-art",
+            "rawBytes": 762681
+          },
+          {
+            "name": "travel",
+            "rawBytes": 356141
+          },
+          {
+            "name": "encounter",
+            "rawBytes": 79008
+          },
+          {
+            "name": "personal",
+            "rawBytes": 124827
+          }
+        ]
+      }
+    },
+    "packageGate": 2097152,
+    "rawInventoryIsNativeUploadSize": false,
+    "backendRuntime": "unchanged from .86; previous 901 passed/57 skipped/87.97%; current .87 CI recorded only in canonical publication receipt",
+    "retainedContracts": {
+      "syncHTTP": 53,
+      "mediaHTTP": 68,
+      "encounterHTTP": 19,
+      "controlledEvaluationCases": 14,
+      "realProviderAccuracy": "not measured"
+    },
+    "localPython": "3.12",
+    "lockedCIPython": "3.14.4",
+    "nativeAcceptance": "pending",
+    "hosting": "not activated",
+    "merged": false,
+    "experienceUpload": "not performed",
+    "localAcceptanceRequested": false,
+    "nextBatch": "F combined whole-app checkpoint; then measured fixes and real hosting/provider receipts",
+    "findings": "R813–R830",
+    "nextFinding": "R831",
+    "currentHeadCI": {
+      "allThreeJobsPassed": true,
+      "event": "pull_request",
+      "repository": "bird-assistant/bird-assistant",
+      "sourceCommit": "9b0935a9828a82306238365357a6665aaf89da35",
+      "upstreamMain": "f41a9bc76b5d2fbc14f61d9b94304dcad12d6f29",
+      "checkoutCommit": "5d72306f782c4289c7b12ceefc6f3ec938ffa62f",
+      "checkoutTree": "5ef9a1fa1045e88a69d3a944ec34f79e001850ae",
+      "sourceAndMergeTreesIdentical": true,
+      "allThreeCheckoutLogsVerified": true,
+      "runs": [
+        {
+          "id": 47828278137,
+          "name": "native-client-ci",
+          "conclusion": "success",
+          "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/47828278137"
+        },
+        {
+          "id": 47828277992,
+          "name": "vision-backend-ci",
+          "conclusion": "success",
+          "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/47828277992"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 146660153903,
+          "name": "client verify",
+          "run": 47828278137,
+          "status": "success",
+          "tests": 1472,
+          "WXML": 70,
+          "WXSS": 80,
+          "cloudVerification": "passed"
+        },
+        {
+          "id": 146660154456,
+          "name": "backend, real HTTP, art verification",
+          "run": 47828277992,
+          "status": "success",
+          "tests": 901,
+          "skipped": 57,
+          "coverage": 87.97,
+          "strictDeprecations": "passed",
+          "ruff": "passed",
+          "artwork": "passed",
+          "syncHTTP": 53,
+          "mediaHTTP": 68,
+          "encounterHTTP": 19,
+          "failedHTTP": 0,
+          "decisionPolicyCases": 14,
+          "realProviderAccuracy": "not measured",
+          "startupAndCPURefusal": "passed"
+        },
+        {
+          "id": 146660154093,
+          "name": "real CPU dependency compatibility",
+          "run": 47828277992,
+          "status": "success",
+          "tests": 94,
+          "torch": "2.10.0+cpu",
+          "torchvision": "0.25.0+cpu",
+          "NMSAndByteTrack": "passed"
+        }
+      ]
+    }
+  },
+  "sourceReadback": {
+    "private": {
+      "paths": 73,
+      "shaModeMismatches": 0,
+      "unscopedChanges": 0
+    },
+    "team": {
+      "paths": 70,
+      "shaModeMismatches": 0,
+      "unscopedChanges": 0
+    }
+  },
+  "scope": {
+    "private": [
+      {
+        "path": "README.md",
+        "sha": "4519ec128d318924d0df39f94766d32385e214d0",
+        "mode": "100644",
+        "bytes": 1562
+      },
+      {
+        "path": "docs/DELIVERY-0.4.87.md",
+        "sha": "28641eef90f5d67733f943d83d35848695f1325d",
+        "mode": "100644",
+        "bytes": 6715
+      },
+      {
+        "path": "docs/DELIVERY-48H-20261207.md",
+        "sha": "4a51736b8180d6cfb099b67358e13fd3a62e1989",
+        "mode": "100644",
+        "bytes": 4879
+      },
+      {
+        "path": "docs/IMPLEMENTATION-0.4.87.md",
+        "sha": "199532d964c4466b7fdcbf94de81cc0a3dee12ab",
+        "mode": "100644",
+        "bytes": 1978
+      },
+      {
+        "path": "docs/NEXT-STEPS.md",
+        "sha": "ec37d36d3d5012c2871d262eae66e616e198e0e3",
+        "mode": "100644",
+        "bytes": 16848
+      },
+      {
+        "path": "docs/RECOVERY-0.4.87.md",
+        "sha": "d70b7fe358013f23217a65197660e55877d9985c",
+        "mode": "100644",
+        "bytes": 1436
+      },
+      {
+        "path": "docs/REMAINING-WORK.md",
+        "sha": "b9832a42a83069e25c6ea1a7de43b61a236b37ce",
+        "mode": "100644",
+        "bytes": 21064
+      },
+      {
+        "path": "docs/RESUME-HERE.md",
+        "sha": "6bb0596590171e27a809f4e0868643ca19c08bb2",
+        "mode": "100644",
+        "bytes": 1403
+      },
+      {
+        "path": "docs/VERIFICATION-0.4.87.json",
+        "sha": "d702d788bd60df644514861db3b07248042fd450",
+        "mode": "100644",
+        "bytes": 3662
+      },
+      {
+        "path": "docs/VISUAL-INTERACTION-REVIEW-0.4.87.md",
+        "sha": "a7599effb4128948cb6400a0ed7cb5844dcc3bb0",
+        "mode": "100644",
+        "bytes": 1471
+      },
+      {
+        "path": "docs/WORK-STATE.json",
+        "sha": "51be4f6603cfa21040489e3b65eafa213aa951e1",
+        "mode": "100644",
+        "bytes": 6552
+      },
+      {
+        "path": "docs/design/appearance-0.4.87/artwork.json",
+        "sha": "35f1079ff6cc4e48e4212de95f0bbbf222309614",
+        "mode": "100644",
+        "bytes": 2016
+      },
+      {
+        "path": "docs/design/appearance-0.4.87/lossless-png.json",
+        "sha": "06194871f31a908bc80f08890de0a7317b9c27dd",
+        "mode": "100644",
+        "bytes": 10377
+      },
+      {
+        "path": "docs/design/delivery-0.4.87/README.md",
+        "sha": "58492fe5a70a36b437ef80d39d1577ca337776ae",
+        "mode": "100644",
+        "bytes": 1127
+      },
+      {
+        "path": "docs/design/delivery-0.4.87/review-results.json",
+        "sha": "2187fc03b970690e56545f101d1240eb470eaf7e",
+        "mode": "100644",
+        "bytes": 152543
+      },
+      {
+        "path": "docs/design/delivery-0.4.87/source-review.jpg",
+        "sha": "6ab0c6ab2166d3f4e1bc39cfd05ef4daadee1f76",
+        "mode": "100644",
+        "bytes": 366571
+      },
+      {
+        "path": "docs/en/NEXT-STEPS.md",
+        "sha": "ec37d36d3d5012c2871d262eae66e616e198e0e3",
+        "mode": "100644",
+        "bytes": 16848
+      },
+      {
+        "path": "docs/history/NEXT-STEPS-0.4.86.md",
+        "sha": "b03526c94677c22914e8555597484ace7dea7c13",
+        "mode": "100644",
+        "bytes": 19042
+      },
+      {
+        "path": "miniprogram/app.json",
+        "sha": "f3940947fe8861f84d31be65e1d8a3faf70f2196",
+        "mode": "100644",
+        "bytes": 4189
+      },
+      {
+        "path": "miniprogram/assets/decorations/blossom.png",
+        "sha": "560070a11f8473fe231dad25f1dc046686f53ef5",
+        "mode": "100644",
+        "bytes": 10812
+      },
+      {
+        "path": "miniprogram/assets/decorations/branch.png",
+        "sha": "fbba42339df3d62ee0c3e5c03924c10ebba10cd4",
+        "mode": "100644",
+        "bytes": 12098
+      },
+      {
+        "path": "miniprogram/assets/decorations/butterfly.png",
+        "sha": "4ce65f58905e613f90387372edcdfe4631d61cbd",
+        "mode": "100644",
+        "bytes": 11575
+      },
+      {
+        "path": "miniprogram/assets/decorations/cloudlet.png",
+        "sha": "597491dda881dba80a95f4742f7c98e436dfda51",
+        "mode": "100644",
+        "bytes": 6957
+      },
+      {
+        "path": "miniprogram/assets/decorations/compass.png",
+        "sha": "2b15234a9f2808bdf31c741a74d8c94eac428d02",
+        "mode": "100644",
+        "bytes": 9572
+      },
+      {
+        "path": "miniprogram/assets/decorations/flower.png",
+        "sha": "d715d840879765fca9f97f6f9776beb063a8af8a",
+        "mode": "100644",
+        "bytes": 10542
+      },
+      {
+        "path": "miniprogram/assets/decorations/frame.png",
+        "sha": "426bd0b168ba8d78dbac36c2a28607c9d3d03e3a",
+        "mode": "100644",
+        "bytes": 2244
+      },
+      {
+        "path": "miniprogram/assets/decorations/ginkgo.png",
+        "sha": "edae03d9f203a85240f29aa3cfd8dbea3224a06a",
+        "mode": "100644",
+        "bytes": 12228
+      },
+      {
+        "path": "miniprogram/assets/decorations/moon.png",
+        "sha": "adda88b6758cf7b4213bc2a4521f51766cb90036",
+        "mode": "100644",
+        "bytes": 8562
+      },
+      {
+        "path": "miniprogram/assets/decorations/postmark.png",
+        "sha": "c5c5f08f4932afd07690538a0f5695f29d7cdf6e",
+        "mode": "100644",
+        "bytes": 13161
+      },
+      {
+        "path": "miniprogram/assets/decorations/stamp.png",
+        "sha": "bf4019cd9263b8e4a6e74761bf0166af7b1fc340",
+        "mode": "100644",
+        "bytes": 12137
+      },
+      {
+        "path": "miniprogram/assets/decorations/star.png",
+        "sha": "79721c7f13945784f70dc595ba6776141b13489b",
+        "mode": "100644",
+        "bytes": 6263
+      },
+      {
+        "path": "miniprogram/assets/decorations/sun.png",
+        "sha": "2a55b3dc4d176308676584861050c1ff13d243b5",
+        "mode": "100644",
+        "bytes": 6100
+      },
+      {
+        "path": "miniprogram/assets/icons/collection-filled.png",
+        "sha": "e65ecc9f099145778623729b3f31c6ab9824e1af",
+        "mode": "100644",
+        "bytes": 507
+      },
+      {
+        "path": "miniprogram/assets/icons/heart-filled.png",
+        "sha": "2b6650c7cf0fccb6e79963e6cc2f611bcbf00d51",
+        "mode": "100644",
+        "bytes": 1917
+      },
+      {
+        "path": "miniprogram/assets/icons/map-bookmark-badge.png",
+        "sha": "1cb7969941cf722d355bc9b4371a60afd97c2f9a",
+        "mode": "100644",
+        "bytes": 2239
+      },
+      {
+        "path": "miniprogram/assets/icons/map-bookmark-gold.png",
+        "sha": "059a636c5d4bde0c6f29b19d4a29030662c8f321",
+        "mode": "100644",
+        "bytes": 1900
+      },
+      {
+        "path": "miniprogram/assets/icons/map-bookmark.png",
+        "sha": "dfd78284c1cd091fdbf989a687ed237017f53cab",
+        "mode": "100644",
+        "bytes": 2004
+      },
+      {
+        "path": "miniprogram/assets/icons/pen.png",
+        "sha": "bc2acef58b138f76158e47f0fc95e9a5690fecd6",
+        "mode": "100644",
+        "bytes": 2754
+      },
+      {
+        "path": "miniprogram/assets/icons/share.png",
+        "sha": "ff72ce9b06e2188742e1636e0f201285e575bad4",
+        "mode": "100644",
+        "bytes": 1159
+      },
+      {
+        "path": "miniprogram/assets/papers/dots.png",
+        "sha": "b29655cf1cc9d0efb89130091dd4745b6e9bbb48",
+        "mode": "100644",
+        "bytes": 377
+      },
+      {
+        "path": "miniprogram/assets/papers/parchment.png",
+        "sha": "9be2f42769fe051b5685e973b9869d9fe3552e81",
+        "mode": "100644",
+        "bytes": 25312
+      },
+      {
+        "path": "miniprogram/assets/papers/ruled.png",
+        "sha": "e67c9eb39f8f056215ca5e1e1c7dfe5fce209ac1",
+        "mode": "100644",
+        "bytes": 1243
+      },
+      {
+        "path": "miniprogram/assets/sharing-cloud.png",
+        "sha": "649a57559883c04458572ea1cdff2a72b6213a37",
+        "mode": "100644",
+        "bytes": 12213
+      },
+      {
+        "path": "miniprogram/components/field-overlay/index.ts",
+        "sha": "91caeed75d543fe3c3c202c5cd1ccfb54e0fc3e0",
+        "mode": "100644",
+        "bytes": 11251
+      },
+      {
+        "path": "miniprogram/components/field-overlay/index.wxml",
+        "sha": "a996530de5b30eb62d484c6fa8ef132f2fdfea30",
+        "mode": "100644",
+        "bytes": 7278
+      },
+      {
+        "path": "miniprogram/components/field-overlay/index.wxss",
+        "sha": "977defc0d8a7f54007d62777be79ecbce7f3ec74",
+        "mode": "100644",
+        "bytes": 8871
+      },
+      {
+        "path": "miniprogram/field/notes/index.ts",
+        "sha": "cd8ed07a49baf2a5a07b8c46ff2dca9c5e276d62",
+        "mode": "100644",
+        "bytes": 18631
+      },
+      {
+        "path": "miniprogram/field/notes/index.wxml",
+        "sha": "b04a3dad3ac841e65633a13cc2deb336d0b453c3",
+        "mode": "100644",
+        "bytes": 11205
+      },
+      {
+        "path": "miniprogram/field/notes/index.wxss",
+        "sha": "02edb111052c2b673fee377e09226aa6920df210",
+        "mode": "100644",
+        "bytes": 14663
+      },
+      {
+        "path": "miniprogram/field/services/usage-guide.ts",
+        "sha": "3bdb810364a1e842464b51632c8005f34d7632a9",
+        "mode": "100644",
+        "bytes": 26623
+      },
+      {
+        "path": "miniprogram/pages/profile/index.ts",
+        "sha": "8a23975784c5b782c418d6e2cb02aff30efb5ece",
+        "mode": "100644",
+        "bytes": 42411
+      },
+      {
+        "path": "miniprogram/pages/profile/index.wxml",
+        "sha": "3609bf2b5ec68cacfae66579b5a905b3aea4c5da",
+        "mode": "100644",
+        "bytes": 31789
+      },
+      {
+        "path": "miniprogram/pages/profile/index.wxss",
+        "sha": "d59551ad1c4a0d9654d5607c19962cee614c502c",
+        "mode": "100644",
+        "bytes": 60870
+      },
+      {
+        "path": "miniprogram/personal/appearance/index.json",
+        "sha": "73286f17b9459a8a582e89758ef08f3e4ad43b13",
+        "mode": "100644",
+        "bytes": 133
+      },
+      {
+        "path": "miniprogram/personal/appearance/index.ts",
+        "sha": "e9def0c99ef204943397328871e6d78ca5cfd0db",
+        "mode": "100644",
+        "bytes": 10799
+      },
+      {
+        "path": "miniprogram/personal/appearance/index.wxml",
+        "sha": "8f2e37ba72fcd541553b8c7e430d5a9424ef6f46",
+        "mode": "100644",
+        "bytes": 7229
+      },
+      {
+        "path": "miniprogram/personal/appearance/index.wxss",
+        "sha": "98562af4de24524a47715589fbf102f5fedc5797",
+        "mode": "100644",
+        "bytes": 4777
+      },
+      {
+        "path": "miniprogram/personal/assets/companion-data.ts",
+        "sha": "f9ffce1d1d294422091e8c96b22e1cb443812461",
+        "mode": "100644",
+        "bytes": 57290
+      },
+      {
+        "path": "miniprogram/personal/assets/kingfisher.png",
+        "sha": "6d5ac6c108dad13e724c038bba268c35a604ef05",
+        "mode": "100644",
+        "bytes": 24283
+      },
+      {
+        "path": "miniprogram/personal/assets/longtail.png",
+        "sha": "469e26b1516f94ba271345430bc60ebfa9040db4",
+        "mode": "100644",
+        "bytes": 18563
+      },
+      {
+        "path": "miniprogram/personal/ready.ts",
+        "sha": "6f3fc64f613d776f5b0cf77db3a21f3780979bb0",
+        "mode": "100644",
+        "bytes": 1753
+      },
+      {
+        "path": "miniprogram/services/appearance.ts",
+        "sha": "6d36133f6a89274f19e6c5c9a877fa9aaac502da",
+        "mode": "100644",
+        "bytes": 3805
+      },
+      {
+        "path": "miniprogram/services/build.ts",
+        "sha": "74fc71c5db6caf058e80193ad852e2ee87915017",
+        "mode": "100644",
+        "bytes": 35
+      },
+      {
+        "path": "miniprogram/services/calendar-library.ts",
+        "sha": "d14344aec1b6a05e57ceb988b08a984955d57591",
+        "mode": "100644",
+        "bytes": 3237
+      },
+      {
+        "path": "miniprogram/services/floating-note.ts",
+        "sha": "5505f586dddf741e2db5245996b3993a77d76422",
+        "mode": "100644",
+        "bytes": 9957
+      },
+      {
+        "path": "package-lock.json",
+        "sha": "4877b27344be1e529e90f222d40631452b3d891f",
+        "mode": "100644",
+        "bytes": 5130
+      },
+      {
+        "path": "package.json",
+        "sha": "e99dec065261bf68f6c7b1f9ebd61e92588fd2ab",
+        "mode": "100644",
+        "bytes": 1107
+      },
+      {
+        "path": "scripts/delivery-0487-fixtures.mjs",
+        "sha": "7231d91c5474fdaf92499592bf38991e924cacee",
+        "mode": "100644",
+        "bytes": 4918
+      },
+      {
+        "path": "scripts/notes-companion-0459-fixtures.mjs",
+        "sha": "546185ba21734a35a9babced03e2547b0efb2216",
+        "mode": "100644",
+        "bytes": 3846
+      },
+      {
+        "path": "scripts/review-delivery-0487.mjs",
+        "sha": "f0a920d5886b1578abe2f77b501e78b3eae1f6ff",
+        "mode": "100644",
+        "bytes": 9033
+      },
+      {
+        "path": "scripts/review-phone-layouts.mjs",
+        "sha": "95ff438a185332d74058b1e896813363ab5c5c5c",
+        "mode": "100644",
+        "bytes": 150556
+      },
+      {
+        "path": "scripts/verify_appearance_art.py",
+        "sha": "c82ef92d79cf3a860baf2da1a4f86c5fe71563cf",
+        "mode": "100644",
+        "bytes": 2341
+      },
+      {
+        "path": "tests/appearance-0487.test.cjs",
+        "sha": "ca300dc52122ba115338412648a6c518bac4e83b",
+        "mode": "100644",
+        "bytes": 15698
+      }
+    ],
+    "team": [
+      {
+        "path": ".github/workflows/vision-backend-ci.yml",
+        "sha": "59b1230a5f416cbe6fd933096ccd867f160ddfd7",
+        "mode": "100644",
+        "bytes": 6890
+      },
+      {
+        "path": "README.md",
+        "sha": "0892b77d4c9b3e0b48cb032b084bcf88793ef816",
+        "mode": "100644",
+        "bytes": 5011
+      },
+      {
+        "path": "docs/client-delivery-0.4.87-20261207.md",
+        "sha": "38b0682698c1b1ce0e260b15ca1205a2c8d74e64",
+        "mode": "100644",
+        "bytes": 7402
+      },
+      {
+        "path": "miniprogram/README.md",
+        "sha": "ed44bbc7854cbd557433a2cdd4db61f048d0f8f2",
+        "mode": "100644",
+        "bytes": 13703
+      },
+      {
+        "path": "miniprogram/docs/IMPLEMENTATION-0.4.87.md",
+        "sha": "4b0ac2ab2f13ba21d18a56cfc64a30e4d2382730",
+        "mode": "100644",
+        "bytes": 1980
+      },
+      {
+        "path": "miniprogram/docs/NEXT-STEPS.md",
+        "sha": "e6e42f232fd9ee28e1337b6421c6829daeef58b4",
+        "mode": "100644",
+        "bytes": 7362
+      },
+      {
+        "path": "miniprogram/docs/RECOVERY-0.4.87.md",
+        "sha": "2b25a02e464ac3ac73a8116a8ca8ed969f3bb559",
+        "mode": "100644",
+        "bytes": 1070
+      },
+      {
+        "path": "miniprogram/docs/VERIFICATION-0.4.87.json",
+        "sha": "d702d788bd60df644514861db3b07248042fd450",
+        "mode": "100644",
+        "bytes": 3662
+      },
+      {
+        "path": "miniprogram/docs/VISUAL-INTERACTION-REVIEW-0.4.87.md",
+        "sha": "d69ee459584b1030dd555f0afd8b0fedf4983a45",
+        "mode": "100644",
+        "bytes": 1118
+      },
+      {
+        "path": "miniprogram/docs/design/appearance-0.4.87/artwork.json",
+        "sha": "35f1079ff6cc4e48e4212de95f0bbbf222309614",
+        "mode": "100644",
+        "bytes": 2016
+      },
+      {
+        "path": "miniprogram/docs/design/appearance-0.4.87/lossless-png.json",
+        "sha": "06194871f31a908bc80f08890de0a7317b9c27dd",
+        "mode": "100644",
+        "bytes": 10377
+      },
+      {
+        "path": "miniprogram/docs/design/delivery-0.4.87/README.md",
+        "sha": "14bef6dccc3bcca407cf2e47c13ab54ee705287c",
+        "mode": "100644",
+        "bytes": 950
+      },
+      {
+        "path": "miniprogram/docs/design/delivery-0.4.87/review-results.json",
+        "sha": "602ca0df27e7eadffe6757644e2876e03eeec26f",
+        "mode": "100644",
+        "bytes": 152543
+      },
+      {
+        "path": "miniprogram/docs/design/delivery-0.4.87/source-review.jpg",
+        "sha": "6ab0c6ab2166d3f4e1bc39cfd05ef4daadee1f76",
+        "mode": "100644",
+        "bytes": 366571
+      },
+      {
+        "path": "miniprogram/docs/history/NEXT-STEPS-0.4.86.md",
+        "sha": "bb20c347d4758028ac5a0005f2a0342f76756839",
+        "mode": "100644",
+        "bytes": 4068
+      },
+      {
+        "path": "miniprogram/miniprogram/app.json",
+        "sha": "718c0d61f917994357b02b2e8223003714867a81",
+        "mode": "100644",
+        "bytes": 3258
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/blossom.png",
+        "sha": "560070a11f8473fe231dad25f1dc046686f53ef5",
+        "mode": "100644",
+        "bytes": 10812
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/branch.png",
+        "sha": "fbba42339df3d62ee0c3e5c03924c10ebba10cd4",
+        "mode": "100644",
+        "bytes": 12098
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/butterfly.png",
+        "sha": "4ce65f58905e613f90387372edcdfe4631d61cbd",
+        "mode": "100644",
+        "bytes": 11575
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/cloudlet.png",
+        "sha": "597491dda881dba80a95f4742f7c98e436dfda51",
+        "mode": "100644",
+        "bytes": 6957
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/compass.png",
+        "sha": "2b15234a9f2808bdf31c741a74d8c94eac428d02",
+        "mode": "100644",
+        "bytes": 9572
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/flower.png",
+        "sha": "d715d840879765fca9f97f6f9776beb063a8af8a",
+        "mode": "100644",
+        "bytes": 10542
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/frame.png",
+        "sha": "426bd0b168ba8d78dbac36c2a28607c9d3d03e3a",
+        "mode": "100644",
+        "bytes": 2244
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/ginkgo.png",
+        "sha": "edae03d9f203a85240f29aa3cfd8dbea3224a06a",
+        "mode": "100644",
+        "bytes": 12228
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/moon.png",
+        "sha": "adda88b6758cf7b4213bc2a4521f51766cb90036",
+        "mode": "100644",
+        "bytes": 8562
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/postmark.png",
+        "sha": "c5c5f08f4932afd07690538a0f5695f29d7cdf6e",
+        "mode": "100644",
+        "bytes": 13161
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/stamp.png",
+        "sha": "bf4019cd9263b8e4a6e74761bf0166af7b1fc340",
+        "mode": "100644",
+        "bytes": 12137
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/star.png",
+        "sha": "79721c7f13945784f70dc595ba6776141b13489b",
+        "mode": "100644",
+        "bytes": 6263
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/decorations/sun.png",
+        "sha": "2a55b3dc4d176308676584861050c1ff13d243b5",
+        "mode": "100644",
+        "bytes": 6100
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/icons/collection-filled.png",
+        "sha": "e65ecc9f099145778623729b3f31c6ab9824e1af",
+        "mode": "100644",
+        "bytes": 507
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/icons/heart-filled.png",
+        "sha": "2b6650c7cf0fccb6e79963e6cc2f611bcbf00d51",
+        "mode": "100644",
+        "bytes": 1917
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/icons/map-bookmark-badge.png",
+        "sha": "1cb7969941cf722d355bc9b4371a60afd97c2f9a",
+        "mode": "100644",
+        "bytes": 2239
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/icons/map-bookmark-gold.png",
+        "sha": "059a636c5d4bde0c6f29b19d4a29030662c8f321",
+        "mode": "100644",
+        "bytes": 1900
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/icons/map-bookmark.png",
+        "sha": "dfd78284c1cd091fdbf989a687ed237017f53cab",
+        "mode": "100644",
+        "bytes": 2004
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/icons/pen.png",
+        "sha": "bc2acef58b138f76158e47f0fc95e9a5690fecd6",
+        "mode": "100644",
+        "bytes": 2754
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/icons/share.png",
+        "sha": "ff72ce9b06e2188742e1636e0f201285e575bad4",
+        "mode": "100644",
+        "bytes": 1159
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/papers/dots.png",
+        "sha": "b29655cf1cc9d0efb89130091dd4745b6e9bbb48",
+        "mode": "100644",
+        "bytes": 377
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/papers/parchment.png",
+        "sha": "9be2f42769fe051b5685e973b9869d9fe3552e81",
+        "mode": "100644",
+        "bytes": 25312
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/papers/ruled.png",
+        "sha": "e67c9eb39f8f056215ca5e1e1c7dfe5fce209ac1",
+        "mode": "100644",
+        "bytes": 1243
+      },
+      {
+        "path": "miniprogram/miniprogram/assets/sharing-cloud.png",
+        "sha": "649a57559883c04458572ea1cdff2a72b6213a37",
+        "mode": "100644",
+        "bytes": 12213
+      },
+      {
+        "path": "miniprogram/miniprogram/components/field-overlay/index.ts",
+        "sha": "91caeed75d543fe3c3c202c5cd1ccfb54e0fc3e0",
+        "mode": "100644",
+        "bytes": 11251
+      },
+      {
+        "path": "miniprogram/miniprogram/components/field-overlay/index.wxml",
+        "sha": "a996530de5b30eb62d484c6fa8ef132f2fdfea30",
+        "mode": "100644",
+        "bytes": 7278
+      },
+      {
+        "path": "miniprogram/miniprogram/components/field-overlay/index.wxss",
+        "sha": "977defc0d8a7f54007d62777be79ecbce7f3ec74",
+        "mode": "100644",
+        "bytes": 8871
+      },
+      {
+        "path": "miniprogram/miniprogram/field/notes/index.ts",
+        "sha": "cd8ed07a49baf2a5a07b8c46ff2dca9c5e276d62",
+        "mode": "100644",
+        "bytes": 18631
+      },
+      {
+        "path": "miniprogram/miniprogram/field/notes/index.wxml",
+        "sha": "b04a3dad3ac841e65633a13cc2deb336d0b453c3",
+        "mode": "100644",
+        "bytes": 11205
+      },
+      {
+        "path": "miniprogram/miniprogram/field/notes/index.wxss",
+        "sha": "02edb111052c2b673fee377e09226aa6920df210",
+        "mode": "100644",
+        "bytes": 14663
+      },
+      {
+        "path": "miniprogram/miniprogram/field/services/usage-guide.ts",
+        "sha": "3bdb810364a1e842464b51632c8005f34d7632a9",
+        "mode": "100644",
+        "bytes": 26623
+      },
+      {
+        "path": "miniprogram/miniprogram/pages/profile/index.ts",
+        "sha": "8a23975784c5b782c418d6e2cb02aff30efb5ece",
+        "mode": "100644",
+        "bytes": 42411
+      },
+      {
+        "path": "miniprogram/miniprogram/pages/profile/index.wxml",
+        "sha": "3609bf2b5ec68cacfae66579b5a905b3aea4c5da",
+        "mode": "100644",
+        "bytes": 31789
+      },
+      {
+        "path": "miniprogram/miniprogram/pages/profile/index.wxss",
+        "sha": "d59551ad1c4a0d9654d5607c19962cee614c502c",
+        "mode": "100644",
+        "bytes": 60870
+      },
+      {
+        "path": "miniprogram/miniprogram/personal/appearance/index.json",
+        "sha": "73286f17b9459a8a582e89758ef08f3e4ad43b13",
+        "mode": "100644",
+        "bytes": 133
+      },
+      {
+        "path": "miniprogram/miniprogram/personal/appearance/index.ts",
+        "sha": "e9def0c99ef204943397328871e6d78ca5cfd0db",
+        "mode": "100644",
+        "bytes": 10799
+      },
+      {
+        "path": "miniprogram/miniprogram/personal/appearance/index.wxml",
+        "sha": "8f2e37ba72fcd541553b8c7e430d5a9424ef6f46",
+        "mode": "100644",
+        "bytes": 7229
+      },
+      {
+        "path": "miniprogram/miniprogram/personal/appearance/index.wxss",
+        "sha": "98562af4de24524a47715589fbf102f5fedc5797",
+        "mode": "100644",
+        "bytes": 4777
+      },
+      {
+        "path": "miniprogram/miniprogram/personal/assets/companion-data.ts",
+        "sha": "f9ffce1d1d294422091e8c96b22e1cb443812461",
+        "mode": "100644",
+        "bytes": 57290
+      },
+      {
+        "path": "miniprogram/miniprogram/personal/assets/kingfisher.png",
+        "sha": "6d5ac6c108dad13e724c038bba268c35a604ef05",
+        "mode": "100644",
+        "bytes": 24283
+      },
+      {
+        "path": "miniprogram/miniprogram/personal/assets/longtail.png",
+        "sha": "469e26b1516f94ba271345430bc60ebfa9040db4",
+        "mode": "100644",
+        "bytes": 18563
+      },
+      {
+        "path": "miniprogram/miniprogram/personal/ready.ts",
+        "sha": "6f3fc64f613d776f5b0cf77db3a21f3780979bb0",
+        "mode": "100644",
+        "bytes": 1753
+      },
+      {
+        "path": "miniprogram/miniprogram/services/appearance.ts",
+        "sha": "6d36133f6a89274f19e6c5c9a877fa9aaac502da",
+        "mode": "100644",
+        "bytes": 3805
+      },
+      {
+        "path": "miniprogram/miniprogram/services/build.ts",
+        "sha": "74fc71c5db6caf058e80193ad852e2ee87915017",
+        "mode": "100644",
+        "bytes": 35
+      },
+      {
+        "path": "miniprogram/miniprogram/services/calendar-library.ts",
+        "sha": "d14344aec1b6a05e57ceb988b08a984955d57591",
+        "mode": "100644",
+        "bytes": 3237
+      },
+      {
+        "path": "miniprogram/miniprogram/services/floating-note.ts",
+        "sha": "5505f586dddf741e2db5245996b3993a77d76422",
+        "mode": "100644",
+        "bytes": 9957
+      },
+      {
+        "path": "miniprogram/package-lock.json",
+        "sha": "4877b27344be1e529e90f222d40631452b3d891f",
+        "mode": "100644",
+        "bytes": 5130
+      },
+      {
+        "path": "miniprogram/package.json",
+        "sha": "e99dec065261bf68f6c7b1f9ebd61e92588fd2ab",
+        "mode": "100644",
+        "bytes": 1107
+      },
+      {
+        "path": "miniprogram/scripts/delivery-0487-fixtures.mjs",
+        "sha": "7231d91c5474fdaf92499592bf38991e924cacee",
+        "mode": "100644",
+        "bytes": 4918
+      },
+      {
+        "path": "miniprogram/scripts/notes-companion-0459-fixtures.mjs",
+        "sha": "546185ba21734a35a9babced03e2547b0efb2216",
+        "mode": "100644",
+        "bytes": 3846
+      },
+      {
+        "path": "miniprogram/scripts/review-delivery-0487.mjs",
+        "sha": "f0a920d5886b1578abe2f77b501e78b3eae1f6ff",
+        "mode": "100644",
+        "bytes": 9033
+      },
+      {
+        "path": "miniprogram/scripts/review-phone-layouts.mjs",
+        "sha": "95ff438a185332d74058b1e896813363ab5c5c5c",
+        "mode": "100644",
+        "bytes": 150556
+      },
+      {
+        "path": "miniprogram/scripts/verify_appearance_art.py",
+        "sha": "c82ef92d79cf3a860baf2da1a4f86c5fe71563cf",
+        "mode": "100644",
+        "bytes": 2341
+      },
+      {
+        "path": "miniprogram/tests/appearance-0487.test.cjs",
+        "sha": "ca300dc52122ba115338412648a6c518bac4e83b",
+        "mode": "100644",
+        "bytes": 15698
+      }
+    ]
+  },
+  "mainPolicy": {
+    "privateBase": "8ce2869f0a92d8ba6ffe8c7408ae47fa97474772",
+    "teamBase": "04737f151e2bedba46cc404d161a8afa4e5abdfd",
+    "allowedPaths": "README.md and root docs/** only",
+    "privateNonDocumentBlobs": 223,
+    "teamNonDocumentBlobs": 67,
+    "nonDocumentSHAsAndModesUnchanged": true
+  },
+  "nativeAcceptance": "pending",
+  "hostedActivation": "not performed",
+  "experienceUpload": "not performed",
+  "localTestRequested": false,
+  "nextBatch": "F combined whole-app checkpoint, then measured fixes and real hosting/provider receipts",
+  "nextFinding": "R831"
+}
