@@ -1,3 +1,5 @@
+> 最新候选源码 **0.4.88**：[当前状态／后续](docs/DEV-STATE.md) · [精确回执](docs/PUBLICATION-0.4.88.json)。修正后当前提交三项CI通过。main仅文档，保留旧运行代码；真机／部署／审核合并／体验Upload仍待验收。
+
 > 最新候选源码 **0.4.87**；[当前状态／后续](docs/DEV-STATE.md) · [发布与CI回执](docs/PUBLICATION-0.4.87.json)。main仅更新文档，保留旧运行代码；请通过PR57候选别名取得.87。真机／部署／合并／体验上传仍待验收，暂缓本地下载。
 
 > **0.4.86源码已发布并通过当前头三项CI。** 逐帧图声对照、素材绑定、本机原件／报告保护；保留整本H5、原稿同步与多媒体工作台。[本轮交付](docs/client-delivery-0.4.86-20261207.md) · [精确回执](docs/PUBLICATION-0.4.86.json) · [PR57](https://github.com/bird-assistant/bird-assistant/pull/57)。main本次仅更新文档，运行时代码未推广；真实部署／真机／模型质量／合并／Upload仍待验。

@@ -1,0 +1,1104 @@
+{
+  "version": "0.4.88",
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "status": "source-published-and-verified",
+  "private": {
+    "repository": "NoctisBaguette/bird-assistant-miniprogram",
+    "commit": "18beee235df4d6230915ed2b0448967723768f93",
+    "tree": "8fe0a36f4c675ac7075ebcc57711d8d417afc3ea",
+    "parent": "61f14442fa522f5cf36214a93aadb952959da458",
+    "wipAncestor": "cb385d4438cca6d0d5d0b5f606ebe47ce3598159",
+    "candidate": "fix/render-quality-investigation",
+    "frozen": "release/experience-0.4.88-20261207"
+  },
+  "team": {
+    "repository": "NoctisBaguette/bird-assistant",
+    "commit": "6d597d832e80f0796e3b6c8c6251ac9c5e724b27",
+    "tree": "5e7e992dedd380ea1d0ea392f95d3975ed3c4fb9",
+    "parent": "3ce00d0f11d7417d04cf2d8e44112636d85d90c5",
+    "wipAncestor": "55de09e1b8898c715c069dcaa067d2253dd09e11",
+    "carrier": "fix/client-delivery-0.4.82-20261207",
+    "alias": "fix/client-delivery-0.4.88-20261207",
+    "upstreamMain": "f41a9bc76b5d2fbc14f61d9b94304dcad12d6f29",
+    "pr": "https://github.com/bird-assistant/bird-assistant/pull/57",
+    "prState": "open; approval required; not merged",
+    "titleAndChineseHandoffVerified": true
+  },
+  "verification": {
+    "version": "0.4.88",
+    "date": "2026-12-07",
+    "timezone": "Asia/Shanghai",
+    "clients": {
+      "private": 1510,
+      "team": 1512,
+      "newBehaviorTests": 40,
+      "failures": 0,
+      "skipped": 0
+    },
+    "nativeCompiler": {
+      "private": {
+        "WXML": 79,
+        "WXSS": 89
+      },
+      "team": {
+        "WXML": 71,
+        "WXSS": 81
+      }
+    },
+    "visual": {
+      "private": {
+        "states": 45,
+        "themes": 2,
+        "profiles": 9,
+        "cases": 810,
+        "flags": 0,
+        "basis": "actual-source projection; exact route/entry binding audit; native rendering pending"
+      },
+      "team": {
+        "states": 45,
+        "themes": 2,
+        "profiles": 9,
+        "cases": 810,
+        "flags": 0,
+        "basis": "actual-source projection; exact route/entry binding audit; native rendering pending"
+      }
+    },
+    "independentOriginals": {
+      "private": {
+        "version": "0.4.88",
+        "basis": "compiled production export/import with real JPEG/WAV/H264 bytes, Pillow/ffprobe native shims and independent Python parser; not native WeChat",
+        "results": [
+          {
+            "scope": "studio",
+            "realOriginals": 3,
+            "bytes": 91867,
+            "metadataSHA256": "450f8d9911ab824df60f4791082ec54a4738f802bf24862e7ed219741005a4ef",
+            "byteExact": true,
+            "independentMediaDecode": true,
+            "independentExtraction": true,
+            "existingOutputPreserved": true,
+            "rejectedBeforeExtraction": true,
+            "corruptionsRejected": 4,
+            "files": [
+              {
+                "kind": "photo",
+                "bytes": 677,
+                "sha256": "0b0923459b1d2956a7517bffe4bbd1a13dce5b3e467f6b0f3e98d641a6adb915",
+                "file": "001-photo.jpg"
+              },
+              {
+                "kind": "audio",
+                "bytes": 88278,
+                "sha256": "3feaa4210164fa60cedc193742150d25815d1a3772f4fa9db5ab0a9073b27cc6",
+                "file": "002-audio.wav"
+              },
+              {
+                "kind": "video",
+                "bytes": 1849,
+                "sha256": "b69aa90dd7440ce1f4b7514b16fe3fc12575af5e7e784e853026047aef94c926",
+                "file": "003-video.mp4"
+              }
+            ],
+            "networkCalls": 0
+          },
+          {
+            "scope": "encounter",
+            "realOriginals": 2,
+            "bytes": 90899,
+            "metadataSHA256": "e462a7d890af7a78e8514f61d0f8362cbfb3693f1d75668f8b10d7ac3f871f03",
+            "byteExact": true,
+            "independentMediaDecode": true,
+            "independentExtraction": true,
+            "existingOutputPreserved": true,
+            "rejectedBeforeExtraction": true,
+            "corruptionsRejected": 4,
+            "files": [
+              {
+                "kind": "photo",
+                "bytes": 677,
+                "sha256": "0b0923459b1d2956a7517bffe4bbd1a13dce5b3e467f6b0f3e98d641a6adb915",
+                "file": "001-photo.jpg"
+              },
+              {
+                "kind": "audio",
+                "bytes": 88278,
+                "sha256": "3feaa4210164fa60cedc193742150d25815d1a3772f4fa9db5ab0a9073b27cc6",
+                "file": "002-audio.wav"
+              }
+            ],
+            "networkCalls": 0,
+            "existingEncounterDraftPreserved": true
+          }
+        ],
+        "originals": 5,
+        "corruptionCases": 8,
+        "failed": 0,
+        "externalProviders": false,
+        "nativeAcceptance": "pending"
+      },
+      "team": {
+        "version": "0.4.88",
+        "basis": "compiled production export/import with real JPEG/WAV/H264 bytes, Pillow/ffprobe native shims and independent Python parser; not native WeChat",
+        "results": [
+          {
+            "scope": "studio",
+            "realOriginals": 3,
+            "bytes": 91867,
+            "metadataSHA256": "790ac45af5a6352035420f8fbe7d51e3b0662749faa0350aca41851d62bacf6e",
+            "byteExact": true,
+            "independentMediaDecode": true,
+            "independentExtraction": true,
+            "existingOutputPreserved": true,
+            "rejectedBeforeExtraction": true,
+            "corruptionsRejected": 4,
+            "files": [
+              {
+                "kind": "photo",
+                "bytes": 677,
+                "sha256": "0b0923459b1d2956a7517bffe4bbd1a13dce5b3e467f6b0f3e98d641a6adb915",
+                "file": "001-photo.jpg"
+              },
+              {
+                "kind": "audio",
+                "bytes": 88278,
+                "sha256": "3feaa4210164fa60cedc193742150d25815d1a3772f4fa9db5ab0a9073b27cc6",
+                "file": "002-audio.wav"
+              },
+              {
+                "kind": "video",
+                "bytes": 1849,
+                "sha256": "b69aa90dd7440ce1f4b7514b16fe3fc12575af5e7e784e853026047aef94c926",
+                "file": "003-video.mp4"
+              }
+            ],
+            "networkCalls": 0
+          },
+          {
+            "scope": "encounter",
+            "realOriginals": 2,
+            "bytes": 90899,
+            "metadataSHA256": "a5c5d004c3aac52acf1b0323bba59dc7c98e8be5787ca20818a4871231daccbf",
+            "byteExact": true,
+            "independentMediaDecode": true,
+            "independentExtraction": true,
+            "existingOutputPreserved": true,
+            "rejectedBeforeExtraction": true,
+            "corruptionsRejected": 4,
+            "files": [
+              {
+                "kind": "photo",
+                "bytes": 677,
+                "sha256": "0b0923459b1d2956a7517bffe4bbd1a13dce5b3e467f6b0f3e98d641a6adb915",
+                "file": "001-photo.jpg"
+              },
+              {
+                "kind": "audio",
+                "bytes": 88278,
+                "sha256": "3feaa4210164fa60cedc193742150d25815d1a3772f4fa9db5ab0a9073b27cc6",
+                "file": "002-audio.wav"
+              }
+            ],
+            "networkCalls": 0,
+            "existingEncounterDraftPreserved": true
+          }
+        ],
+        "originals": 5,
+        "corruptionCases": 8,
+        "failed": 0,
+        "externalProviders": false,
+        "nativeAcceptance": "pending"
+      }
+    },
+    "inventory": {
+      "private": {
+        "routes": 46,
+        "packages": [
+          {
+            "name": "main",
+            "rawBytes": 2083824
+          },
+          {
+            "name": "field",
+            "rawBytes": 2075368
+          },
+          {
+            "name": "typography",
+            "rawBytes": 1705826
+          },
+          {
+            "name": "typography-hand",
+            "rawBytes": 1767061
+          },
+          {
+            "name": "typography-brush",
+            "rawBytes": 1950977
+          },
+          {
+            "name": "journal",
+            "rawBytes": 796082
+          },
+          {
+            "name": "paper-art-a",
+            "rawBytes": 1233977
+          },
+          {
+            "name": "paper-art-b",
+            "rawBytes": 1534258
+          },
+          {
+            "name": "paper-art-c",
+            "rawBytes": 1229046
+          },
+          {
+            "name": "typography-running",
+            "rawBytes": 1413952
+          },
+          {
+            "name": "typography-cursive",
+            "rawBytes": 1443166
+          },
+          {
+            "name": "calendar-art",
+            "rawBytes": 762681
+          },
+          {
+            "name": "travel",
+            "rawBytes": 356141
+          },
+          {
+            "name": "encounter",
+            "rawBytes": 83973
+          },
+          {
+            "name": "personal",
+            "rawBytes": 124827
+          },
+          {
+            "name": "portable",
+            "rawBytes": 58079
+          }
+        ]
+      },
+      "team": {
+        "routes": 38,
+        "packages": [
+          {
+            "name": "main",
+            "rawBytes": 2094595
+          },
+          {
+            "name": "field",
+            "rawBytes": 2075368
+          },
+          {
+            "name": "journal",
+            "rawBytes": 795728
+          },
+          {
+            "name": "calendar-art",
+            "rawBytes": 762681
+          },
+          {
+            "name": "travel",
+            "rawBytes": 356141
+          },
+          {
+            "name": "encounter",
+            "rawBytes": 83973
+          },
+          {
+            "name": "personal",
+            "rawBytes": 124827
+          },
+          {
+            "name": "portable",
+            "rawBytes": 58079
+          }
+        ]
+      }
+    },
+    "packageGate": 2097152,
+    "rawInventoryIsNativeUploadSize": false,
+    "backendRuntime": "unchanged; current-head CI separately recorded in canonical publication receipt",
+    "retainedHTTP": {
+      "sync": 53,
+      "media": 68,
+      "encounter": 19,
+      "controlledPolicyCases": 14
+    },
+    "realProviderAccuracy": "not measured",
+    "nativeAcceptance": "pending",
+    "hosting": "not activated",
+    "merged": false,
+    "experienceUpload": "not performed",
+    "localAcceptanceRequested": false,
+    "nextBatch": "G measured fixes and H hosted/provider receipts; continue independent source work without fabricating access or product decisions",
+    "findings": "R831–R851",
+    "nextFinding": "R852",
+    "firstCIFailure": {
+      "run": 47844889225,
+      "job": 146717936027,
+      "cause": "standalone Ruff default88 vs backend configured100; formatting only",
+      "corrected": "format and lint explicitly use backend pyproject; corrected-head CI required"
+    },
+    "currentHeadCI": {
+      "source": "6d597d832e80f0796e3b6c8c6251ac9c5e724b27",
+      "upstreamMain": "f41a9bc76b5d2fbc14f61d9b94304dcad12d6f29",
+      "mergeCommit": "28fb090aba866d04436de598fde311c7f6f3be43",
+      "mergeTree": "5e7e992dedd380ea1d0ea392f95d3975ed3c4fb9",
+      "allThreeJobsPassed": true,
+      "jobs": [
+        {
+          "id": 146720821622,
+          "run": 47845715662,
+          "name": "verify",
+          "conclusion": "success",
+          "checkoutMergeVerified": true
+        },
+        {
+          "id": 146720822061,
+          "run": 47845715723,
+          "name": "test",
+          "conclusion": "success",
+          "checkoutMergeVerified": true
+        },
+        {
+          "id": 146720822680,
+          "run": 47845715723,
+          "name": "Real dependency compatibility (CPU only)",
+          "conclusion": "success",
+          "checkoutMergeVerified": true
+        }
+      ],
+      "client": {
+        "passed": 1512,
+        "failed": 0,
+        "skipped": 0,
+        "WXML": 71,
+        "WXSS": 81
+      },
+      "backend": {
+        "passed": 901,
+        "skipped": 57,
+        "coveragePercent": 87.97,
+        "python": "3.14.4",
+        "ruff": "0.17.2",
+        "config": "backend/pyproject.toml"
+      },
+      "cpu": {
+        "passed": 94,
+        "torch": "2.10.0+cpu",
+        "torchvision": "0.25.0+cpu"
+      },
+      "originals": {
+        "version": "0.4.88",
+        "basis": "compiled production export/import with real JPEG/WAV/H264 bytes, Pillow/ffprobe native shims and independent Python parser; not native WeChat",
+        "results": [
+          {
+            "scope": "studio",
+            "realOriginals": 3,
+            "bytes": 91868,
+            "metadataSHA256": "7741e3b676f3ac8ee5655619cea9fed5da7429b4d2c3dfa4fc1a9e3532dc0107",
+            "byteExact": true,
+            "independentMediaDecode": true,
+            "independentExtraction": true,
+            "existingOutputPreserved": true,
+            "rejectedBeforeExtraction": true,
+            "corruptionsRejected": 4,
+            "files": [
+              {
+                "kind": "photo",
+                "bytes": 677,
+                "sha256": "0b0923459b1d2956a7517bffe4bbd1a13dce5b3e467f6b0f3e98d641a6adb915",
+                "file": "001-photo.jpg"
+              },
+              {
+                "kind": "audio",
+                "bytes": 88278,
+                "sha256": "adc9b604b6f03a2272a5adb3eaf9e26bb9b0201a1e26771130314f65cf047a85",
+                "file": "002-audio.wav"
+              },
+              {
+                "kind": "video",
+                "bytes": 1850,
+                "sha256": "ea850e218c8c1428ffad4ac7801b52be9c9afcd28e057199888d98ba9b0e5f1f",
+                "file": "003-video.mp4"
+              }
+            ],
+            "networkCalls": 0
+          },
+          {
+            "scope": "encounter",
+            "realOriginals": 2,
+            "bytes": 90899,
+            "metadataSHA256": "6515330ef05b30161a079b87a44a14c8668c7a4c09232387c0a3a42c2f200efd",
+            "byteExact": true,
+            "independentMediaDecode": true,
+            "independentExtraction": true,
+            "existingOutputPreserved": true,
+            "rejectedBeforeExtraction": true,
+            "corruptionsRejected": 4,
+            "files": [
+              {
+                "kind": "photo",
+                "bytes": 677,
+                "sha256": "0b0923459b1d2956a7517bffe4bbd1a13dce5b3e467f6b0f3e98d641a6adb915",
+                "file": "001-photo.jpg"
+              },
+              {
+                "kind": "audio",
+                "bytes": 88278,
+                "sha256": "adc9b604b6f03a2272a5adb3eaf9e26bb9b0201a1e26771130314f65cf047a85",
+                "file": "002-audio.wav"
+              }
+            ],
+            "networkCalls": 0,
+            "existingEncounterDraftPreserved": true
+          }
+        ],
+        "originals": 5,
+        "corruptionCases": 8,
+        "failed": 0,
+        "externalProviders": false,
+        "nativeAcceptance": "pending"
+      },
+      "retainedHTTP": {
+        "sync": 53,
+        "media": 68,
+        "encounter": 19,
+        "controlledPolicyCases": 14
+      },
+      "artworkVerification": "passed",
+      "firstFailedRun": 47844889225,
+      "firstFailureCorrected": "checker formatting under explicit backend Ruff configuration",
+      "nativeAcceptance": "pending"
+    }
+  },
+  "sourceReadback": {
+    "private": {
+      "paths": 50,
+      "shaModeMismatches": 0,
+      "unscopedChanges": 0
+    },
+    "team": {
+      "paths": 49,
+      "shaModeMismatches": 0,
+      "unscopedChanges": 0
+    }
+  },
+  "scope": {
+    "private": [
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "sha": "94480e76e093ac5583dcb27fa4f07a399e341bb2",
+        "bytes": 1961
+      },
+      {
+        "path": "docs/DELIVERY-0.4.88.md",
+        "mode": "100644",
+        "sha": "1dd93e586ac2433fe8e82cb795ba8c5f605c3b95",
+        "bytes": 8164
+      },
+      {
+        "path": "docs/DELIVERY-48H-20261207.md",
+        "mode": "100644",
+        "sha": "61bfdcac3fe30e4da0e0e31e7ec479c93a222d24",
+        "bytes": 5240
+      },
+      {
+        "path": "docs/IMPLEMENTATION-0.4.88.md",
+        "mode": "100644",
+        "sha": "76dd6dad7da2dbe202c0a32f973fe0e17d101e29",
+        "bytes": 5543
+      },
+      {
+        "path": "docs/NEXT-STEPS.md",
+        "mode": "100644",
+        "sha": "f0931f7b52228d208b8d001e1e8133a17f3ae711",
+        "bytes": 18428
+      },
+      {
+        "path": "docs/REMAINING-WORK.md",
+        "mode": "100644",
+        "sha": "a293dd357d49b1edde1996d3896c57e24e552ca7",
+        "bytes": 21558
+      },
+      {
+        "path": "docs/RESUME-HERE.md",
+        "mode": "100644",
+        "sha": "a411964b513d965cf818a9e192bdf29c35bf5e89",
+        "bytes": 1544
+      },
+      {
+        "path": "docs/VERIFICATION-0.4.88.json",
+        "mode": "100644",
+        "sha": "376704885231acf8f3c37baed6d8238962ad9174",
+        "bytes": 8944
+      },
+      {
+        "path": "docs/VISUAL-INTERACTION-REVIEW-0.4.88.md",
+        "mode": "100644",
+        "sha": "1323c677fe9533f4d621ddbe23f847741a8f11c7",
+        "bytes": 2400
+      },
+      {
+        "path": "docs/WIP-0.4.88.md",
+        "mode": "100644",
+        "sha": "5fe627808ec494027b25afcfa95b2bee5555231c",
+        "bytes": 2161
+      },
+      {
+        "path": "docs/WORK-STATE.json",
+        "mode": "100644",
+        "sha": "77d4d6560abc874b4aaccf71794e129981b4f1c9",
+        "bytes": 12368
+      },
+      {
+        "path": "docs/design/delivery-0.4.88/README.md",
+        "mode": "100644",
+        "sha": "9725dff4232f3358dfd701b3c542396b204a3abf",
+        "bytes": 1000
+      },
+      {
+        "path": "docs/design/delivery-0.4.88/originals-roundtrip.json",
+        "mode": "100644",
+        "sha": "cf7597c8effa5c01fabe5300e94d54c6a7c5d87e",
+        "bytes": 2221
+      },
+      {
+        "path": "docs/design/delivery-0.4.88/review-results.json",
+        "mode": "100644",
+        "sha": "fcccbc189cca18c623cb81a131ca38ab61bff657",
+        "bytes": 220970
+      },
+      {
+        "path": "docs/design/delivery-0.4.88/source-review.jpg",
+        "mode": "100644",
+        "sha": "8b04f00cab2c58fb5608ed98a012f64d95e80ecf",
+        "bytes": 802487
+      },
+      {
+        "path": "docs/en/NEXT-STEPS.md",
+        "mode": "100644",
+        "sha": "f0931f7b52228d208b8d001e1e8133a17f3ae711",
+        "bytes": 18428
+      },
+      {
+        "path": "docs/history/NEXT-STEPS-0.4.87.md",
+        "mode": "100644",
+        "sha": "528905774948dfd999522586ea9152a953e1847f",
+        "bytes": 16876
+      },
+      {
+        "path": "miniprogram/app.json",
+        "mode": "100644",
+        "sha": "fbb4015cafc089dc17cf982b4b9239e940eb8e71",
+        "bytes": 4314
+      },
+      {
+        "path": "miniprogram/encounter/review/index.ts",
+        "mode": "100644",
+        "sha": "82e6a8a915726a3e9fa563b3c2735c8fa0208fc3",
+        "bytes": 26451
+      },
+      {
+        "path": "miniprogram/encounter/review/index.wxml",
+        "mode": "100644",
+        "sha": "4bf55eed3d807b33552be80a4ead371c845b3fe6",
+        "bytes": 12741
+      },
+      {
+        "path": "miniprogram/encounter/services/files.ts",
+        "mode": "100644",
+        "sha": "918253ae8251a25beaaad2894073f00e54c9ebab",
+        "bytes": 16561
+      },
+      {
+        "path": "miniprogram/field/backup/index.ts",
+        "mode": "100644",
+        "sha": "ba0eac2c9027cf12c269e09750f8bea58e8d979a",
+        "bytes": 8542
+      },
+      {
+        "path": "miniprogram/field/backup/index.wxml",
+        "mode": "100644",
+        "sha": "d8a2bb84ef2889d64e7b639db0a62749a767b347",
+        "bytes": 5450
+      },
+      {
+        "path": "miniprogram/field/media-studio/index.ts",
+        "mode": "100644",
+        "sha": "892f29800747598bde5d6c51edabfea360703313",
+        "bytes": 18489
+      },
+      {
+        "path": "miniprogram/field/media-studio/index.wxml",
+        "mode": "100644",
+        "sha": "6d5a7f795bde2ee2e2e1bc30e8ed88e19ba8150c",
+        "bytes": 9412
+      },
+      {
+        "path": "miniprogram/field/services/media-studio.ts",
+        "mode": "100644",
+        "sha": "d1eea638e8f1b78e2ac5fe00e0d950d706143cd9",
+        "bytes": 17965
+      },
+      {
+        "path": "miniprogram/field/services/usage-guide.ts",
+        "mode": "100644",
+        "sha": "0b6e8adaf20be1b9ffbd8e87ec5051ec02fcf8d5",
+        "bytes": 28362
+      },
+      {
+        "path": "miniprogram/portable/services/adapters.ts",
+        "mode": "100644",
+        "sha": "2b98edd12d9a62f26d3109a5a161131117c5877f",
+        "bytes": 9372
+      },
+      {
+        "path": "miniprogram/portable/services/bundle.ts",
+        "mode": "100644",
+        "sha": "7f6b3608d0a8c4656ffea801faf965ca45f0a3bb",
+        "bytes": 13624
+      },
+      {
+        "path": "miniprogram/portable/services/hash.ts",
+        "mode": "100644",
+        "sha": "3d56a184f8a705063eb54ce5c05523d8593f17f4",
+        "bytes": 3107
+      },
+      {
+        "path": "miniprogram/portable/services/model.ts",
+        "mode": "100644",
+        "sha": "75d8845f6a104914eaac5faf03420dcf264c42a9",
+        "bytes": 7251
+      },
+      {
+        "path": "miniprogram/portable/services/scope.ts",
+        "mode": "100644",
+        "sha": "9a830d001a0325fdbd50f832c96070c06f8e1561",
+        "bytes": 1230
+      },
+      {
+        "path": "miniprogram/portable/transfer/index.json",
+        "mode": "100644",
+        "sha": "73286f17b9459a8a582e89758ef08f3e4ad43b13",
+        "bytes": 133
+      },
+      {
+        "path": "miniprogram/portable/transfer/index.ts",
+        "mode": "100644",
+        "sha": "4a0d9cfe87ef8d67a40a8d27746c7f8fb5d0c674",
+        "bytes": 13663
+      },
+      {
+        "path": "miniprogram/portable/transfer/index.wxml",
+        "mode": "100644",
+        "sha": "d69ab3c60ebff68e158d9f02da8684a9f480b4bb",
+        "bytes": 6475
+      },
+      {
+        "path": "miniprogram/portable/transfer/index.wxss",
+        "mode": "100644",
+        "sha": "53d4d532d90966105f09fa281b3509a6c6687f23",
+        "bytes": 3224
+      },
+      {
+        "path": "miniprogram/services/build.ts",
+        "mode": "100644",
+        "sha": "9ce83c7b7165088e7ed155816fd40600e3b8904e",
+        "bytes": 35
+      },
+      {
+        "path": "package-lock.json",
+        "mode": "100644",
+        "sha": "b8081feb55d775a461455f17220a72990d6cfa85",
+        "bytes": 5130
+      },
+      {
+        "path": "package.json",
+        "mode": "100644",
+        "sha": "ce0efc07bc367574874336e96a4b63d7df718444",
+        "bytes": 1107
+      },
+      {
+        "path": "scripts/check-originals-roundtrip.mjs",
+        "mode": "100644",
+        "sha": "5d04d03d9d612c6e6a6dfc883b36e200251f0cee",
+        "bytes": 6416
+      },
+      {
+        "path": "scripts/check_originals_bundle.py",
+        "mode": "100644",
+        "sha": "8b43c14608400fbd6362db0051c5bcad7b42891e",
+        "bytes": 16726
+      },
+      {
+        "path": "scripts/delivery-0488-fixtures.mjs",
+        "mode": "100644",
+        "sha": "1304aca93764b5b9ab59d53b2287c4971602695f",
+        "bytes": 8024
+      },
+      {
+        "path": "scripts/floating-note-0458-fixtures.mjs",
+        "mode": "100644",
+        "sha": "4415f4aa26d7bc32270eea76830eb58818742f14",
+        "bytes": 1965
+      },
+      {
+        "path": "scripts/review-delivery-0487.mjs",
+        "mode": "100644",
+        "sha": "3dec8d6db791411a65caa334b9ea34b4b1f3bf99",
+        "bytes": 9065
+      },
+      {
+        "path": "scripts/review-delivery-0488.mjs",
+        "mode": "100644",
+        "sha": "c8d5d8fea266487294a3f1542188373f8d521abc",
+        "bytes": 9027
+      },
+      {
+        "path": "scripts/review-phone-layouts.mjs",
+        "mode": "100644",
+        "sha": "843874f6d9a4db4d1b90bc82d6b88fe92a00d5d3",
+        "bytes": 151207
+      },
+      {
+        "path": "tests/checkpoint-projection-0488.test.cjs",
+        "mode": "100644",
+        "sha": "eed3819a962038d20bd27ccff31a421d8a371c22",
+        "bytes": 1643
+      },
+      {
+        "path": "tests/helpers/originals.cjs",
+        "mode": "100644",
+        "sha": "bc9847d16717e5aa6bf8da8f4b92686fddd65786",
+        "bytes": 3965
+      },
+      {
+        "path": "tests/native-original-holds-0488.test.cjs",
+        "mode": "100644",
+        "sha": "87baac469c1e19af65252022e2192cc76ec6a9ed",
+        "bytes": 6684
+      },
+      {
+        "path": "tests/originals-0488.test.cjs",
+        "mode": "100644",
+        "sha": "035af1083b0d35f42cfeb0ab793bcf682ef56860",
+        "bytes": 25972
+      }
+    ],
+    "team": [
+      {
+        "path": ".github/workflows/vision-backend-ci.yml",
+        "mode": "100644",
+        "sha": "486e8c9caac707c4e4b816c2fb077bbd833e1c6e",
+        "bytes": 7491
+      },
+      {
+        "path": "docs/client-delivery-0.4.88-20261207.md",
+        "mode": "100644",
+        "sha": "b50b3e7495d6dd33026ab147600b201ffa3c2875",
+        "bytes": 8813
+      },
+      {
+        "path": "miniprogram/README.md",
+        "mode": "100644",
+        "sha": "94885c9c131ca72bbcbe67d88e5eb795e0f16f45",
+        "bytes": 13899
+      },
+      {
+        "path": "miniprogram/docs/DELIVERY-0.4.88.md",
+        "mode": "100644",
+        "sha": "697b121ae0244381ad212397a68a6e15de7cb7a6",
+        "bytes": 8802
+      },
+      {
+        "path": "miniprogram/docs/IMPLEMENTATION-0.4.88.md",
+        "mode": "100644",
+        "sha": "569d782647ce96ac8322e1069289ad8be90d6b3d",
+        "bytes": 3247
+      },
+      {
+        "path": "miniprogram/docs/NEXT-STEPS.md",
+        "mode": "100644",
+        "sha": "697b121ae0244381ad212397a68a6e15de7cb7a6",
+        "bytes": 8802
+      },
+      {
+        "path": "miniprogram/docs/REMAINING-WORK.md",
+        "mode": "100644",
+        "sha": "fb4bdcebd6ebc6b336e17135d39cad16e08d9747",
+        "bytes": 4309
+      },
+      {
+        "path": "miniprogram/docs/RESUME-HERE.md",
+        "mode": "100644",
+        "sha": "1b5b7afe7938f6e451a927974525fa60aa92071c",
+        "bytes": 516
+      },
+      {
+        "path": "miniprogram/docs/VERIFICATION-0.4.88.json",
+        "mode": "100644",
+        "sha": "376704885231acf8f3c37baed6d8238962ad9174",
+        "bytes": 8944
+      },
+      {
+        "path": "miniprogram/docs/VISUAL-INTERACTION-REVIEW-0.4.88.md",
+        "mode": "100644",
+        "sha": "83528effb2844c652044af66f6209b80c569474f",
+        "bytes": 1519
+      },
+      {
+        "path": "miniprogram/docs/WIP-0.4.88.md",
+        "mode": "100644",
+        "sha": "d761f78607cec7d3dd3b915525f2fe7bff9e6e40",
+        "bytes": 1524
+      },
+      {
+        "path": "miniprogram/docs/design/delivery-0.4.88/README.md",
+        "mode": "100644",
+        "sha": "189f4d985ed581c26437006f1d91951e65363e09",
+        "bytes": 907
+      },
+      {
+        "path": "miniprogram/docs/design/delivery-0.4.88/originals-roundtrip.json",
+        "mode": "100644",
+        "sha": "d34c83bd77ad89305e1e5ac62a312066d7057a2b",
+        "bytes": 2221
+      },
+      {
+        "path": "miniprogram/docs/design/delivery-0.4.88/review-results.json",
+        "mode": "100644",
+        "sha": "c753ffcd2b9bdab73f981e3cedd5d5b5e180bcd5",
+        "bytes": 220970
+      },
+      {
+        "path": "miniprogram/docs/design/delivery-0.4.88/source-review.jpg",
+        "mode": "100644",
+        "sha": "8b04f00cab2c58fb5608ed98a012f64d95e80ecf",
+        "bytes": 802487
+      },
+      {
+        "path": "miniprogram/docs/history/NEXT-STEPS-0.4.87.md",
+        "mode": "100644",
+        "sha": "e6e42f232fd9ee28e1337b6421c6829daeef58b4",
+        "bytes": 7362
+      },
+      {
+        "path": "miniprogram/miniprogram/app.json",
+        "mode": "100644",
+        "sha": "9cae25b6fd95986ac69bd5ec631ac5512cf249cd",
+        "bytes": 3383
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/review/index.ts",
+        "mode": "100644",
+        "sha": "82e6a8a915726a3e9fa563b3c2735c8fa0208fc3",
+        "bytes": 26451
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/review/index.wxml",
+        "mode": "100644",
+        "sha": "4bf55eed3d807b33552be80a4ead371c845b3fe6",
+        "bytes": 12741
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/services/files.ts",
+        "mode": "100644",
+        "sha": "918253ae8251a25beaaad2894073f00e54c9ebab",
+        "bytes": 16561
+      },
+      {
+        "path": "miniprogram/miniprogram/field/backup/index.ts",
+        "mode": "100644",
+        "sha": "ba0eac2c9027cf12c269e09750f8bea58e8d979a",
+        "bytes": 8542
+      },
+      {
+        "path": "miniprogram/miniprogram/field/backup/index.wxml",
+        "mode": "100644",
+        "sha": "d8a2bb84ef2889d64e7b639db0a62749a767b347",
+        "bytes": 5450
+      },
+      {
+        "path": "miniprogram/miniprogram/field/media-studio/index.ts",
+        "mode": "100644",
+        "sha": "892f29800747598bde5d6c51edabfea360703313",
+        "bytes": 18489
+      },
+      {
+        "path": "miniprogram/miniprogram/field/media-studio/index.wxml",
+        "mode": "100644",
+        "sha": "6d5a7f795bde2ee2e2e1bc30e8ed88e19ba8150c",
+        "bytes": 9412
+      },
+      {
+        "path": "miniprogram/miniprogram/field/services/media-studio.ts",
+        "mode": "100644",
+        "sha": "d1eea638e8f1b78e2ac5fe00e0d950d706143cd9",
+        "bytes": 17965
+      },
+      {
+        "path": "miniprogram/miniprogram/field/services/usage-guide.ts",
+        "mode": "100644",
+        "sha": "0b6e8adaf20be1b9ffbd8e87ec5051ec02fcf8d5",
+        "bytes": 28362
+      },
+      {
+        "path": "miniprogram/miniprogram/portable/services/adapters.ts",
+        "mode": "100644",
+        "sha": "2b98edd12d9a62f26d3109a5a161131117c5877f",
+        "bytes": 9372
+      },
+      {
+        "path": "miniprogram/miniprogram/portable/services/bundle.ts",
+        "mode": "100644",
+        "sha": "7f6b3608d0a8c4656ffea801faf965ca45f0a3bb",
+        "bytes": 13624
+      },
+      {
+        "path": "miniprogram/miniprogram/portable/services/hash.ts",
+        "mode": "100644",
+        "sha": "3d56a184f8a705063eb54ce5c05523d8593f17f4",
+        "bytes": 3107
+      },
+      {
+        "path": "miniprogram/miniprogram/portable/services/model.ts",
+        "mode": "100644",
+        "sha": "75d8845f6a104914eaac5faf03420dcf264c42a9",
+        "bytes": 7251
+      },
+      {
+        "path": "miniprogram/miniprogram/portable/services/scope.ts",
+        "mode": "100644",
+        "sha": "9a830d001a0325fdbd50f832c96070c06f8e1561",
+        "bytes": 1230
+      },
+      {
+        "path": "miniprogram/miniprogram/portable/transfer/index.json",
+        "mode": "100644",
+        "sha": "73286f17b9459a8a582e89758ef08f3e4ad43b13",
+        "bytes": 133
+      },
+      {
+        "path": "miniprogram/miniprogram/portable/transfer/index.ts",
+        "mode": "100644",
+        "sha": "4a0d9cfe87ef8d67a40a8d27746c7f8fb5d0c674",
+        "bytes": 13663
+      },
+      {
+        "path": "miniprogram/miniprogram/portable/transfer/index.wxml",
+        "mode": "100644",
+        "sha": "d69ab3c60ebff68e158d9f02da8684a9f480b4bb",
+        "bytes": 6475
+      },
+      {
+        "path": "miniprogram/miniprogram/portable/transfer/index.wxss",
+        "mode": "100644",
+        "sha": "53d4d532d90966105f09fa281b3509a6c6687f23",
+        "bytes": 3224
+      },
+      {
+        "path": "miniprogram/miniprogram/services/build.ts",
+        "mode": "100644",
+        "sha": "9ce83c7b7165088e7ed155816fd40600e3b8904e",
+        "bytes": 35
+      },
+      {
+        "path": "miniprogram/package-lock.json",
+        "mode": "100644",
+        "sha": "b8081feb55d775a461455f17220a72990d6cfa85",
+        "bytes": 5130
+      },
+      {
+        "path": "miniprogram/package.json",
+        "mode": "100644",
+        "sha": "ce0efc07bc367574874336e96a4b63d7df718444",
+        "bytes": 1107
+      },
+      {
+        "path": "miniprogram/scripts/check-originals-roundtrip.mjs",
+        "mode": "100644",
+        "sha": "5d04d03d9d612c6e6a6dfc883b36e200251f0cee",
+        "bytes": 6416
+      },
+      {
+        "path": "miniprogram/scripts/check_originals_bundle.py",
+        "mode": "100644",
+        "sha": "8b43c14608400fbd6362db0051c5bcad7b42891e",
+        "bytes": 16726
+      },
+      {
+        "path": "miniprogram/scripts/delivery-0488-fixtures.mjs",
+        "mode": "100644",
+        "sha": "1304aca93764b5b9ab59d53b2287c4971602695f",
+        "bytes": 8024
+      },
+      {
+        "path": "miniprogram/scripts/floating-note-0458-fixtures.mjs",
+        "mode": "100644",
+        "sha": "4415f4aa26d7bc32270eea76830eb58818742f14",
+        "bytes": 1965
+      },
+      {
+        "path": "miniprogram/scripts/review-delivery-0487.mjs",
+        "mode": "100644",
+        "sha": "3dec8d6db791411a65caa334b9ea34b4b1f3bf99",
+        "bytes": 9065
+      },
+      {
+        "path": "miniprogram/scripts/review-delivery-0488.mjs",
+        "mode": "100644",
+        "sha": "c8d5d8fea266487294a3f1542188373f8d521abc",
+        "bytes": 9027
+      },
+      {
+        "path": "miniprogram/scripts/review-phone-layouts.mjs",
+        "mode": "100644",
+        "sha": "843874f6d9a4db4d1b90bc82d6b88fe92a00d5d3",
+        "bytes": 151207
+      },
+      {
+        "path": "miniprogram/tests/checkpoint-projection-0488.test.cjs",
+        "mode": "100644",
+        "sha": "eed3819a962038d20bd27ccff31a421d8a371c22",
+        "bytes": 1643
+      },
+      {
+        "path": "miniprogram/tests/helpers/originals.cjs",
+        "mode": "100644",
+        "sha": "bc9847d16717e5aa6bf8da8f4b92686fddd65786",
+        "bytes": 3965
+      },
+      {
+        "path": "miniprogram/tests/native-original-holds-0488.test.cjs",
+        "mode": "100644",
+        "sha": "87baac469c1e19af65252022e2192cc76ec6a9ed",
+        "bytes": 6684
+      },
+      {
+        "path": "miniprogram/tests/originals-0488.test.cjs",
+        "mode": "100644",
+        "sha": "035af1083b0d35f42cfeb0ab793bcf682ef56860",
+        "bytes": 25972
+      }
+    ]
+  },
+  "mainPolicy": {
+    "privateBase": "39c708eacef6b1fa038590fbc3c958e6bcf4c421",
+    "teamBase": "cab58fa8ae876bf46f5c76e2b4eedeed6ff88654",
+    "allowedPaths": "README.md and root docs/** only",
+    "privateNonDocumentBlobs": 223,
+    "teamNonDocumentBlobs": 67,
+    "nonDocumentSHAsAndModesUnchanged": true
+  },
+  "nativeAcceptance": "pending",
+  "hostedActivation": "not performed",
+  "experienceUpload": "not performed",
+  "localTestRequested": false,
+  "nextBatch": "G measured fixes and H hosted/provider receipts; continue independent source work without fabricating access or product decisions",
+  "nextFinding": "R852"
+}
