@@ -1,3 +1,5 @@
+> **0.4.86源码已发布并通过当前头三项CI。** 逐帧图声对照、素材绑定、本机原件／报告保护；保留整本H5、原稿同步与多媒体工作台。[本轮交付](docs/client-delivery-0.4.86-20261207.md) · [精确回执](docs/PUBLICATION-0.4.86.json) · [PR57](https://github.com/bird-assistant/bird-assistant/pull/57)。main本次仅更新文档，运行时代码未推广；真实部署／真机／模型质量／合并／Upload仍待验。
+
 > 最新候选 **0.4.85**：[当前交接与CI](docs/DEV-STATE.md) · [交付范围](docs/client-delivery-0.4.85-20261207.md) · [上游PR57](https://github.com/bird-assistant/bird-assistant/pull/57)。完整候选在版本分支；本次主分支仅更新文档索引，保留既有代码。
 
 # bird-assistant

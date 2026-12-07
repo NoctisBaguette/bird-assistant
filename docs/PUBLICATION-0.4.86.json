@@ -1,0 +1,452 @@
+{
+  "version": "0.4.86",
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "status": "源码已发布／回读，当前头三项CI全部通过",
+  "team": {
+    "repository": "NoctisBaguette/bird-assistant",
+    "commit": "1943612e467f7f96a46527b9c35c8b926a1cb287",
+    "tree": "a8639cc3d466631926e90bcdbdb9a830fad35c67",
+    "parent": "2202931d43cee6c87d80f557c2feb8b4008f2f9e",
+    "carrier": "fix/client-delivery-0.4.82-20261207",
+    "alias": "fix/client-delivery-0.4.86-20261207",
+    "upstreamMain": "f41a9bc76b5d2fbc14f61d9b94304dcad12d6f29",
+    "pr": "https://github.com/bird-assistant/bird-assistant/pull/57",
+    "prState": "open; approval required; not merged"
+  },
+  "scope": {
+    "teamPaths": 61,
+    "blobAndModeReadback": "全部一致",
+    "unscopedBlobChanges": 0,
+    "manifest": [
+      {
+        "path": "miniprogram/miniprogram/app.json",
+        "sha": "6aadb3153458f38c594ef065784d61f9180cf894",
+        "mode": "100644",
+        "bytes": 3130
+      },
+      {
+        "path": "miniprogram/miniprogram/pages/identify/index.ts",
+        "sha": "61dcb7e0cc5f8adce4f380642e0bc8cc8bcc2833",
+        "mode": "100644",
+        "bytes": 74596
+      },
+      {
+        "path": "miniprogram/miniprogram/pages/identify/index.wxml",
+        "sha": "9e896f6ee57a8840ed1a2f4d4ea6c7b5a753559a",
+        "mode": "100644",
+        "bytes": 38166
+      },
+      {
+        "path": "miniprogram/miniprogram/field/services/usage-guide.ts",
+        "sha": "715ab19abafef6272561d4ee441e3a68bc70f856",
+        "mode": "100644",
+        "bytes": 25333
+      },
+      {
+        "path": "miniprogram/tests/encounter-0486.test.cjs",
+        "sha": "d5f4ba84a50572262a1f372fdc38afe3ee383fb2",
+        "mode": "100644",
+        "bytes": 13759
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/services/hash.ts",
+        "sha": "3d56a184f8a705063eb54ce5c05523d8593f17f4",
+        "mode": "100644",
+        "bytes": 3107
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/services/files.ts",
+        "sha": "40b69dbbe1a4dfcaebacfbb1a91a7052bba76697",
+        "mode": "100644",
+        "bytes": 13330
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/services/evidence.ts",
+        "sha": "41489a25130a7e0ba6218fc694561bf2b493f26b",
+        "mode": "100644",
+        "bytes": 12855
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/services/transport.ts",
+        "sha": "ef6a9d3dbd95942f2c0ae95d5f7e630672bb3168",
+        "mode": "100644",
+        "bytes": 6044
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/review/index.ts",
+        "sha": "3ce273b01548fa4039c7e75f6d8d87f6eee8f5d8",
+        "mode": "100644",
+        "bytes": 25016
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/review/index.wxml",
+        "sha": "19c1717517d3a2289f9b47b9a9bbce64c6d2f9f6",
+        "mode": "100644",
+        "bytes": 12442
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/review/index.json",
+        "sha": "73286f17b9459a8a582e89758ef08f3e4ad43b13",
+        "mode": "100644",
+        "bytes": 133
+      },
+      {
+        "path": "miniprogram/miniprogram/encounter/review/index.wxss",
+        "sha": "dd899170d56c257f7d4b9e04850596fe6a73c41e",
+        "mode": "100644",
+        "bytes": 6081
+      },
+      {
+        "path": "miniprogram/package.json",
+        "sha": "85eb27921fffc1e401ff08ddfe1f26440c2ea146",
+        "mode": "100644",
+        "bytes": 1107
+      },
+      {
+        "path": "miniprogram/package-lock.json",
+        "sha": "977cd74a42590af2ef2fb9b058836589ea6f66c2",
+        "mode": "100644",
+        "bytes": 5130
+      },
+      {
+        "path": "miniprogram/miniprogram/services/build.ts",
+        "sha": "72ed69bab6ac61c2b415bffc40483f4093b8f307",
+        "mode": "100644",
+        "bytes": 35
+      },
+      {
+        "path": "miniprogram/tests/helpers/encounter.cjs",
+        "sha": "f07993785c25d9af06d543447b88ba35488c281c",
+        "mode": "100644",
+        "bytes": 2026
+      },
+      {
+        "path": "miniprogram/tests/helpers/encounter-http.cjs",
+        "sha": "8ea5b3bbc8410a9b39598b050105722c1784bbc7",
+        "mode": "100644",
+        "bytes": 6768
+      },
+      {
+        "path": "miniprogram/scripts/encounter-http.mjs",
+        "sha": "289fa96aae383949b01eb516453f4ee32ec654fb",
+        "mode": "100644",
+        "bytes": 790
+      },
+      {
+        "path": "miniprogram/scripts/evaluate-encounters.mjs",
+        "sha": "27ebedd53166a5afa55dcfbc5af7ef7b0512e719",
+        "mode": "100644",
+        "bytes": 4966
+      },
+      {
+        "path": "miniprogram/scripts/delivery-0486-fixtures.mjs",
+        "sha": "1484e8dd586035331eec6fa278b52495d99e8aad",
+        "mode": "100644",
+        "bytes": 6675
+      },
+      {
+        "path": "miniprogram/scripts/review-delivery-0486.mjs",
+        "sha": "670d7fed0ae4075147ee4ea5e3eb3b5025a3376d",
+        "mode": "100644",
+        "bytes": 7868
+      },
+      {
+        "path": "miniprogram/scripts/review-phone-layouts.mjs",
+        "sha": "43c7dcb9b314466e9ed068245a4ec76f9335408c",
+        "mode": "100644",
+        "bytes": 149965
+      },
+      {
+        "path": "miniprogram/miniprogram/pages/identify/index.wxss",
+        "sha": "20e7288984a0c464a4049d36d23fb3bb4300534f",
+        "mode": "100644",
+        "bytes": 60398
+      },
+      {
+        "path": "backend/.env.example",
+        "sha": "afe8b286e36d3841c50b63c39f53753b8f8ddaec",
+        "mode": "100644",
+        "bytes": 6954
+      },
+      {
+        "path": "backend/src/bird_audio/api.py",
+        "sha": "766637532a81a088927c81db05de75dc95a77561",
+        "mode": "100644",
+        "bytes": 14166
+      },
+      {
+        "path": "backend/src/bird_audio/app.py",
+        "sha": "b7cde2eb46e261ce4938e506448ffad1388a46c5",
+        "mode": "100644",
+        "bytes": 6599
+      },
+      {
+        "path": "backend/src/bird_audio/config.py",
+        "sha": "6081f6bd09a88c15605852839cf891e33f5d77b1",
+        "mode": "100644",
+        "bytes": 6532
+      },
+      {
+        "path": "backend/src/bird_audio/schemas.py",
+        "sha": "d2bf82139645953d6396d9e19b2eb0fd0b57615d",
+        "mode": "100644",
+        "bytes": 3119
+      },
+      {
+        "path": "backend/src/bird_business/app.py",
+        "sha": "5437a4e6b26afcf9b49d894c9229f58744038752",
+        "mode": "100644",
+        "bytes": 6196
+      },
+      {
+        "path": "backend/src/bird_business/photo_gateway.py",
+        "sha": "fc97be4e8aa33f5bfa4570d7f030a7afcf9347c0",
+        "mode": "100644",
+        "bytes": 12027
+      },
+      {
+        "path": "backend/src/bird_vision/api.py",
+        "sha": "d796dbfdaf175ebfab2c5120da54af0bb07128bb",
+        "mode": "100644",
+        "bytes": 24097
+      },
+      {
+        "path": "backend/src/bird_vision/schemas.py",
+        "sha": "c7199ac73a14f465656c417d7545064ec232d0ef",
+        "mode": "100644",
+        "bytes": 9238
+      },
+      {
+        "path": "backend/src/bird_common/evidence.py",
+        "sha": "04213a0ac10c1598d64ae2db52f5ea27e28b2468",
+        "mode": "100644",
+        "bytes": 2406
+      },
+      {
+        "path": "backend/src/bird_business/encounters.py",
+        "sha": "bf764841cf7d78e90784bb3ef7d3465b2d5f5154",
+        "mode": "100644",
+        "bytes": 1045
+      },
+      {
+        "path": "backend/tests/test_encounter_evidence.py",
+        "sha": "0094a8e5d01d4693d356c7da953c1ed18bd8d95b",
+        "mode": "100644",
+        "bytes": 7870
+      },
+      {
+        "path": "backend/scripts/test_encounter_http.py",
+        "sha": "8dc6c89832592f9d3192ab2befb533465eee552e",
+        "mode": "100644",
+        "bytes": 8469
+      },
+      {
+        "path": ".github/workflows/vision-backend-ci.yml",
+        "sha": "ec66a943a4f0865b1250cf4b12d92d589ff13a30",
+        "mode": "100644",
+        "bytes": 6353
+      },
+      {
+        "path": "backend/pyproject.toml",
+        "sha": "2917a82996b0d0243c001a8e566188eb8289de30",
+        "mode": "100644",
+        "bytes": 1795
+      },
+      {
+        "path": "backend/deploy/course/campus-8080.caddy",
+        "sha": "f984cdd56c35e31e55ebdc477f581947d0d8744c",
+        "mode": "100644",
+        "bytes": 1901
+      },
+      {
+        "path": "backend/deploy/course/bird-api.nginx",
+        "sha": "a33c8197c63ff56b6a4dac38e13b83533de6248b",
+        "mode": "100644",
+        "bytes": 1114
+      },
+      {
+        "path": "backend/deploy/course/bird-audio.service",
+        "sha": "f617bef57baca68a1d4041df59cddfefa0d13e6a",
+        "mode": "100644",
+        "bytes": 548
+      },
+      {
+        "path": "backend/deploy/course/ENCOUNTER-EVIDENCE.md",
+        "sha": "93198f69187b37ff12a462a973401823dd1d67f9",
+        "mode": "100644",
+        "bytes": 4198
+      },
+      {
+        "path": "README.md",
+        "sha": "4c39ebbb385f1b6f43d12bff1616f663bab17bd7",
+        "mode": "100644",
+        "bytes": 4716
+      },
+      {
+        "path": "miniprogram/README.md",
+        "sha": "5bde66f00ba57417b17f29e1f71aa7625e12c34b",
+        "mode": "100644",
+        "bytes": 13429
+      },
+      {
+        "path": "docs/DEV-STATE.md",
+        "sha": "77acc678b36bcdb9ce3a99b0a056c9b42c269007",
+        "mode": "100644",
+        "bytes": 1127
+      },
+      {
+        "path": "docs/client-delivery-0.4.86-20261207.md",
+        "sha": "fe928d2eb0b7bbfd635fe05ce3e4b280a6c3c9c6",
+        "mode": "100644",
+        "bytes": 4105
+      },
+      {
+        "path": "miniprogram/docs/NEXT-STEPS.md",
+        "sha": "bb20c347d4758028ac5a0005f2a0342f76756839",
+        "mode": "100644",
+        "bytes": 4068
+      },
+      {
+        "path": "miniprogram/docs/RESUME-HERE.md",
+        "sha": "77acc678b36bcdb9ce3a99b0a056c9b42c269007",
+        "mode": "100644",
+        "bytes": 1127
+      },
+      {
+        "path": "miniprogram/docs/REMAINING-WORK.md",
+        "sha": "bb20c347d4758028ac5a0005f2a0342f76756839",
+        "mode": "100644",
+        "bytes": 4068
+      },
+      {
+        "path": "miniprogram/docs/DELIVERY-0.4.86.md",
+        "sha": "bb20c347d4758028ac5a0005f2a0342f76756839",
+        "mode": "100644",
+        "bytes": 4068
+      },
+      {
+        "path": "miniprogram/docs/IMPLEMENTATION-0.4.86.md",
+        "sha": "3efa384fd49d723b2d8bf90f920354006001fa20",
+        "mode": "100644",
+        "bytes": 1460
+      },
+      {
+        "path": "miniprogram/docs/OPERATOR-0.4.86.md",
+        "sha": "90899160448ae2182ce770da44b9f773bedc915d",
+        "mode": "100644",
+        "bytes": 595
+      },
+      {
+        "path": "miniprogram/docs/WORK-STATE.json",
+        "sha": "b46b6a4f8aabe36985a9ca42a971d783ef02311b",
+        "mode": "100644",
+        "bytes": 761
+      },
+      {
+        "path": "miniprogram/docs/VERIFICATION-0.4.86.json",
+        "sha": "67599481bc6a2e331597e56fac6ac0ab7ce3af18",
+        "mode": "100644",
+        "bytes": 8594
+      },
+      {
+        "path": "miniprogram/docs/VISUAL-INTERACTION-REVIEW-0.4.86.md",
+        "sha": "8c182af7d698116072e31a55766616c587919380",
+        "mode": "100644",
+        "bytes": 753
+      },
+      {
+        "path": "miniprogram/docs/design/delivery-0.4.86/README.md",
+        "sha": "4d73c73b73def8d6bce83abdc609112e60c6f906",
+        "mode": "100644",
+        "bytes": 476
+      },
+      {
+        "path": "miniprogram/docs/design/delivery-0.4.86/review-results.json",
+        "sha": "cc0bea4d41620ddf60dd7d76c336af47049cc30d",
+        "mode": "100644",
+        "bytes": 135046
+      },
+      {
+        "path": "miniprogram/docs/design/delivery-0.4.86/source-review.jpg",
+        "sha": "a5bbc2211f6a22f4a3175c9517f781ad2a34f1f6",
+        "mode": "100644",
+        "bytes": 448964
+      },
+      {
+        "path": "docs/WIP-0.4.86.md",
+        "sha": "82718cc6e5567937102326cf9e3e45d630a3176f",
+        "mode": "100644",
+        "bytes": 921
+      },
+      {
+        "path": "miniprogram/docs/history/NEXT-STEPS-0.4.85.md",
+        "sha": "8af9c57ae8e9e136cf3eea00a51005769a5ab9ea",
+        "mode": "100644",
+        "bytes": 46871
+      }
+    ]
+  },
+  "ci": {
+    "status": "completed",
+    "allJobsPassed": true,
+    "event": "pull_request",
+    "sourceCommit": "1943612e467f7f96a46527b9c35c8b926a1cb287",
+    "checkoutCommit": "fc018983cfc5bb6861520b74f85b20ec90e67c1b",
+    "baseCommit": "f41a9bc76b5d2fbc14f61d9b94304dcad12d6f29",
+    "basis": "PR merge checkout of the exact published source head and unchanged upstream main; verified in run metadata and logs.",
+    "runIds": [
+      47786968079,
+      47786967979
+    ],
+    "jobIds": [
+      146519469107,
+      146519469130,
+      146519468605
+    ],
+    "clientTests": 1450,
+    "backendPassed": 901,
+    "backendSkipped": 57,
+    "backendCoverage": 87.97,
+    "editableSyncHTTPRequests": 53,
+    "mediaHTTPRequests": 68,
+    "encounterHTTPRequests": 19,
+    "realHTTPFailures": 0,
+    "controlledEvaluationCases": 14,
+    "controlledStatusMismatches": 0,
+    "nativeScoresChanged": 0,
+    "cpuCompatibility": "passed",
+    "runs": [
+      "https://github.com/bird-assistant/bird-assistant/actions/runs/47786968079",
+      "https://github.com/bird-assistant/bird-assistant/actions/runs/47786967979"
+    ]
+  },
+  "verification": {
+    "clients": {
+      "team": 1450
+    },
+    "backend": {
+      "passed": 901,
+      "skipped": 57,
+      "coverage": 87.97
+    },
+    "visualCasesPerVariant": 450,
+    "visualFlags": 0,
+    "packageGateBytes": 2097152,
+    "rawMainBytes": 2096326,
+    "rawFieldBytes": 2069970,
+    "rawEncounterBytes": 79008
+  },
+  "mainPolicy": {
+    "nonDocumentBlobsPreserved": 67,
+    "scope": "main仅README／docs，本轮未推广运行时代码"
+  },
+  "next": "E其余有明确需求与素材授权的产品工作，然后F联合真机检查；下项R813",
+  "open": [
+    "实际服务／模型／代理启用",
+    "真实两设备与独立标注质量／延迟／耗电／发热",
+    "团队审核合并",
+    "体验Upload"
+  ],
+  "localUpdateRequested": false
+}
