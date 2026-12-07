@@ -1,3 +1,5 @@
+> 最新候选 **0.4.85**：[当前交接与CI](docs/DEV-STATE.md) · [交付范围](docs/client-delivery-0.4.85-20261207.md) · [上游PR57](https://github.com/bird-assistant/bird-assistant/pull/57)。完整候选在版本分支；本次主分支仅更新文档索引，保留既有代码。
+
 # bird-assistant
 2026软工项目组！做一个观鸟助手
 

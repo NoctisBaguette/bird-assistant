@@ -1,0 +1,65 @@
+{
+  "version": "0.4.85",
+  "date": "2026-12-07",
+  "sourceCommit": "f4d392cda4eb62116471f520b29adb8110177da0",
+  "sourceTree": "66cee06d62ce28bc98cad671203b0c276e35fb54",
+  "sourceBranch": "fix/client-delivery-0.4.85-20261207",
+  "carrier": "fix/client-delivery-0.4.82-20261207",
+  "upstreamMain": "f41a9bc76b5d2fbc14f61d9b94304dcad12d6f29",
+  "pr": "https://github.com/bird-assistant/bird-assistant/pull/57",
+  "merged": false,
+  "ci": {
+    "status": "completed",
+    "allJobsPassed": true,
+    "event": "pull_request",
+    "sourceCommit": "f4d392cda4eb62116471f520b29adb8110177da0",
+    "checkoutCommit": "7aa3e5b3553841eb6d365ec63b09be3f6d365a60",
+    "baseCommit": "f41a9bc76b5d2fbc14f61d9b94304dcad12d6f29",
+    "basis": "GitHub PR merge checkout combines the exact published source head with unchanged team main; source head is verified by run metadata and logs.",
+    "runIds": [
+      47762293773,
+      47762293862
+    ],
+    "jobIds": [
+      146439351000,
+      146439350869,
+      146439351265
+    ],
+    "clientTests": 1430,
+    "backendPassed": 886,
+    "backendSkipped": 57,
+    "backendCoverage": 87.88,
+    "editableSyncHTTPRequests": 53,
+    "mediaHTTPRequests": 68,
+    "realHTTPFailures": 0,
+    "cpuCompatibility": "passed",
+    "runs": [
+      "https://github.com/bird-assistant/bird-assistant/actions/runs/47762293773",
+      "https://github.com/bird-assistant/bird-assistant/actions/runs/47762293862"
+    ]
+  },
+  "local": {
+    "client": 1430,
+    "backend": 886,
+    "skipped": 57,
+    "coverage": 87.89,
+    "mediaHTTP": 68,
+    "sourceVisual": 486,
+    "staffBrowser": 12,
+    "WCC": 68,
+    "WCSC": 78,
+    "mainSourceBytes": 2094984,
+    "fieldSourceBytes": 2068327,
+    "gateBytes": 2097152
+  },
+  "sourceReadback": {
+    "paths": 62,
+    "allBlobAndModeMatches": true,
+    "unscopedBlobChanges": 0
+  },
+  "hostedActivation": false,
+  "nativeAcceptance": "待验",
+  "realProviderPush": "待验；未发送真实消息",
+  "experienceUpload": "未确认",
+  "mainUpdate": "README/docs only; runtime preserved"
+}
