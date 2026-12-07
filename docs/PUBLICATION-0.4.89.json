@@ -1,0 +1,186 @@
+{
+  "version": "0.4.89",
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "status": "双仓0.4.89源码与冻结分支已发布；PR58开放，当前合并提交客户端CI通过；真机／托管／真实提供方／体验验收仍待完成",
+  "sourceCommits": {
+    "private": {
+      "repo": "NoctisBaguette/bird-assistant-miniprogram",
+      "sha": "80545042d2258f052d22f942479fc128d85f4bd9",
+      "tree": "726b06d6df3bd4a1b45ab5b202a1138e02585add",
+      "parent": "6ce6891108633126fd456cd53563db9405b7db1c",
+      "candidate": "fix/render-quality-investigation",
+      "frozen": "release/experience-0.4.89-20261207"
+    },
+    "team": {
+      "repo": "NoctisBaguette/bird-assistant",
+      "sha": "76ceecf7b42ef5459956ee72ec26c1cdeb4084ca",
+      "tree": "df6841261f8d8a09db48bc7c56f4a4278153136a",
+      "parent": "4eaa00e079bad16f43030aaabd4c9ce4a9f08b87",
+      "branch": "fix/client-delivery-0.4.89-20261207"
+    }
+  },
+  "teamPR": {
+    "number": 58,
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/58",
+    "state": "open",
+    "merged": false,
+    "head": "76ceecf7b42ef5459956ee72ec26c1cdeb4084ca",
+    "base": "28fb090aba866d04436de598fde311c7f6f3be43",
+    "mergeCommit": "15074cbe00cabc1451c97d2224940b0013527372",
+    "mergeTree": "df6841261f8d8a09db48bc7c56f4a4278153136a",
+    "maintainerCanModify": false
+  },
+  "previousPR": {
+    "number": 57,
+    "merged": true,
+    "mergeCommit": "28fb090aba866d04436de598fde311c7f6f3be43",
+    "tree": "5e7e992dedd380ea1d0ea392f95d3975ed3c4fb9",
+    "note": "Merged .88; .89 uses a new PR and does not rewrite the historical review"
+  },
+  "sourceScopeReadback": {
+    "private": {
+      "scoped": 117,
+      "outside": 0,
+      "shaMismatches": 0,
+      "modeMismatches": 0,
+      "truncated": false
+    },
+    "team": {
+      "scoped": 115,
+      "outside": 0,
+      "shaMismatches": 0,
+      "modeMismatches": 0,
+      "truncated": false
+    },
+    "basis": "Recursive Git tree readback against exact .88 baseline; every allowlisted blob SHA/mode matches local manifest, with zero changes outside scope"
+  },
+  "currentHeadCI": {
+    "status": "completed",
+    "conclusion": "success",
+    "source": "76ceecf7b42ef5459956ee72ec26c1cdeb4084ca",
+    "base": "28fb090aba866d04436de598fde311c7f6f3be43",
+    "mergeCommit": "15074cbe00cabc1451c97d2224940b0013527372",
+    "mergeTree": "df6841261f8d8a09db48bc7c56f4a4278153136a",
+    "checkoutMergeVerified": true,
+    "run": 47874932920,
+    "job": 146823960447,
+    "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/47874932920",
+    "client": {
+      "passed": 1525,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "WXML": 71,
+      "WXSS": 81
+    },
+    "cloud": {
+      "passed": 4,
+      "failed": 0,
+      "productionAuditVulnerabilities": 0
+    },
+    "backendWorkflow": "Not triggered for frontend/docs path-filter scope; .88 backend/CPU evidence retained for identical backend tree"
+  },
+  "retainedBackendEvidence": {
+    "basis": "No .89 backend changes; prior .88 jobs retained, not rerun for frontend/docs-only PR",
+    "tree": "876105ce12026c78104978751968c1b432da334b",
+    "sameAs088": true,
+    "run": 47845715723,
+    "jobs": [
+      146720822061,
+      146720822680
+    ],
+    "passed": 901,
+    "skipped": 57,
+    "coveragePercent": 87.97,
+    "cpuPassed": 94,
+    "http": {
+      "sync": 53,
+      "media": 68,
+      "encounter": 19,
+      "controlledPolicyDecisions": 14
+    }
+  },
+  "localChecks": {
+    "private": 1523,
+    "team": 1525,
+    "newRegressions": 13,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "templates": {
+      "private": {
+        "WXML": 79,
+        "WXSS": 89
+      },
+      "team": {
+        "WXML": 71,
+        "WXSS": 81
+      }
+    }
+  },
+  "visual": {
+    "visibleScreens": 35,
+    "components": 33,
+    "sourceBodies": 36,
+    "distinctStatesPerThemePerVariant": 654,
+    "stress": {
+      "states": 64,
+      "windows": 10,
+      "themes": 2
+    },
+    "scrollObservationsPerTheme": 236,
+    "totalChecks": 4368,
+    "checksContainPhaseOverlap": true,
+    "untriaged": 0,
+    "rawFlagsPreserved": true,
+    "imageURLsDecoded": 199,
+    "realCssJellySamples": 12,
+    "basis": "Production-source browser projections and explicit review, not native screenshots or real-provider accuracy",
+    "gallery": "docs/design/visual-0.4.89/README.md",
+    "coverage": "docs/design/visual-0.4.89/coverage.json",
+    "feedback": "docs/design/visual-0.4.89/feedback/feedback.json"
+  },
+  "package": {
+    "rawMain": {
+      "private": 2086264,
+      "team": 2097035
+    },
+    "limit": 2097152,
+    "gateRaised": false,
+    "teamRawHeadroom": 117,
+    "actualUploadBytes": null
+  },
+  "documentationMain": {
+    "private": {
+      "parent": "c1fec9955d5b58ece7de06c179458e93aa960dac",
+      "nonDocumentBlobsPreserved": 223
+    },
+    "team": {
+      "parent": "9809b82117f11a9888fe7c622ab7085620f5a627",
+      "nonDocumentBlobsPreserved": 67
+    },
+    "allowedPaths": "README.md and root docs/** only",
+    "publicationMethod": "Expected-parent non-forced ref update after complete tree/SHA/mode proof; final documentation commit IDs are obtained from live main refs"
+  },
+  "nativeAccepted": false,
+  "hostedActivationVerified": false,
+  "realProviderAccuracyMeasured": false,
+  "experienceUploaded": false,
+  "localTestRequested": false,
+  "open": [
+    "Native rendering, actual hit testing, gesture feel/FPS, map/camera/canvas/font/keyboard/OS/media/quota/relaunch acceptance",
+    "Two-account/two-device permissions, revocation and original/media recovery",
+    "Hosted H5/business/sync/media/encounter deployment and provider/notification receipts",
+    "Team review and merge; experience Upload",
+    "Paid-font rights, selected admin scope and ticket destination"
+  ],
+  "findings": "R852–R873",
+  "nextTrackingId": "R874",
+  "original48AndAllHistoryPreserved": true,
+  "nextActions": [
+    "Continue hosted/provider and remaining Finder/AI work that can be completed with available access",
+    "Use the prepared focused original-project native checkpoint when chosen; no inferred Compile or Upload",
+    "Keep unresolved product decisions visible and record actual deployment/acceptance receipts"
+  ]
+}
