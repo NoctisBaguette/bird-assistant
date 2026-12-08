@@ -1,0 +1,408 @@
+{
+  "version": "0.4.92",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "clients": {
+    "private": 1601,
+    "newChecks": 18,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "team": 1603
+  },
+  "compiler": {
+    "private": {
+      "WXML": 79,
+      "WXSS": 89
+    },
+    "team": {
+      "WXML": 71,
+      "WXSS": 81
+    }
+  },
+  "backend": {
+    "passed": 952,
+    "skipped": 57,
+    "coverage": 88.05,
+    "newCases": 32,
+    "fresh": true,
+    "finalPromptFocusedCases": 104
+  },
+  "http": {
+    "private": {
+      "version": "0.4.92",
+      "cases": 8,
+      "capabilityGETs": 8,
+      "proposalPOSTs": 6,
+      "accounts": 2,
+      "failures": 0,
+      "actualHTTP": true,
+      "compiledController": true,
+      "oneUndoRedo": true,
+      "readOnlyReferences": true,
+      "oldServiceNoContextSend": true,
+      "externalProviders": false,
+      "provider": "controlled fixture"
+    },
+    "team": {
+      "version": "0.4.92",
+      "cases": 8,
+      "capabilityGETs": 8,
+      "proposalPOSTs": 6,
+      "accounts": 2,
+      "failures": 0,
+      "actualHTTP": true,
+      "compiledController": true,
+      "oneUndoRedo": true,
+      "readOnlyReferences": true,
+      "oldServiceNoContextSend": true,
+      "externalProviders": false,
+      "provider": "controlled fixture"
+    }
+  },
+  "visual": {
+    "private": {
+      "light": {
+        "initialStates": 96,
+        "observations": 704,
+        "flags": {
+          "small": 0,
+          "clipped": 0,
+          "overlap": 0,
+          "icons": 0,
+          "missing": 0,
+          "fidelity": 0,
+          "error": 0
+        },
+        "focusedStates": 96,
+        "focusedFailures": 0,
+        "dragTargetMin": 44,
+        "feedbackBasis": "instant applied CSS state; animation timing/FPS/touches are unmeasured"
+      },
+      "dark": {
+        "initialStates": 96,
+        "observations": 704,
+        "flags": {
+          "small": 0,
+          "clipped": 0,
+          "overlap": 0,
+          "icons": 0,
+          "missing": 0,
+          "fidelity": 0,
+          "error": 0
+        },
+        "focusedStates": 96,
+        "focusedFailures": 0,
+        "dragTargetMin": 44,
+        "feedbackBasis": "instant applied CSS state; animation timing/FPS/touches are unmeasured"
+      }
+    },
+    "team": {
+      "light": {
+        "initialStates": 96,
+        "observations": 704,
+        "flags": {
+          "small": 0,
+          "clipped": 0,
+          "overlap": 0,
+          "icons": 0,
+          "missing": 0,
+          "fidelity": 0,
+          "error": 0
+        },
+        "focusedStates": 96,
+        "focusedFailures": 0,
+        "dragTargetMin": 44,
+        "feedbackBasis": "instant applied CSS state; animation timing/FPS/touches are unmeasured"
+      },
+      "dark": {
+        "initialStates": 96,
+        "observations": 704,
+        "flags": {
+          "small": 0,
+          "clipped": 0,
+          "overlap": 0,
+          "icons": 0,
+          "missing": 0,
+          "fidelity": 0,
+          "error": 0
+        },
+        "focusedStates": 96,
+        "focusedFailures": 0,
+        "dragTargetMin": 44,
+        "feedbackBasis": "instant applied CSS state; animation timing/FPS/touches are unmeasured"
+      }
+    }
+  },
+  "packages": {
+    "private": {
+      "measurement": "Raw directory bytes before native TypeScript compilation, minification and packOptions; not upload size.",
+      "packages": [
+        {
+          "name": "main",
+          "files": 377,
+          "sourceBytes": 2079156
+        },
+        {
+          "name": "field",
+          "files": 132,
+          "sourceBytes": 2090886
+        },
+        {
+          "name": "typography",
+          "files": 23,
+          "sourceBytes": 1705826
+        },
+        {
+          "name": "typography-hand",
+          "files": 15,
+          "sourceBytes": 1767061
+        },
+        {
+          "name": "typography-brush",
+          "files": 15,
+          "sourceBytes": 1950977
+        },
+        {
+          "name": "journal",
+          "files": 135,
+          "sourceBytes": 812021
+        },
+        {
+          "name": "paper-art-a",
+          "files": 14,
+          "sourceBytes": 1233977
+        },
+        {
+          "name": "paper-art-b",
+          "files": 17,
+          "sourceBytes": 1534258
+        },
+        {
+          "name": "paper-art-c",
+          "files": 14,
+          "sourceBytes": 1229046
+        },
+        {
+          "name": "typography-running",
+          "files": 15,
+          "sourceBytes": 1413952
+        },
+        {
+          "name": "typography-cursive",
+          "files": 15,
+          "sourceBytes": 1443166
+        },
+        {
+          "name": "calendar-art",
+          "files": 12,
+          "sourceBytes": 762681
+        },
+        {
+          "name": "travel",
+          "files": 11,
+          "sourceBytes": 356281
+        },
+        {
+          "name": "encounter",
+          "files": 8,
+          "sourceBytes": 85244
+        },
+        {
+          "name": "personal",
+          "files": 8,
+          "sourceBytes": 124827
+        },
+        {
+          "name": "portable",
+          "files": 9,
+          "sourceBytes": 58079
+        }
+      ],
+      "mainHeadroom": 17996,
+      "nativeUploadMeasured": false
+    },
+    "team": {
+      "measurement": "Raw directory bytes before native TypeScript compilation, minification and packOptions; not upload size.",
+      "packages": [
+        {
+          "name": "main",
+          "files": 379,
+          "sourceBytes": 2089927
+        },
+        {
+          "name": "field",
+          "files": 132,
+          "sourceBytes": 2090886
+        },
+        {
+          "name": "journal",
+          "files": 135,
+          "sourceBytes": 811234
+        },
+        {
+          "name": "calendar-art",
+          "files": 12,
+          "sourceBytes": 762681
+        },
+        {
+          "name": "travel",
+          "files": 11,
+          "sourceBytes": 356281
+        },
+        {
+          "name": "encounter",
+          "files": 8,
+          "sourceBytes": 85244
+        },
+        {
+          "name": "personal",
+          "files": 8,
+          "sourceBytes": 124827
+        },
+        {
+          "name": "portable",
+          "files": 9,
+          "sourceBytes": 58079
+        }
+      ],
+      "mainHeadroom": 7225,
+      "nativeUploadMeasured": false
+    }
+  },
+  "acceptance": {
+    "native": false,
+    "realProviderQuality": false,
+    "hostedActivation": false,
+    "merge": false,
+    "wechatUpload": false,
+    "localTestRequested": false
+  },
+  "nextTrackingId": "R915",
+  "currentCI": {
+    "repository": "bird-assistant/bird-assistant",
+    "event": "pull_request",
+    "head": "3f29b44f75620b401e7935a839bd94186bda5acf",
+    "mergeProof": {
+      "merge": "4ea8e5151e5822b922fec301d70bdb07ac7c3b08",
+      "tree": "bb851324f37d094a564ea4f5922f82702729a837",
+      "parents": [
+        "28fb090aba866d04436de598fde311c7f6f3be43",
+        "3f29b44f75620b401e7935a839bd94186bda5acf"
+      ],
+      "head": "3f29b44f75620b401e7935a839bd94186bda5acf",
+      "base": "28fb090aba866d04436de598fde311c7f6f3be43"
+    },
+    "allJobsSuccessful": true,
+    "runs": [
+      {
+        "id": 47989218105,
+        "name": "native-client-ci",
+        "jobs": [
+          {
+            "id": 147217087738,
+            "name": "verify",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 47989218056,
+        "name": "vision-backend-ci",
+        "jobs": [
+          {
+            "id": 147217087514,
+            "name": "Real dependency compatibility (CPU only)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 147217087941,
+            "name": "test",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "jobs": [
+      {
+        "key": "client",
+        "id": 147217087738,
+        "run": 47989218105,
+        "excerpts": [
+          "2026-12-08T04:47:28.8313726Z HEAD is now at 4ea8e51 Merge 3f29b44f75620b401e7935a839bd94186bda5acf into 28fb090aba866d04436de598fde311c7f6f3be43",
+          "2026-12-08T04:47:29.7574906Z (node:2319) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.",
+          "2026-12-08T04:47:31.5428135Z found 0 vulnerabilities",
+          "2026-12-08T04:47:33.9214419Z PASS: routes, config, assets, handlers, strict WXML attributes/expressions/tag balance native component class selectors, package resources and service boundaries. DevTools compilation still required.",
+          "2026-12-08T04:47:39.9753695Z PASS: bundled WeChat WCC compiled 71 WXML files; WCSC compiled 81 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+          "2026-12-08T04:47:58.1300074Z PASS: 1603 passed; 0 failed; 0 cancelled; 0 skipped (1603 tests).",
+          "2026-12-08T04:48:00.5210060Z found 0 vulnerabilities",
+          "2026-12-08T04:48:01.4505178Z found 0 vulnerabilities"
+        ],
+        "checkoutVerified": true
+      },
+      {
+        "key": "backend",
+        "id": 147217087941,
+        "run": 47989218056,
+        "excerpts": [
+          "2026-12-08T04:47:28.5853384Z HEAD is now at 4ea8e51 Merge 3f29b44f75620b401e7935a839bd94186bda5acf into 28fb090aba866d04436de598fde311c7f6f3be43",
+          "2026-12-08T04:47:47.4902176Z All checks passed!",
+          "2026-12-08T04:47:47.4978315Z 1 file already formatted",
+          "2026-12-08T04:47:47.5358660Z All checks passed!",
+          "2026-12-08T04:47:47.5582424Z 26 files already formatted",
+          "2026-12-08T04:49:44.9998932Z _______________ coverage: platform linux, python 3.14.4-final-0 ________________",
+          "2026-12-08T04:49:45.0034984Z Required test coverage of 80% reached. Total coverage: 88.05%",
+          "2026-12-08T04:49:45.0035193Z 952 passed, 57 skipped in 99.38s (0:01:39)",
+          "2026-12-08T04:50:09.2847873Z {\"controlledProviderCalls\": 3, \"externalProviders\": false}",
+          "2026-12-08T04:50:14.2185371Z {\"version\":\"0.4.92\",\"cases\":8,\"capabilityGETs\":8,\"proposalPOSTs\":6,\"accounts\":2,\"failures\":0,\"actualHTTP\":true,\"compiledController\":true,\"oneUndoRedo\":true,\"readOnlyReferences\":true,\"oldServiceNoContextSend\":true,\"externalProviders\":false,\"provider\":\"controlled fixture\"}",
+          "2026-12-08T04:50:14.3845777Z {\"controlledProviderCalls\": 6, \"externalProviders\": false}",
+          "2026-12-08T04:50:19.8890863Z           \"note\": \"candidate passed configured open-set gates; user confirmation is still required\"",
+          "2026-12-08T04:50:20.0706527Z   \"message\": \"GPU acceptance requires DEVICE=cuda, DETECTOR_BACKEND=yolo, SPECIES_BACKEND=bioclip\"",
+          "2026-12-08T04:50:21.3387909Z 190 files already formatted"
+        ],
+        "checkoutVerified": true
+      },
+      {
+        "key": "cpu",
+        "id": 147217087514,
+        "run": 47989218056,
+        "excerpts": [
+          "2026-12-08T04:47:28.7923282Z HEAD is now at 4ea8e51 Merge 3f29b44f75620b401e7935a839bd94186bda5acf into 28fb090aba866d04436de598fde311c7f6f3be43",
+          "2026-12-08T04:47:37.3118586Z (node:2124) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.",
+          "2026-12-08T04:47:40.8264016Z Looking in links: https://download.pytorch.org/whl/cpu/torch/, https://download.pytorch.org/whl/cpu/torchvision/",
+          "2026-12-08T04:47:43.7816008Z Collecting open_clip_torch==3.2.0 (from -r requirements-cpu-test-lock.txt (line 41))",
+          "2026-12-08T04:47:46.9340732Z Collecting torch==2.10.0+cpu (from -r requirements-cpu-test-lock.txt (line 73))",
+          "2026-12-08T04:47:47.3372045Z Collecting torchvision==0.25.0+cpu (from -r requirements-cpu-test-lock.txt (line 74))",
+          "2026-12-08T04:47:47.3979058Z   Using cached torchvision-0.25.0%2Bcpu-cp314-cp314-manylinux_2_28_x86_64.whl (1.9 MB)",
+          "2026-12-08T04:47:48.9862612Z Installing collected packages: mpmath, websockets, wcwidth, uvloop, urllib3, tzdata, typing_extensions, truststore, tqdm, sympy, six, setuptools, safetensors, ruff, regex, PyYAML, python-multipart, python-dotenv, pyparsing, Pygments, psutil, prometheus_client, polars-runtime-32, pluggy, pillow, packaging, numpy, networkx, MarkupSafe, kiwisolver, iniconfig, idna, httptools, hf-xet, h11, fsspec, fonttools, filelock, cycler, coverage, click, charset-normalizer, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, scipy, requests, python-dateutil, pytest, pydantic_core, polars, opentelemetry-api, opencv-python, lap, Jinja2, httpcore2, httpcore, ftfy, contourpy, anyio, watchfiles, torch, starlette, pytest-cov, pytest-asyncio, pydantic, matplotlib, httpx2, httpx, ultralytics-thop, torchvision, pydantic-settings, huggingface_hub, fastapi, ultralytics, timm, open_clip_torch",
+          "2026-12-08T04:48:28.7878424Z Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.4 PyYAML-6.0.3 Pygments-2.21.0 annotated-doc-0.0.5 annotated-types-0.8.0 anyio-4.15.1 certifi-2026.10.23 charset-normalizer-3.5.2 click-8.5.0 contourpy-1.4.0 coverage-7.17.0 cycler-0.12.1 fastapi-0.161.1 filelock-4.2.4 fonttools-4.67.0 fsspec-2026.9.0 ftfy-6.3.1 h11-0.16.0 hf-xet-1.7.0 httpcore-1.0.9 httpcore2-2.16.0 httptools-0.9.0 httpx-0.28.1 httpx2-2.16.0 huggingface_hub-2.3.0 idna-3.20 iniconfig-2.3.1 kiwisolver-1.5.1 lap-0.5.13 matplotlib-3.11.2 mpmath-1.3.0 networkx-3.7 numpy-2.5.4 open_clip_torch-3.2.0 opencv-python-5.0.0.93 opentelemetry-api-1.45.1 packaging-26.3 pillow-12.3.0 pluggy-1.7.0 polars-2.0.0 polars-runtime-32-2.0.0 prometheus_client-0.26.0 psutil-7.2.2 pydantic-2.14.1 pydantic-settings-2.16.1 pydantic_core-2.50.1 pyparsing-3.3.3 pytest-9.1.1 pytest-asyncio-1.4.0 pytest-cov-7.1.0 python-dateutil-3.0.0 python-dotenv-1.2.4 python-multipart-0.0.32 regex-2026.9.29 requests-2.34.2 ruff-0.17.2 safetensors-0.8.0 scipy-1.18.1 setuptools-84.2.1 six-1.17.0 starlette-1.9.0 sympy-1.14.0 timm-1.0.30 torch-2.10.0+cpu torchvision-0.25.0+cpu tqdm-4.70.1 truststore-0.10.5 typing-inspection-0.4.4 typing_extensions-4.16.0 tzdata-2026.5 ultralytics-8.4.0 ultralytics-thop-2.2.3 urllib3-2.8.0 uvicorn-0.54.0 uvloop-0.23.0 watchfiles-1.3.0 wcwidth-0.9.3 websockets-17.3",
+          "2026-12-08T04:48:31.1109069Z \u001b[36;1mimport torchvision\u001b[0m",
+          "2026-12-08T04:48:31.1109789Z \u001b[36;1mfrom bird_vision.tracking import ByteTrackAdapter\u001b[0m",
+          "2026-12-08T04:48:31.1110956Z \u001b[36;1massert torchvision.ops.nms(boxes, torch.tensor([0.9, 0.8]), 0.5).tolist() == [0]\u001b[0m",
+          "2026-12-08T04:48:31.1111554Z \u001b[36;1mtracker = ByteTrackAdapter(\u001b[0m",
+          "2026-12-08T04:48:31.1118861Z \u001b[36;1mprint(f\"CPU compatibility passed: torch={torch.__version__}, torchvision={torchvision.__version__}\")\u001b[0m",
+          "2026-12-08T04:48:33.5353958Z CPU compatibility passed: torch=2.10.0+cpu, torchvision=0.25.0+cpu",
+          "2026-12-08T04:48:38.5993276Z 94 passed in 3.45s"
+        ],
+        "checkoutVerified": true
+      }
+    ],
+    "metrics": {
+      "clientTests": 1603,
+      "WXML": 71,
+      "WXSS": 81,
+      "backendPassed": 952,
+      "backendSkipped": 57,
+      "backendCoverage": 88.05,
+      "python": "3.14.4",
+      "cpuDependencyTests": 94,
+      "torch": "2.10.0+cpu",
+      "torchvision": "0.25.0+cpu",
+      "externalProviderQualityVerified": false,
+      "nativeAcceptance": false
+    }
+  }
+}
