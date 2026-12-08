@@ -1,0 +1,488 @@
+{
+  "version": "0.4.90",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "status": "双仓0.4.90源码／冻结检查点已发布，PR58当前合并提交客户端CI通过；真机／托管／提供方／体验验收仍待完成",
+  "sourceCommits": {
+    "private": {
+      "repo": "NoctisBaguette/bird-assistant-miniprogram",
+      "sha": "9c0d8005e1b928ef15aea4f6300b10e7fb8c40bb",
+      "tree": "34aa5bbb969ed0203780ee435796f142930a133e",
+      "parent": "c91fedb4e3fa7bf68dc529a553754a1b28b11a0e",
+      "baseline089": "80545042d2258f052d22f942479fc128d85f4bd9",
+      "candidate": "fix/render-quality-investigation",
+      "frozen": "release/experience-0.4.90-20261208"
+    },
+    "team": {
+      "repo": "NoctisBaguette/bird-assistant",
+      "sha": "2dd43f897386913c9dc1f7eea80895f7456a903d",
+      "tree": "d80363c524720bf43f6f1bf3a5feb8b32d63e894",
+      "parent": "f667665e62209572569e0e25ec76ade19a5cadcc",
+      "baseline089": "76ceecf7b42ef5459956ee72ec26c1cdeb4084ca",
+      "carrier": "fix/client-delivery-0.4.89-20261207",
+      "alias": "fix/client-delivery-0.4.90-20261208"
+    }
+  },
+  "teamPR": {
+    "number": 58,
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/58",
+    "state": "open",
+    "merged": false,
+    "head": "2dd43f897386913c9dc1f7eea80895f7456a903d",
+    "base": "28fb090aba866d04436de598fde311c7f6f3be43",
+    "mergeCommit": "76803b1b909e2d8776e524d9a58f1188a3469091",
+    "mergeTree": "d80363c524720bf43f6f1bf3a5feb8b32d63e894",
+    "title": "0.4.90：全应用视觉复查与草稿／取消交互恢复",
+    "cumulativeChangedPaths": 154,
+    "note": "Open .89-named carrier advances to .90; exact .89 commits and evidence remain in historical receipts"
+  },
+  "scopeBaseVersion": "0.4.89",
+  "sourceScopeReadback": {
+    "private": {
+      "scoped": 49,
+      "shaModeMismatches": 0,
+      "outsideScope": 0,
+      "truncated": false
+    },
+    "team": {
+      "scoped": 52,
+      "shaModeMismatches": 0,
+      "outsideScope": 0,
+      "truncated": false
+    },
+    "basis": "Complete recursive trees; all scoped local blob SHAs/modes match, zero changes outside49/52 paths"
+  },
+  "currentHeadCI": {
+    "source": "2dd43f897386913c9dc1f7eea80895f7456a903d",
+    "base": "28fb090aba866d04436de598fde311c7f6f3be43",
+    "mergeCommit": "76803b1b909e2d8776e524d9a58f1188a3469091",
+    "mergeTree": "d80363c524720bf43f6f1bf3a5feb8b32d63e894",
+    "run": 47966745075,
+    "job": 147142363996,
+    "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/47966745075",
+    "conclusion": "success",
+    "checkoutMergeVerified": true,
+    "client": {
+      "passed": 1553,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "WXML": 71,
+      "WXSS": 81
+    },
+    "cloud": {
+      "passed": 4,
+      "failed": 0,
+      "productionAuditVulnerabilities": 0
+    },
+    "backend": "Not triggered for frontend/docs scope; identical-backend .88 evidence retained separately"
+  },
+  "checks": {
+    "version": "0.4.90",
+    "date": "2026-12-08",
+    "timezone": "Asia/Shanghai",
+    "basis": "Source/controller checks and browser geometry; native rendering, gestures/FPS and real providers remain separate",
+    "clients": {
+      "private": 1551,
+      "team": 1553,
+      "newBehaviorTests": 28,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "baselineRegressionProof": {
+      "version": "0.4.89",
+      "selected": 10,
+      "failedBefore": 10,
+      "passedAfter": 10,
+      "fullNewSuitePassed": 28
+    },
+    "compiler": {
+      "private": {
+        "WXML": 79,
+        "WXSS": 89
+      },
+      "team": {
+        "WXML": 71,
+        "WXSS": 81
+      }
+    },
+    "visual": {
+      "changedScreenRoutes": [
+        "field/notes/index",
+        "field/media-studio/index",
+        "encounter/review/index"
+      ],
+      "states": 43,
+      "windows": 6,
+      "themes": 2,
+      "variants": 2,
+      "initialViews": 1032,
+      "totalChecks": 3104,
+      "scrollAndInitialOverlap": true,
+      "phases": [
+        {
+          "variant": "private",
+          "theme": "light",
+          "cases": 776,
+          "sourceWindows": 258,
+          "rawOverlapFlags": 364,
+          "reviewedOverlapException": "Sibling pin/more above their own full-card open target, with separate handlers and labelled44px controls",
+          "rawOtherFlags": {
+            "small": 0,
+            "clipped": 0,
+            "icons": 0,
+            "missing": 0,
+            "fidelity": 0
+          },
+          "untriaged": 0,
+          "refresh": [
+            {
+              "reason": "Consent fixtures now reflect the production busy lock behind their themed dialog",
+              "states": [
+                "studioResetConsent",
+                "studioOriginalConsent",
+                "studioWithdrawConsent",
+                "studioPrivateConsent",
+                "encounterLinkConsent",
+                "encounterAnalyzeConsent",
+                "encounterOriginalConsent",
+                "encounterJSONConsent",
+                "encounterResetConsent",
+                "encounterBringBackConsent",
+                "encounterRemoveReportConsent",
+                "encounterCleanupConsent"
+              ],
+              "removed": 216,
+              "added": 216
+            },
+            {
+              "reason": "Explicit media caption/count classes keep the thumbnail caption to one line and the count intact",
+              "states": [
+                "studioPost",
+                "studioPrivate",
+                "studioPrepared",
+                "studioBusy",
+                "studioError",
+                "studioLong",
+                "studioKeyboard",
+                "studioResetConsent",
+                "studioOriginalConsent",
+                "studioPrivateConsent",
+                "studioCancelledReturn"
+              ],
+              "removed": 210,
+              "added": 210
+            }
+          ]
+        },
+        {
+          "variant": "private",
+          "theme": "dark",
+          "cases": 776,
+          "sourceWindows": 258,
+          "rawOverlapFlags": 364,
+          "reviewedOverlapException": "Sibling pin/more above their own full-card open target, with separate handlers and labelled44px controls",
+          "rawOtherFlags": {
+            "small": 0,
+            "clipped": 0,
+            "icons": 0,
+            "missing": 0,
+            "fidelity": 0
+          },
+          "untriaged": 0,
+          "refresh": [
+            {
+              "reason": "Consent fixtures now reflect the production busy lock behind their themed dialog",
+              "states": [
+                "studioResetConsent",
+                "studioOriginalConsent",
+                "studioWithdrawConsent",
+                "studioPrivateConsent",
+                "encounterLinkConsent",
+                "encounterAnalyzeConsent",
+                "encounterOriginalConsent",
+                "encounterJSONConsent",
+                "encounterResetConsent",
+                "encounterBringBackConsent",
+                "encounterRemoveReportConsent",
+                "encounterCleanupConsent"
+              ],
+              "removed": 216,
+              "added": 216
+            },
+            {
+              "reason": "Explicit media caption/count classes keep the thumbnail caption to one line and the count intact",
+              "states": [
+                "studioPost",
+                "studioPrivate",
+                "studioPrepared",
+                "studioBusy",
+                "studioError",
+                "studioLong",
+                "studioKeyboard",
+                "studioResetConsent",
+                "studioOriginalConsent",
+                "studioPrivateConsent",
+                "studioCancelledReturn"
+              ],
+              "removed": 210,
+              "added": 210
+            }
+          ]
+        },
+        {
+          "variant": "team",
+          "theme": "light",
+          "cases": 776,
+          "sourceWindows": 258,
+          "rawOverlapFlags": 364,
+          "reviewedOverlapException": "Sibling pin/more above their own full-card open target, with separate handlers and labelled44px controls",
+          "rawOtherFlags": {
+            "small": 0,
+            "clipped": 0,
+            "icons": 0,
+            "missing": 0,
+            "fidelity": 0
+          },
+          "untriaged": 0,
+          "refresh": [
+            {
+              "reason": "Consent fixtures now reflect the production busy lock behind their themed dialog",
+              "states": [
+                "studioResetConsent",
+                "studioOriginalConsent",
+                "studioWithdrawConsent",
+                "studioPrivateConsent",
+                "encounterLinkConsent",
+                "encounterAnalyzeConsent",
+                "encounterOriginalConsent",
+                "encounterJSONConsent",
+                "encounterResetConsent",
+                "encounterBringBackConsent",
+                "encounterRemoveReportConsent",
+                "encounterCleanupConsent"
+              ],
+              "removed": 216,
+              "added": 216
+            },
+            {
+              "reason": "Explicit media caption/count classes keep the thumbnail caption to one line and the count intact",
+              "states": [
+                "studioPost",
+                "studioPrivate",
+                "studioPrepared",
+                "studioBusy",
+                "studioError",
+                "studioLong",
+                "studioKeyboard",
+                "studioResetConsent",
+                "studioOriginalConsent",
+                "studioPrivateConsent",
+                "studioCancelledReturn"
+              ],
+              "removed": 210,
+              "added": 210
+            }
+          ]
+        },
+        {
+          "variant": "team",
+          "theme": "dark",
+          "cases": 776,
+          "sourceWindows": 258,
+          "rawOverlapFlags": 364,
+          "reviewedOverlapException": "Sibling pin/more above their own full-card open target, with separate handlers and labelled44px controls",
+          "rawOtherFlags": {
+            "small": 0,
+            "clipped": 0,
+            "icons": 0,
+            "missing": 0,
+            "fidelity": 0
+          },
+          "untriaged": 0,
+          "refresh": [
+            {
+              "reason": "Consent fixtures now reflect the production busy lock behind their themed dialog",
+              "states": [
+                "studioResetConsent",
+                "studioOriginalConsent",
+                "studioWithdrawConsent",
+                "studioPrivateConsent",
+                "encounterLinkConsent",
+                "encounterAnalyzeConsent",
+                "encounterOriginalConsent",
+                "encounterJSONConsent",
+                "encounterResetConsent",
+                "encounterBringBackConsent",
+                "encounterRemoveReportConsent",
+                "encounterCleanupConsent"
+              ],
+              "removed": 216,
+              "added": 216
+            },
+            {
+              "reason": "Explicit media caption/count classes keep the thumbnail caption to one line and the count intact",
+              "states": [
+                "studioPost",
+                "studioPrivate",
+                "studioPrepared",
+                "studioBusy",
+                "studioError",
+                "studioLong",
+                "studioKeyboard",
+                "studioResetConsent",
+                "studioOriginalConsent",
+                "studioPrivateConsent",
+                "studioCancelledReturn"
+              ],
+              "removed": 210,
+              "added": 210
+            }
+          ]
+        }
+      ],
+      "untriaged": 0,
+      "rawFlagsRetained": true,
+      "tagVisibleHeight": {
+        "before": 28,
+        "after": 44,
+        "button": 44,
+        "railBefore": 28,
+        "railAfter": 48,
+        "sameTextColors": true
+      },
+      "mediaCaption": {
+        "cases": 24,
+        "failures": 0,
+        "completeOriginalNameRetainedInItemRow": true
+      },
+      "priorWholeAppCoverage": "0.4.89 review:35 visible screens/33 components,654 full states per theme per variant; retained evidence, not rerun as the .90 focused set"
+    },
+    "package": {
+      "main": {
+        "private": 2086264,
+        "team": 2097035
+      },
+      "limit": 2097152,
+      "gateRaised": false,
+      "actualUploadBytes": null,
+      "field": 2086641,
+      "encounter": 85244
+    },
+    "backend": "Unchanged; .88 backend901/57/87.97%,CPU94 and HTTP53/68/19 retained for the same tree, not new .90 backend jobs",
+    "ci": {
+      "source": "2dd43f897386913c9dc1f7eea80895f7456a903d",
+      "base": "28fb090aba866d04436de598fde311c7f6f3be43",
+      "mergeCommit": "76803b1b909e2d8776e524d9a58f1188a3469091",
+      "mergeTree": "d80363c524720bf43f6f1bf3a5feb8b32d63e894",
+      "run": 47966745075,
+      "job": 147142363996,
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/47966745075",
+      "conclusion": "success",
+      "checkoutMergeVerified": true,
+      "client": {
+        "passed": 1553,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "WXML": 71,
+        "WXSS": 81
+      },
+      "cloud": {
+        "passed": 4,
+        "failed": 0,
+        "productionAuditVulnerabilities": 0
+      },
+      "backend": "Not triggered for frontend/docs scope; identical-backend .88 evidence retained separately"
+    },
+    "nativeAccepted": false,
+    "hostedActivationVerified": false,
+    "experienceUploaded": false,
+    "localTestRequested": false,
+    "findings": "R874–R886",
+    "nextTrackingId": "R887",
+    "currentHeadCI": {
+      "source": "2dd43f897386913c9dc1f7eea80895f7456a903d",
+      "base": "28fb090aba866d04436de598fde311c7f6f3be43",
+      "mergeCommit": "76803b1b909e2d8776e524d9a58f1188a3469091",
+      "mergeTree": "d80363c524720bf43f6f1bf3a5feb8b32d63e894",
+      "run": 47966745075,
+      "job": 147142363996,
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/47966745075",
+      "conclusion": "success",
+      "checkoutMergeVerified": true,
+      "client": {
+        "passed": 1553,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "WXML": 71,
+        "WXSS": 81
+      },
+      "cloud": {
+        "passed": 4,
+        "failed": 0,
+        "productionAuditVulnerabilities": 0
+      },
+      "backend": "Not triggered for frontend/docs scope; identical-backend .88 evidence retained separately"
+    },
+    "publishedSourceCommits": {
+      "private": "9c0d8005e1b928ef15aea4f6300b10e7fb8c40bb",
+      "team": "2dd43f897386913c9dc1f7eea80895f7456a903d"
+    }
+  },
+  "retainedBackend": {
+    "tree": "876105ce12026c78104978751968c1b432da334b",
+    "sameAs089": true,
+    "sameAs088": true,
+    "new090Run": false,
+    "priorRun": 47845715723,
+    "jobs": [
+      146720822061,
+      146720822680
+    ],
+    "passed": 901,
+    "skipped": 57,
+    "coveragePercent": 87.97,
+    "cpuPassed": 94,
+    "http": {
+      "sync": 53,
+      "media": 68,
+      "encounter": 19,
+      "controlledPolicyDecisions": 14
+    }
+  },
+  "documentationMain": {
+    "private": {
+      "parent": "529da9c37d7376c3f1f2d74e54efeb5409203356",
+      "nonDocumentBlobsPreserved": 223
+    },
+    "team": {
+      "parent": "684a2fbffc1960ee7b180a0157137cf25e69ddd8",
+      "nonDocumentBlobsPreserved": 67
+    },
+    "allowed": "README.md and root docs/** only",
+    "method": "Non-forced expected-parent updates after full tree/SHA/mode and preserved-runtime proof"
+  },
+  "nativeAccepted": false,
+  "hostedActivationVerified": false,
+  "realProviderAccuracyMeasured": false,
+  "experienceUploaded": false,
+  "localTestRequested": false,
+  "findings": "R874–R886",
+  "nextTrackingId": "R887",
+  "nextActions": [
+    "Continue available hosted/provider and Finder/AI integration work with actual receipts",
+    "Focused original-project native acceptance when chosen",
+    "Resolve paid-font rights/admin scope/ticket destination without inventing decisions"
+  ],
+  "open": [
+    "Native map/camera/canvas/fonts/keyboard/OS picker/media/quota/relaunch, touch hit testing and FPS",
+    "Two real accounts/devices and independent original/media backups",
+    "Hosted H5/business/sync/media/encounter service and real-provider/notification receipts",
+    "PR review/merge and experience Upload",
+    "Paid-font rights, administrator scope and ticket destination"
+  ],
+  "preservation": "Original48/all R histories, both font/editor variants, AppID/config/originals and unrelated local/untracked work retained"
+}

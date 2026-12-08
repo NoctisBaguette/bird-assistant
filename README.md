@@ -1,3 +1,7 @@
+> 最新源码 **0.4.90**：现有视觉及交互恢复，[PR58](https://github.com/bird-assistant/bird-assistant/pull/58)开放且当前合并测试客户端CI通过。私有1551／团队1553测试、28新回归、3104受控源码观察。[当前交接](docs/DEV-STATE.md) · [本轮交付](docs/client-delivery-0.4.90-20261208.md) · [精确回执](docs/PUBLICATION-0.4.90.json)。本fork的main仅README／根docs更新，保留67个非文档blob；真机／托管／真实模型／合并／Upload仍待验收。
+
+## 历史公告（保留原文）
+
 > 最新源码 **0.4.89**：[PR58](https://github.com/bird-assistant/bird-assistant/pull/58)开放且当前合并测试客户端CI通过；35界面／33组件的参考与源码视觉交互复查完成，私有1523／团队1525测试。[当前交接](docs/DEV-STATE.md) · [本轮交付](docs/client-delivery-0.4.89-20261207.md) · [精确回执](docs/PUBLICATION-0.4.89.json)。本fork的main仅更新README／根docs，保留67个非文档blob；真机／部署／模型质量／合并／Upload仍待验收。
 
 ## 历史公告（保留原文）
