@@ -1,0 +1,463 @@
+{
+  "version": "0.4.93",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "clients": {
+    "private": 1628,
+    "team": 1630,
+    "newChecks": 27,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "compiler": {
+    "private": {
+      "WXML": 79,
+      "WXSS": 89
+    },
+    "team": {
+      "WXML": 71,
+      "WXSS": 81
+    }
+  },
+  "backend": {
+    "passed": 979,
+    "skipped": 57,
+    "coverage": 88.1,
+    "newGoalCases": 27,
+    "focusedCases": 131,
+    "freshFullRegression": true
+  },
+  "http": {
+    "private": {
+      "context": {
+        "version": "0.4.92",
+        "cases": 8,
+        "capabilityGETs": 8,
+        "proposalPOSTs": 6,
+        "accounts": 2,
+        "failures": 0,
+        "actualHTTP": true,
+        "compiledController": true,
+        "oneUndoRedo": true,
+        "readOnlyReferences": true,
+        "oldServiceNoContextSend": true,
+        "externalProviders": false,
+        "provider": "controlled fixture"
+      },
+      "goals": {
+        "version": "0.4.93",
+        "cases": 12,
+        "capabilityGETs": 12,
+        "proposalPOSTs": 10,
+        "accounts": 2,
+        "failures": 0,
+        "actualHTTP": true,
+        "compiledController": true,
+        "localComparisonNetworkRequests": 0,
+        "oneUndoRedo": true,
+        "externalProviders": false,
+        "provider": "controlled synthetic fixture"
+      }
+    },
+    "team": {
+      "context": {
+        "version": "0.4.92",
+        "cases": 8,
+        "capabilityGETs": 8,
+        "proposalPOSTs": 6,
+        "accounts": 2,
+        "failures": 0,
+        "actualHTTP": true,
+        "compiledController": true,
+        "oneUndoRedo": true,
+        "readOnlyReferences": true,
+        "oldServiceNoContextSend": true,
+        "externalProviders": false,
+        "provider": "controlled fixture"
+      },
+      "goals": {
+        "version": "0.4.93",
+        "cases": 12,
+        "capabilityGETs": 12,
+        "proposalPOSTs": 10,
+        "accounts": 2,
+        "failures": 0,
+        "actualHTTP": true,
+        "compiledController": true,
+        "localComparisonNetworkRequests": 0,
+        "oneUndoRedo": true,
+        "externalProviders": false,
+        "provider": "controlled synthetic fixture"
+      }
+    }
+  },
+  "visual": {
+    "private": {
+      "light": {
+        "initialStates": 126,
+        "observations": 872,
+        "routes": [
+          "journal/editor/index",
+          "field/help/index"
+        ],
+        "flags": {
+          "small": 0,
+          "clipped": 0,
+          "overlap": 0,
+          "icons": 0,
+          "missing": 0,
+          "fidelity": 0,
+          "error": 0
+        },
+        "focusedStates": 126,
+        "focusedFailures": 0,
+        "dragTargetMin": 44,
+        "feedbackBasis": "instant applied CSS state; native animation timing/FPS/touches unmeasured"
+      },
+      "dark": {
+        "initialStates": 126,
+        "observations": 872,
+        "routes": [
+          "journal/editor/index",
+          "field/help/index"
+        ],
+        "flags": {
+          "small": 0,
+          "clipped": 0,
+          "overlap": 0,
+          "icons": 0,
+          "missing": 0,
+          "fidelity": 0,
+          "error": 0
+        },
+        "focusedStates": 126,
+        "focusedFailures": 0,
+        "dragTargetMin": 44,
+        "feedbackBasis": "instant applied CSS state; native animation timing/FPS/touches unmeasured"
+      }
+    },
+    "team": {
+      "light": {
+        "initialStates": 126,
+        "observations": 872,
+        "routes": [
+          "journal/editor/index",
+          "field/help/index"
+        ],
+        "flags": {
+          "small": 0,
+          "clipped": 0,
+          "overlap": 0,
+          "icons": 0,
+          "missing": 0,
+          "fidelity": 0,
+          "error": 0
+        },
+        "focusedStates": 126,
+        "focusedFailures": 0,
+        "dragTargetMin": 44,
+        "feedbackBasis": "instant applied CSS state; native animation timing/FPS/touches unmeasured"
+      },
+      "dark": {
+        "initialStates": 126,
+        "observations": 872,
+        "routes": [
+          "journal/editor/index",
+          "field/help/index"
+        ],
+        "flags": {
+          "small": 0,
+          "clipped": 0,
+          "overlap": 0,
+          "icons": 0,
+          "missing": 0,
+          "fidelity": 0,
+          "error": 0
+        },
+        "focusedStates": 126,
+        "focusedFailures": 0,
+        "dragTargetMin": 44,
+        "feedbackBasis": "instant applied CSS state; native animation timing/FPS/touches unmeasured"
+      }
+    }
+  },
+  "packages": {
+    "private": {
+      "measurement": "Raw directory bytes before native TypeScript compilation, minification and packOptions; not upload size.",
+      "packages": [
+        {
+          "name": "main",
+          "files": 377,
+          "sourceBytes": 2079265
+        },
+        {
+          "name": "field",
+          "files": 132,
+          "sourceBytes": 2091383
+        },
+        {
+          "name": "typography",
+          "files": 23,
+          "sourceBytes": 1705826
+        },
+        {
+          "name": "typography-hand",
+          "files": 15,
+          "sourceBytes": 1767061
+        },
+        {
+          "name": "typography-brush",
+          "files": 15,
+          "sourceBytes": 1950977
+        },
+        {
+          "name": "journal",
+          "files": 137,
+          "sourceBytes": 832884
+        },
+        {
+          "name": "paper-art-a",
+          "files": 14,
+          "sourceBytes": 1233977
+        },
+        {
+          "name": "paper-art-b",
+          "files": 17,
+          "sourceBytes": 1534258
+        },
+        {
+          "name": "paper-art-c",
+          "files": 14,
+          "sourceBytes": 1229046
+        },
+        {
+          "name": "typography-running",
+          "files": 15,
+          "sourceBytes": 1413952
+        },
+        {
+          "name": "typography-cursive",
+          "files": 15,
+          "sourceBytes": 1443166
+        },
+        {
+          "name": "calendar-art",
+          "files": 12,
+          "sourceBytes": 762681
+        },
+        {
+          "name": "travel",
+          "files": 11,
+          "sourceBytes": 356281
+        },
+        {
+          "name": "encounter",
+          "files": 8,
+          "sourceBytes": 85244
+        },
+        {
+          "name": "personal",
+          "files": 8,
+          "sourceBytes": 124827
+        },
+        {
+          "name": "portable",
+          "files": 9,
+          "sourceBytes": 58079
+        }
+      ],
+      "mainHeadroom": 17887,
+      "nativeUploadMeasured": false
+    },
+    "team": {
+      "measurement": "Raw directory bytes before native TypeScript compilation, minification and packOptions; not upload size.",
+      "packages": [
+        {
+          "name": "main",
+          "files": 379,
+          "sourceBytes": 2090036
+        },
+        {
+          "name": "field",
+          "files": 132,
+          "sourceBytes": 2091383
+        },
+        {
+          "name": "journal",
+          "files": 137,
+          "sourceBytes": 832097
+        },
+        {
+          "name": "calendar-art",
+          "files": 12,
+          "sourceBytes": 762681
+        },
+        {
+          "name": "travel",
+          "files": 11,
+          "sourceBytes": 356281
+        },
+        {
+          "name": "encounter",
+          "files": 8,
+          "sourceBytes": 85244
+        },
+        {
+          "name": "personal",
+          "files": 8,
+          "sourceBytes": 124827
+        },
+        {
+          "name": "portable",
+          "files": 9,
+          "sourceBytes": 58079
+        }
+      ],
+      "mainHeadroom": 7116,
+      "nativeUploadMeasured": false
+    }
+  },
+  "acceptance": {
+    "native": false,
+    "realProviderQuality": false,
+    "hostedActivation": false,
+    "merge": false,
+    "wechatUpload": false,
+    "localTestRequested": false
+  },
+  "nextTrackingId": "R929",
+  "currentCI": {
+    "repository": "bird-assistant/bird-assistant",
+    "event": "pull_request",
+    "head": "bf9e86153fcc920c3c6917ab3592a808b718772f",
+    "mergeProof": {
+      "merge": "971013eab42593698efe354ecaa02c05f9e65549",
+      "tree": "0b17d9602cb375b4bb1240c6595fe5354b1b9b20",
+      "parents": [
+        "28fb090aba866d04436de598fde311c7f6f3be43",
+        "bf9e86153fcc920c3c6917ab3592a808b718772f"
+      ],
+      "head": "bf9e86153fcc920c3c6917ab3592a808b718772f",
+      "base": "28fb090aba866d04436de598fde311c7f6f3be43"
+    },
+    "allJobsSuccessful": true,
+    "runs": [
+      {
+        "id": 48004489856,
+        "name": "native-client-ci",
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48004489856",
+        "jobs": [
+          {
+            "id": 147267315914,
+            "name": "verify",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 48004489765,
+        "name": "vision-backend-ci",
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48004489765",
+        "jobs": [
+          {
+            "id": 147267315930,
+            "name": "Real dependency compatibility (CPU only)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 147267316413,
+            "name": "test",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "jobs": [
+      {
+        "key": "client",
+        "id": 147267315914,
+        "run": 48004489856,
+        "excerpts": [
+          "2026-12-08T06:43:08.3718811Z HEAD is now at 971013e Merge bf9e86153fcc920c3c6917ab3592a808b718772f into 28fb090aba866d04436de598fde311c7f6f3be43",
+          "2026-12-08T06:43:15.0958674Z found 0 vulnerabilities",
+          "2026-12-08T06:43:33.4631594Z PASS: 1630 passed; 0 failed; 0 cancelled; 0 skipped (1630 tests).",
+          "2026-12-08T06:43:35.1194243Z found 0 vulnerabilities",
+          "2026-12-08T06:43:35.6986423Z found 0 vulnerabilities"
+        ],
+        "checkoutVerified": true
+      },
+      {
+        "key": "cpu",
+        "id": 147267315930,
+        "run": 48004489765,
+        "excerpts": [
+          "2026-12-08T06:43:03.3677210Z HEAD is now at 971013e Merge bf9e86153fcc920c3c6917ab3592a808b718772f into 28fb090aba866d04436de598fde311c7f6f3be43",
+          "2026-12-08T06:44:17.9107345Z 94 passed in 3.49s"
+        ],
+        "checkoutVerified": true
+      },
+      {
+        "key": "backend",
+        "id": 147267316413,
+        "run": 48004489765,
+        "excerpts": [
+          "2026-12-08T06:43:03.0655916Z HEAD is now at 971013e Merge bf9e86153fcc920c3c6917ab3592a808b718772f into 28fb090aba866d04436de598fde311c7f6f3be43",
+          "2026-12-08T06:43:23.3114083Z All checks passed!",
+          "2026-12-08T06:43:23.3694946Z All checks passed!",
+          "2026-12-08T06:43:23.3942173Z 26 files already formatted",
+          "2026-12-08T06:45:52.7103257Z Required test coverage of 80% reached. Total coverage: 88.07%",
+          "2026-12-08T06:45:52.7103546Z 979 passed, 57 skipped in 133.63s (0:02:13)",
+          "2026-12-08T06:46:24.0829012Z {\"controlledProviderCalls\": 3, \"externalProviders\": false}",
+          "2026-12-08T06:46:30.5923808Z {\"version\":\"0.4.92\",\"cases\":8,\"capabilityGETs\":8,\"proposalPOSTs\":6,\"accounts\":2,\"failures\":0,\"actualHTTP\":true,\"compiledController\":true,\"oneUndoRedo\":true,\"readOnlyReferences\":true,\"oldServiceNoContextSend\":true,\"externalProviders\":false,\"provider\":\"controlled fixture\"}",
+          "2026-12-08T06:46:30.7504160Z {\"controlledProviderCalls\": 6, \"externalProviders\": false}",
+          "2026-12-08T06:46:37.2588407Z {\"version\":\"0.4.93\",\"cases\":12,\"capabilityGETs\":12,\"proposalPOSTs\":10,\"accounts\":2,\"failures\":0,\"actualHTTP\":true,\"compiledController\":true,\"localComparisonNetworkRequests\":0,\"oneUndoRedo\":true,\"externalProviders\":false,\"provider\":\"controlled synthetic fixture\"}",
+          "2026-12-08T06:46:37.4676795Z {\"controlledProviderCalls\": 10, \"externalProviders\": false}",
+          "2026-12-08T06:46:45.9273952Z 191 files already formatted"
+        ],
+        "checkoutVerified": true
+      }
+    ],
+    "metrics": {
+      "clientTests": 1630,
+      "backendPassed": 979,
+      "backendSkipped": 57,
+      "backendCoverage": 88.07,
+      "cpuCompatibilityTests": 94,
+      "httpContracts": [
+        {
+          "version": "0.4.92",
+          "cases": 8,
+          "capabilityGETs": 8,
+          "proposalPOSTs": 6,
+          "accounts": 2,
+          "failures": 0,
+          "actualHTTP": true,
+          "compiledController": true,
+          "oneUndoRedo": true,
+          "readOnlyReferences": true,
+          "oldServiceNoContextSend": true,
+          "externalProviders": false,
+          "provider": "controlled fixture"
+        },
+        {
+          "version": "0.4.93",
+          "cases": 12,
+          "capabilityGETs": 12,
+          "proposalPOSTs": 10,
+          "accounts": 2,
+          "failures": 0,
+          "actualHTTP": true,
+          "compiledController": true,
+          "localComparisonNetworkRequests": 0,
+          "oneUndoRedo": true,
+          "externalProviders": false,
+          "provider": "controlled synthetic fixture"
+        }
+      ]
+    }
+  }
+}

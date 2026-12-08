@@ -1,16 +1,16 @@
 # bird-assistant
 2026软工项目组！做一个观鸟助手
 
-最新客户端审阅：**0.4.92手帐上下文／发送核对／逐项建议依据**。[当前状态](docs/DEV-STATE.md) · [交付](docs/client-delivery-0.4.92-20261208.md) · [精确源码／CI](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.92.json)。PR58承载当前源码；主分支只更新README／根docs，保留67个非文档blob。真实模型、托管、真机、合并及Upload分别待验。
+最新客户端审阅：**0.4.93手帐目标／字数字体约束与本机排版对比**。[当前状态](docs/DEV-STATE.md) · [交付](docs/client-delivery-0.4.93-20261208.md) · [精确源码／CI](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.93.json)。PR58承载源码；主分支只更新README／根docs，保留67个非文档blob。真实模型、托管、真机、合并及Upload分别待验。
 
 ## 当前实现
 
 - 原生微信小程序源码检查点：[运行与交接说明](https://github.com/NoctisBaguette/bird-assistant/blob/fix/client-delivery-0.4.91-20261208/miniprogram/README.md) · [验证记录](https://github.com/NoctisBaguette/bird-assistant/blob/fix/client-delivery-0.4.91-20261208/miniprogram/TESTING.md)。0.4.91五Tab候选含整本H5、可编辑同步、媒体、相遇及Finder证据；真实托管／提供方／真机仍待验收。
 
 - 第 1 周视觉与音频可行性预研：[即时鸟类识别](docs/即时鸟类识别/识别技术预研-README.md)
-- 可部署视觉后端：[backend](backend/README.md)
-- 视觉后端架构与接口：[视觉识别后端](docs/视觉识别后端/README.md)
-- 完整需求规格说明书：[Markdown 源文件](docs/需求规格说明书/羽迹观鸟助手_软件需求规格说明书_V1.1.md) / [提交版 PDF](docs/需求规格说明书/羽迹观鸟助手_软件需求规格说明书_V1.1.pdf)
+- 可部署视觉后端：[backend](https://github.com/NoctisBaguette/bird-assistant/blob/fix/client-delivery-0.4.93-20261208/backend/README.md)
+- 视觉后端架构与接口：[视觉识别后端](https://github.com/NoctisBaguette/bird-assistant/blob/fix/client-delivery-0.4.93-20261208/docs/视觉识别后端/README.md)
+- 完整需求规格说明书：[Markdown 源文件](https://github.com/NoctisBaguette/bird-assistant/blob/fix/client-delivery-0.4.93-20261208/docs/需求规格说明书/羽迹观鸟助手_软件需求规格说明书_V1.1.md) / [提交版 PDF](https://github.com/NoctisBaguette/bird-assistant/blob/fix/client-delivery-0.4.93-20261208/docs/需求规格说明书/羽迹观鸟助手_软件需求规格说明书_V1.1.pdf)
 
 视觉后端已经提供实时会话、图片安全校验、鸟体检测、会话级跟踪、BioCLIP 2、AviList v2026 全球 11,172 种名录、未知鸟拒识、GBIF 当地列表严格优先与低相似度全球回退、最新帧背压、WebSocket、鉴权、指标和自动化测试。地区与出现次数不修改模型原始相似度；只有当地列表没有视觉可用候选时才使用全球模型。物种候选仍需使用本地鸟类评测集完成准确率与阈值校准验收，不能把模型原始分数称为正确率。
 
