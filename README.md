@@ -1,21 +1,18 @@
-> 最新源码 **0.4.90**：现有视觉及交互恢复，[PR58](https://github.com/bird-assistant/bird-assistant/pull/58)开放且当前合并测试客户端CI通过。私有1551／团队1553测试、28新回归、3104受控源码观察。[当前交接](docs/DEV-STATE.md) · [本轮交付](docs/client-delivery-0.4.90-20261208.md) · [精确回执](docs/PUBLICATION-0.4.90.json)。本fork的main仅README／根docs更新，保留67个非文档blob；真机／托管／真实模型／合并／Upload仍待验收。
-
-## 历史公告（保留原文）
-
-> 最新源码 **0.4.89**：[PR58](https://github.com/bird-assistant/bird-assistant/pull/58)开放且当前合并测试客户端CI通过；35界面／33组件的参考与源码视觉交互复查完成，私有1523／团队1525测试。[当前交接](docs/DEV-STATE.md) · [本轮交付](docs/client-delivery-0.4.89-20261207.md) · [精确回执](docs/PUBLICATION-0.4.89.json)。本fork的main仅更新README／根docs，保留67个非文档blob；真机／部署／模型质量／合并／Upload仍待验收。
-
-## 历史公告（保留原文）
-
-> 最新候选源码 **0.4.88**：[当前状态／后续](docs/DEV-STATE.md) · [精确回执](docs/PUBLICATION-0.4.88.json)。修正后当前提交三项CI通过。main仅文档，保留旧运行代码；真机／部署／审核合并／体验Upload仍待验收。
-
-> 最新候选源码 **0.4.87**；[当前状态／后续](docs/DEV-STATE.md) · [发布与CI回执](docs/PUBLICATION-0.4.87.json)。main仅更新文档，保留旧运行代码；请通过PR57候选别名取得.87。真机／部署／合并／体验上传仍待验收，暂缓本地下载。
-
-> **0.4.86源码已发布并通过当前头三项CI。** 逐帧图声对照、素材绑定、本机原件／报告保护；保留整本H5、原稿同步与多媒体工作台。[本轮交付](docs/client-delivery-0.4.86-20261207.md) · [精确回执](docs/PUBLICATION-0.4.86.json) · [PR57](https://github.com/bird-assistant/bird-assistant/pull/57)。main本次仅更新文档，运行时代码未推广；真实部署／真机／模型质量／合并／Upload仍待验。
-
-> 最新候选 **0.4.85**：[当前交接与CI](docs/DEV-STATE.md) · [交付范围](docs/client-delivery-0.4.85-20261207.md) · [上游PR57](https://github.com/bird-assistant/bird-assistant/pull/57)。完整候选在版本分支；本次主分支仅更新文档索引，保留既有代码。
-
 # bird-assistant
 2026软工项目组！做一个观鸟助手
+
+最新客户端审阅：**0.4.91 Finder证据／近期网页／专注阅读与服务就绪** — [交付](docs/client-delivery-0.4.91-20261208.md) · [准确源码／CI回执](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.91.json)。源码不等于部署、真机、合并或Upload。
+
+## 当前实现
+
+- 原生微信小程序源码检查点：[运行与交接说明](https://github.com/NoctisBaguette/bird-assistant/blob/fix/client-delivery-0.4.91-20261208/miniprogram/README.md) · [验证记录](https://github.com/NoctisBaguette/bird-assistant/blob/fix/client-delivery-0.4.91-20261208/miniprogram/TESTING.md)。0.4.91五Tab候选含整本H5、可编辑同步、媒体、相遇及Finder证据；真实托管／提供方／真机仍待验收。
+
+- 第 1 周视觉与音频可行性预研：[即时鸟类识别](docs/即时鸟类识别/识别技术预研-README.md)
+- 可部署视觉后端：[backend](backend/README.md)
+- 视觉后端架构与接口：[视觉识别后端](docs/视觉识别后端/README.md)
+- 完整需求规格说明书：[Markdown 源文件](docs/需求规格说明书/羽迹观鸟助手_软件需求规格说明书_V1.1.md) / [提交版 PDF](docs/需求规格说明书/羽迹观鸟助手_软件需求规格说明书_V1.1.pdf)
+
+视觉后端已经提供实时会话、图片安全校验、鸟体检测、会话级跟踪、BioCLIP 2、AviList v2026 全球 11,172 种名录、未知鸟拒识、GBIF 当地列表严格优先与低相似度全球回退、最新帧背压、WebSocket、鉴权、指标和自动化测试。地区与出现次数不修改模型原始相似度；只有当地列表没有视觉可用候选时才使用全球模型。物种候选仍需使用本地鸟类评测集完成准确率与阈值校准验收，不能把模型原始分数称为正确率。
 
 感谢大家参与观鸟助手项目的开发！我是组长刘景程。
 
@@ -50,3 +47,5 @@ commit也建议添加以上前缀
 6:暂定每周开一次线上短会交流迭代情况，我会做会议纪要留档。具体要做怎么样的观鸟助手还没有清晰的认知，在会上我们要详细讨论。
 
 7:其他：修改别人负责的模块前，先通知相关负责人；工作量明显不平衡时及时联系我；代码、调研、设计、测试、评审、部署和文档都属于项目贡献；不要把敏感信息，比如apikey、密码、.env文件、令牌提交到仓库中。
+
+8:推荐使用wsl开发（Linux最好的发行版），里面可以用code，可以谷歌如何在wsl里面使用梯子和codex，如果在windows里开发做好跨平台。
