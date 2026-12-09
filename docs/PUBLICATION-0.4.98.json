@@ -1,0 +1,1192 @@
+{
+  "version": "0.4.98",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "status": "source checkpoint published, three exact-head CI jobs passed, private frozen ref verified, PR62 ready; teammate separately incorporated first code checkpoint upstream",
+  "source": {
+    "team": {
+      "repository": "NoctisBaguette/bird-assistant",
+      "branch": "fix/client-delivery-0.4.98-20261209",
+      "commit": "4286e265150688ba0aee2715618aa0467f55e602",
+      "tree": "04fb37620d01740dc3951c9b2197e44e2d521552",
+      "parent": "6393ed7a3cac734e58ff45ad76e0025affb9a316",
+      "leaves": 3311,
+      "verifiedAllLeaves": true,
+      "changes": 77,
+      "metadataFollowupChanges": 11
+    },
+    "private": {
+      "repository": "NoctisBaguette/bird-assistant-miniprogram",
+      "branch": "fix/render-quality-investigation",
+      "commit": "224f9f73a39770a07eee518ec6d49993941e23b4",
+      "tree": "e1b48cee0e8ef2f7bea6a7bf0652666e26ea4295",
+      "parent": "eb4a006092be5cd6d3b9755bb7091126b56f8c6c",
+      "leaves": 2997,
+      "verifiedAllLeaves": true,
+      "changes": 79,
+      "metadataFollowupChanges": 12
+    }
+  },
+  "codeCheckpoints": {
+    "team": {
+      "repository": "NoctisBaguette/bird-assistant",
+      "branch": "fix/client-delivery-0.4.98-20261209",
+      "commit": "6393ed7a3cac734e58ff45ad76e0025affb9a316",
+      "tree": "36aad1e9323de788abbc7902242dbbbcc008083a",
+      "parent": "02f54b07ad1c7713f8b9d553c69056235e6d2bb7",
+      "leaves": 3311,
+      "verifiedAllLeaves": true,
+      "changes": 77
+    },
+    "private": {
+      "repository": "NoctisBaguette/bird-assistant-miniprogram",
+      "branch": "fix/render-quality-investigation",
+      "commit": "eb4a006092be5cd6d3b9755bb7091126b56f8c6c",
+      "tree": "fe96ac93c865fc3f0917431a499ec540e8ded960",
+      "parent": "6ca20c745b717793ee4e167d586eeb055923bd21",
+      "leaves": 2996,
+      "verifiedAllLeaves": true,
+      "changes": 79
+    }
+  },
+  "privateFrozen": {
+    "repository": "NoctisBaguette/bird-assistant-miniprogram",
+    "branch": "release/experience-0.4.98-20261209",
+    "sha": "224f9f73a39770a07eee518ec6d49993941e23b4",
+    "verified": true
+  },
+  "teamReview": {
+    "repository": "bird-assistant/bird-assistant",
+    "number": 62,
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/62",
+    "headSHA": "4286e265150688ba0aee2715618aa0467f55e602",
+    "baseSHAUsedBySourceCI": "4d22ed2f215c065e403e0fd9d9a673fd733e706c",
+    "draft": false,
+    "state": "open",
+    "merged": false,
+    "maintainerEditsAndSecretsAccess": false,
+    "agentInitiatedMerge": false
+  },
+  "ci": {
+    "allThreeCurrentHeadJobsGreen": true,
+    "runs": [
+      {
+        "id": 48312046388,
+        "name": "native-client-ci",
+        "headSHA": "4286e265150688ba0aee2715618aa0467f55e602",
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312046388",
+        "jobs": [
+          {
+            "id": 148331485155,
+            "name": "verify",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312046388/job/148331485155"
+          }
+        ]
+      },
+      {
+        "id": 48312046300,
+        "name": "vision-backend-ci",
+        "headSHA": "4286e265150688ba0aee2715618aa0467f55e602",
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312046300",
+        "jobs": [
+          {
+            "id": 148331483798,
+            "name": "Real dependency compatibility (CPU only)",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312046300/job/148331483798"
+          },
+          {
+            "id": 148331484415,
+            "name": "test",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312046300/job/148331484415"
+          }
+        ]
+      }
+    ],
+    "checkout": {
+      "commit": "905ccc0bf800214e6357ed9ea23d384c18b1d0a1",
+      "tree": "04fb37620d01740dc3951c9b2197e44e2d521552",
+      "parents": [
+        "4d22ed2f215c065e403e0fd9d9a673fd733e706c",
+        "4286e265150688ba0aee2715618aa0467f55e602"
+      ]
+    },
+    "checkoutTreeEqualsFinalTeamSource": true,
+    "client": {
+      "passed": 1840,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "WCC": 73,
+      "WCSC": 85,
+      "cloudFunctionTests": 4
+    },
+    "backendBaseEnvironment": {
+      "passed": 979,
+      "skipped": 57,
+      "coveragePercent": 88.07
+    },
+    "realCpuCompatibility": {
+      "passed": 94
+    },
+    "localCpuEnvironmentIsDifferent": true
+  },
+  "concurrentUpstreamIntegration": {
+    "commit": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c",
+    "tree": "f6d9cc5f7bf783f075a7535f10b2259332a95ea9",
+    "author": "54liujingcheng",
+    "parents": [
+      "693bbd75c335a6bb942ce0a6bc2e0f933ed068b8",
+      "6393ed7a3cac734e58ff45ad76e0025affb9a316"
+    ],
+    "message": "Merge pull request #62 and retain native package compression",
+    "sourceParent": true,
+    "differences": [
+      {
+        "path": "docs/AI使用与复核_0.4.98.md",
+        "upstream": "4c7e4b6226790f60dfc7286fc86f50b4b3b1efca",
+        "source": "db42e9d25a4c54b057690a89d24016b9e0b657ab"
+      },
+      {
+        "path": "docs/VERIFICATION-0.4.98.json",
+        "upstream": "6bd071a96e50faedd199e02abc7db19e2174e49c",
+        "source": "ff9c872f2ae3bbf1e20c2086a0a17a8bcd3b4ff2"
+      },
+      {
+        "path": "docs/design/core-0.4.98/README.md",
+        "upstream": "6e740f85285af48db028846e3e39f9f75d2a82e2",
+        "source": "9f5805d040681cc5ebc0104528799f8f9e626f90"
+      },
+      {
+        "path": "docs/design/core-0.4.98/captures.json",
+        "upstream": "7aa283f893bd0a1998165c1d32065ed27f547b66",
+        "source": "a205fe578bb71bb3f0cf21add1c5990ae30d94ec"
+      },
+      {
+        "path": "docs/design/core-0.4.98/dark-identifyTarget.webp",
+        "upstream": "cf7acf8ba6689e6f02494bc60f72b35bed506663",
+        "source": "7cd72d3e9ec49d098d433b7b35f67b6c958f8b79"
+      },
+      {
+        "path": "docs/design/core-0.4.98/light-editorCaption.webp",
+        "upstream": "fda8daf3cbbad49ac7fbd5179d2b5a8a46535a90",
+        "source": "29d09b099e9fa6d0cdbbeda67e77b82f23066794"
+      },
+      {
+        "path": "docs/design/core-0.4.98/light-identifyTarget.webp",
+        "upstream": "ec22e9dc2c8bcbbe6bcfc292072d6632bd836d18",
+        "source": "adfc1184e0fdd6df030cac29b03eb575c795350f"
+      },
+      {
+        "path": "docs/design/core-0.4.98/light-identifyZoomOpen.webp",
+        "upstream": "c41a201606f36f4146ccf638b2fca3dae95960b9",
+        "source": "f41a4650237ee85cb2c8d5bdcdb78a34b566d038"
+      },
+      {
+        "path": "docs/design/core-0.4.98/light-journalReader.webp",
+        "upstream": "1ad9d1cb54bfb8a93a2419f86e8ef0597c168b33",
+        "source": "d32380ce14c963dae6518127a7c549d0a7db6b86"
+      },
+      {
+        "path": "docs/design/core-0.4.98/light-journalSetup.webp",
+        "upstream": "785314bdc94a3fb8965787a6330d63c9777eada7",
+        "source": "b7ffa847333a492119676af56da6c553cb449785"
+      },
+      {
+        "path": "miniprogram/docs/VERIFICATION-0.4.98.json",
+        "upstream": "6bd071a96e50faedd199e02abc7db19e2174e49c",
+        "source": "ff9c872f2ae3bbf1e20c2086a0a17a8bcd3b4ff2"
+      },
+      {
+        "path": "miniprogram/miniprogram/field/services/guide-audio-catalog.ts",
+        "upstream": "38508fee668b1531e723cf7df2c222b93575cb91",
+        "source": "237d413fa8e028c0bbd774dfd4c29536420a8563"
+      },
+      {
+        "path": "miniprogram/scripts/build-guide-audio.mjs",
+        "upstream": "c1b654ead06d53d4ab3d7987600c175bb3faed9f",
+        "source": "4d7f4d46edfbbfc94bc9ade8b5657beaabe3bd81"
+      },
+      {
+        "path": "miniprogram/scripts/guide-audio-format.mjs",
+        "upstream": "f8667c3fb1a02d869c7013e7bd9187e00b1a94ba",
+        "source": "b9aafd96bedf41a7964f51a47cf8585833222624"
+      },
+      {
+        "path": "miniprogram/scripts/release-preflight.mjs",
+        "upstream": "2f5e3e382ed8e45887e054b122a2cb5b0858b5ce",
+        "source": "7dcceb6958bdfdc38a3c5eb2556d7f0c1612ed7c"
+      },
+      {
+        "path": "miniprogram/tests/guide-audio.test.cjs",
+        "upstream": "d977cd0e10a184b6e305078a3885f938b3324f05",
+        "source": "a6687b2aea76e59610f98055f40c3ad9c80e8d58"
+      },
+      {
+        "path": "miniprogram/tests/release-preflight.test.cjs",
+        "upstream": "f7b9ab5111c018db03175f6b77ad4b3f0e167875",
+        "source": "43528ea5965b0c7a4847c104ed93952378048e31"
+      }
+    ],
+    "runtimeDifferences": [
+      {
+        "path": "miniprogram/miniprogram/field/services/guide-audio-catalog.ts",
+        "upstream": "38508fee668b1531e723cf7df2c222b93575cb91",
+        "source": "237d413fa8e028c0bbd774dfd4c29536420a8563"
+      },
+      {
+        "path": "miniprogram/scripts/build-guide-audio.mjs",
+        "upstream": "c1b654ead06d53d4ab3d7987600c175bb3faed9f",
+        "source": "4d7f4d46edfbbfc94bc9ade8b5657beaabe3bd81"
+      },
+      {
+        "path": "miniprogram/scripts/guide-audio-format.mjs",
+        "upstream": "f8667c3fb1a02d869c7013e7bd9187e00b1a94ba",
+        "source": "b9aafd96bedf41a7964f51a47cf8585833222624"
+      },
+      {
+        "path": "miniprogram/scripts/release-preflight.mjs",
+        "upstream": "2f5e3e382ed8e45887e054b122a2cb5b0858b5ce",
+        "source": "7dcceb6958bdfdc38a3c5eb2556d7f0c1612ed7c"
+      },
+      {
+        "path": "miniprogram/tests/guide-audio.test.cjs",
+        "upstream": "d977cd0e10a184b6e305078a3885f938b3324f05",
+        "source": "a6687b2aea76e59610f98055f40c3ad9c80e8d58"
+      },
+      {
+        "path": "miniprogram/tests/release-preflight.test.cjs",
+        "upstream": "f7b9ab5111c018db03175f6b77ad4b3f0e167875",
+        "source": "43528ea5965b0c7a4847c104ed93952378048e31"
+      }
+    ],
+    "currentMain": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c",
+    "performedByThisAgent": false,
+    "includesFirstSourceCheckpoint": true,
+    "finalMetadataFollowupNotInObservedUpstream": true,
+    "allThreePushCIJobsGreen": true,
+    "ci": [
+      {
+        "id": 48312570606,
+        "name": "native-client-ci",
+        "headSHA": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c",
+        "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312570606",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "id": 148333330897,
+            "name": "verify",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 48312570625,
+        "name": "vision-backend-ci",
+        "headSHA": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c",
+        "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312570625",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "id": 148333330699,
+            "name": "Real dependency compatibility (CPU only)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 148333331336,
+            "name": "test",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "preservation": "Do not overwrite teammate audio/package compression changes. Source-branch CI and upstream-push CI correspond to distinct trees. PR62 API remains open/unmerged despite the separate first-checkpoint merge."
+  },
+  "localChecks": {
+    "privateTests": 1838,
+    "teamTests": 1840,
+    "newTestsPerVariant": 25,
+    "backend": {
+      "passed": 1033,
+      "skipped": 3,
+      "coveragePercent": 90.57,
+      "scope": "CPU/local, with installed detector dependencies; hosted/provider/native acceptance is separate"
+    },
+    "focusedBackend": 134,
+    "nativeCompilers": {
+      "private": {
+        "WCC": 81,
+        "WCSC": 93
+      },
+      "team": {
+        "WCC": 73,
+        "WCSC": 85
+      }
+    }
+  },
+  "sourceVisualEvidence": {
+    "mainExecutions": 1024,
+    "focusedHudExecutions": 256,
+    "totalExecutions": 1280,
+    "observations": 2352,
+    "pressChecks": 5408,
+    "basis": "actual-source browser projection and controlled UI state; not native phone captures",
+    "rawFlagsRetained": true,
+    "open": "R1011 tiny 327x327 fold-cover source layout"
+  },
+  "fontEvidence": {
+    "browserNegativeControls": 4,
+    "scope": "Retained .97 compiled Canvas + .98 compiled Canvas and actual font bytes; controlled partial registration in Chromium/WebKit, both variants. Previous mixed output differs from the uniform fallback and complete selected font.",
+    "glyphAudit": "All five decoded faces: common screenshot phrase present, cmap ranges/checksums and unique internal aliases verified. Universal CJK coverage is not claimed."
+  },
+  "replay": {
+    "clientEncodes": 68,
+    "matchingPrivateTeamJPEGs": 34,
+    "liveApiFrames": 102,
+    "cases": 34,
+    "realDetector": "CPU YOLO11n, external weights sha256 0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "species": "explicitly disabled",
+    "smallSubjectMisses": [
+      "distant-120-480",
+      "distant-120-720",
+      "distant-220-480",
+      "distant-220-720"
+    ],
+    "extraDetections": [
+      "magpie-480",
+      "mallard-480",
+      "mallard-720",
+      "mallard-rotated-720",
+      "magpie-blurred-720"
+    ],
+    "accuracyClaim": false,
+    "video": "Six timestamped frames from a 3-second controlled photo-pan MP4; not natural bird footage."
+  },
+  "preservation": {
+    "existingRuntimeAssetsUnchanged": {
+      "private": 246,
+      "team": 160
+    },
+    "packageAndLockChange": "Version only; other bytes equal intake after reversing .98 -> .97",
+    "fontVariants": "Private bundled and team remote loading retained",
+    "appIdOrPrivateConfigChanged": false,
+    "originalsChanged": false,
+    "priorVersionRefs": [
+      {
+        "repository": "NoctisBaguette/bird-assistant-miniprogram",
+        "branch": "release/experience-0.4.97-20261209",
+        "sha": "6ca20c745b717793ee4e167d586eeb055923bd21"
+      },
+      {
+        "repository": "NoctisBaguette/bird-assistant-miniprogram",
+        "branch": "release/experience-0.4.96-20261209",
+        "sha": "e865911afa8c472deefce681294ddb1dee3e159f"
+      },
+      {
+        "repository": "NoctisBaguette/bird-assistant-miniprogram",
+        "branch": "release/experience-0.4.95-20261208",
+        "sha": "e12dd934c19b58db4230f232de2e6105fa20bbbc"
+      },
+      {
+        "repository": "NoctisBaguette/bird-assistant-miniprogram",
+        "branch": "release/experience-0.4.94-20261208",
+        "sha": "aad508ffaa41728e1804a6496d7e2995fae76881"
+      },
+      {
+        "repository": "NoctisBaguette/bird-assistant-miniprogram",
+        "branch": "release/experience-0.4.93-20261208",
+        "sha": "db8fc8db79b792a62d6309199bc8170e674df3d7"
+      },
+      {
+        "repository": "NoctisBaguette/bird-assistant",
+        "branch": "fix/client-delivery-0.4.97-20261209",
+        "sha": "02f54b07ad1c7713f8b9d553c69056235e6d2bb7"
+      },
+      {
+        "repository": "NoctisBaguette/bird-assistant",
+        "branch": "fix/client-delivery-0.4.96-20261209",
+        "sha": "ec0264b6ea2fa4aa24d5e180e0b4875c254bd3dd"
+      },
+      {
+        "repository": "NoctisBaguette/bird-assistant",
+        "branch": "fix/client-delivery-0.4.95-20261208",
+        "sha": "1e879e8e6ce7e462fe7bc76a6af7d466870c632f"
+      },
+      {
+        "repository": "NoctisBaguette/bird-assistant",
+        "branch": "fix/client-delivery-0.4.94-20261208",
+        "sha": "f7cc28641fc99713f14f45d86e4dfabe30493b8f"
+      },
+      {
+        "repository": "NoctisBaguette/bird-assistant",
+        "branch": "fix/client-delivery-0.4.93-20261208",
+        "sha": "bf9e86153fcc920c3c6917ab3592a808b718772f"
+      }
+    ],
+    "allSourceTreeLeavesVerified": true,
+    "metadataFollowupOnlyDocs": true,
+    "mainPolicy": "Both owned mains update README/root docs only; existing non-doc SHA/mode/type triplets retained.",
+    "protectedMainLeaves": {
+      "private": 223,
+      "team": 67
+    },
+    "priorMainCommits": {
+      "private": "6d7b6552c295cd6e95174acd84ae68828e3c749e",
+      "team": "24f39eb961f044de6bf4c001ce6ff9f1b168c341"
+    }
+  },
+  "rawSourcePackages": {
+    "private": [
+      {
+        "name": "main",
+        "files": 381,
+        "sourceBytes": 2068435,
+        "largest": [
+          {
+            "path": "assets/covers/waterside.jpg",
+            "bytes": 75641
+          },
+          {
+            "path": "pages/identify/index.ts",
+            "bytes": 75603
+          },
+          {
+            "path": "pages/identify/index.wxss",
+            "bytes": 60760
+          },
+          {
+            "path": "pages/profile/index.wxss",
+            "bytes": 59202
+          },
+          {
+            "path": "components/field-map/index.ts",
+            "bytes": 50192
+          }
+        ]
+      },
+      {
+        "name": "field",
+        "files": 133,
+        "sourceBytes": 2024900,
+        "largest": [
+          {
+            "path": "field/services/guide-audio-catalog.ts",
+            "bytes": 182204
+          },
+          {
+            "path": "field/social/index.wxss",
+            "bytes": 82242
+          },
+          {
+            "path": "field/hub/index.wxss",
+            "bytes": 80338
+          },
+          {
+            "path": "field/social/index.ts",
+            "bytes": 68592
+          },
+          {
+            "path": "field/hub/index.ts",
+            "bytes": 65135
+          }
+        ]
+      },
+      {
+        "name": "typography",
+        "files": 23,
+        "sourceBytes": 1705826,
+        "largest": [
+          {
+            "path": "typography/assets/yujisong.part-14.br",
+            "bytes": 141092
+          },
+          {
+            "path": "typography/assets/yujisong.part-11.br",
+            "bytes": 135516
+          },
+          {
+            "path": "typography/assets/yujisong.part-09.br",
+            "bytes": 128468
+          },
+          {
+            "path": "typography/assets/yujisong.part-13.br",
+            "bytes": 125186
+          },
+          {
+            "path": "typography/assets/yujisong.part-07.br",
+            "bytes": 123694
+          }
+        ]
+      },
+      {
+        "name": "typography-hand",
+        "files": 15,
+        "sourceBytes": 1767061,
+        "largest": [
+          {
+            "path": "typography-hand/assets/yujihand.part-05.br",
+            "bytes": 251026
+          },
+          {
+            "path": "typography-hand/assets/yujihand.part-06.br",
+            "bytes": 249680
+          },
+          {
+            "path": "typography-hand/assets/yujihand.part-04.br",
+            "bytes": 246989
+          },
+          {
+            "path": "typography-hand/assets/yujihand.part-03.br",
+            "bytes": 236407
+          },
+          {
+            "path": "typography-hand/assets/yujihand.part-02.br",
+            "bytes": 223567
+          }
+        ]
+      },
+      {
+        "name": "typography-brush",
+        "files": 15,
+        "sourceBytes": 1950977,
+        "largest": [
+          {
+            "path": "typography-brush/assets/yujibrush.part-06.br",
+            "bytes": 275747
+          },
+          {
+            "path": "typography-brush/assets/yujibrush.part-05.br",
+            "bytes": 274153
+          },
+          {
+            "path": "typography-brush/assets/yujibrush.part-04.br",
+            "bytes": 272298
+          },
+          {
+            "path": "typography-brush/assets/yujibrush.part-03.br",
+            "bytes": 261779
+          },
+          {
+            "path": "typography-brush/assets/yujibrush.part-02.br",
+            "bytes": 250152
+          }
+        ]
+      },
+      {
+        "name": "journal",
+        "files": 138,
+        "sourceBytes": 947953,
+        "largest": [
+          {
+            "path": "journal/editor/base.wxss",
+            "bytes": 99483
+          },
+          {
+            "path": "journal/editor/index.ts",
+            "bytes": 97325
+          },
+          {
+            "path": "journal/editor/index.wxml",
+            "bytes": 82429
+          },
+          {
+            "path": "journal/assistant/index.wxml",
+            "bytes": 21812
+          },
+          {
+            "path": "journal/services/read-only-file.ts",
+            "bytes": 21097
+          }
+        ]
+      },
+      {
+        "name": "paper-art-a",
+        "files": 14,
+        "sourceBytes": 1233977,
+        "largest": [
+          {
+            "path": "paper-art-a/assets/fern-specimen-portrait.jpg",
+            "bytes": 207580
+          },
+          {
+            "path": "paper-art-a/assets/fern-specimen-landscape.jpg",
+            "bytes": 172619
+          },
+          {
+            "path": "paper-art-a/assets/pine-frost-portrait.jpg",
+            "bytes": 153313
+          },
+          {
+            "path": "paper-art-a/assets/pine-frost-landscape.jpg",
+            "bytes": 137315
+          },
+          {
+            "path": "paper-art-a/assets/fern-specimen-square.jpg",
+            "bytes": 133811
+          }
+        ]
+      },
+      {
+        "name": "paper-art-b",
+        "files": 17,
+        "sourceBytes": 1534258,
+        "largest": [
+          {
+            "path": "paper-art-b/assets/willow-linen-portrait.jpg",
+            "bytes": 185046
+          },
+          {
+            "path": "paper-art-b/assets/blossom-paper-portrait.jpg",
+            "bytes": 165372
+          },
+          {
+            "path": "paper-art-b/assets/willow-linen-landscape.jpg",
+            "bytes": 163752
+          },
+          {
+            "path": "paper-art-b/assets/lotus-fiber-portrait.jpg",
+            "bytes": 144836
+          },
+          {
+            "path": "paper-art-b/assets/blossom-paper-landscape.jpg",
+            "bytes": 136739
+          }
+        ]
+      },
+      {
+        "name": "paper-art-c",
+        "files": 14,
+        "sourceBytes": 1229046,
+        "largest": [
+          {
+            "path": "paper-art-c/assets/midnight-botanical-portrait.jpg",
+            "bytes": 179408
+          },
+          {
+            "path": "paper-art-c/assets/ginkgo-vellum-landscape.jpg",
+            "bytes": 164187
+          },
+          {
+            "path": "paper-art-c/assets/ginkgo-vellum-portrait.jpg",
+            "bytes": 157013
+          },
+          {
+            "path": "paper-art-c/assets/midnight-botanical-landscape.jpg",
+            "bytes": 141832
+          },
+          {
+            "path": "paper-art-c/assets/ginkgo-vellum-square.jpg",
+            "bytes": 138653
+          }
+        ]
+      },
+      {
+        "name": "typography-running",
+        "files": 15,
+        "sourceBytes": 1413952,
+        "largest": [
+          {
+            "path": "typography-running/assets/yujirunning.part-05.br",
+            "bytes": 200503
+          },
+          {
+            "path": "typography-running/assets/yujirunning.part-06.br",
+            "bytes": 194785
+          },
+          {
+            "path": "typography-running/assets/yujirunning.part-04.br",
+            "bytes": 192843
+          },
+          {
+            "path": "typography-running/assets/yujirunning.part-03.br",
+            "bytes": 189833
+          },
+          {
+            "path": "typography-running/assets/yujirunning.part-02.br",
+            "bytes": 180829
+          }
+        ]
+      },
+      {
+        "name": "typography-cursive",
+        "files": 15,
+        "sourceBytes": 1443166,
+        "largest": [
+          {
+            "path": "typography-cursive/assets/yujicursive.part-05.br",
+            "bytes": 201061
+          },
+          {
+            "path": "typography-cursive/assets/yujicursive.part-04.br",
+            "bytes": 198891
+          },
+          {
+            "path": "typography-cursive/assets/yujicursive.part-06.br",
+            "bytes": 193774
+          },
+          {
+            "path": "typography-cursive/assets/yujicursive.part-03.br",
+            "bytes": 189671
+          },
+          {
+            "path": "typography-cursive/assets/yujicursive.part-02.br",
+            "bytes": 182535
+          }
+        ]
+      },
+      {
+        "name": "calendar-art",
+        "files": 12,
+        "sourceBytes": 762681,
+        "largest": [
+          {
+            "path": "calendar-art/assets/hyde-park-autumn.jpg",
+            "bytes": 138816
+          },
+          {
+            "path": "calendar-art/assets/mandarin-water.jpg",
+            "bytes": 126456
+          },
+          {
+            "path": "calendar-art/assets/snowy-owl.jpg",
+            "bytes": 123204
+          },
+          {
+            "path": "calendar-art/assets/honghu-lotus.jpg",
+            "bytes": 121693
+          },
+          {
+            "path": "calendar-art/assets/common-kingfisher.jpg",
+            "bytes": 92583
+          }
+        ]
+      },
+      {
+        "name": "travel",
+        "files": 11,
+        "sourceBytes": 356281,
+        "largest": [
+          {
+            "path": "travel/assets/trip-dawn.jpg",
+            "bytes": 119682
+          },
+          {
+            "path": "travel/assets/trip-day.jpg",
+            "bytes": 69360
+          },
+          {
+            "path": "travel/assets/trip-dusk.jpg",
+            "bytes": 49869
+          },
+          {
+            "path": "travel/assets/trip-night.jpg",
+            "bytes": 35994
+          },
+          {
+            "path": "travel/trip/index.wxss",
+            "bytes": 28585
+          }
+        ]
+      },
+      {
+        "name": "encounter",
+        "files": 13,
+        "sourceBytes": 128194,
+        "largest": [
+          {
+            "path": "encounter/review/index.ts",
+            "bytes": 28075
+          },
+          {
+            "path": "encounter/services/directory-repair.ts",
+            "bytes": 19372
+          },
+          {
+            "path": "encounter/services/files.ts",
+            "bytes": 18932
+          },
+          {
+            "path": "encounter/review/index.wxml",
+            "bytes": 13288
+          },
+          {
+            "path": "encounter/services/evidence.ts",
+            "bytes": 12855
+          }
+        ]
+      },
+      {
+        "name": "personal",
+        "files": 8,
+        "sourceBytes": 124827,
+        "largest": [
+          {
+            "path": "personal/assets/companion-data.ts",
+            "bytes": 57290
+          },
+          {
+            "path": "personal/assets/kingfisher.png",
+            "bytes": 24283
+          },
+          {
+            "path": "personal/assets/longtail.png",
+            "bytes": 18563
+          },
+          {
+            "path": "personal/appearance/index.ts",
+            "bytes": 10799
+          },
+          {
+            "path": "personal/appearance/index.wxml",
+            "bytes": 7229
+          }
+        ]
+      },
+      {
+        "name": "portable",
+        "files": 9,
+        "sourceBytes": 63653,
+        "largest": [
+          {
+            "path": "portable/transfer/index.ts",
+            "bytes": 16064
+          },
+          {
+            "path": "portable/services/bundle.ts",
+            "bytes": 13624
+          },
+          {
+            "path": "portable/services/adapters.ts",
+            "bytes": 9372
+          },
+          {
+            "path": "portable/transfer/index.wxml",
+            "bytes": 7951
+          },
+          {
+            "path": "portable/services/model.ts",
+            "bytes": 7251
+          }
+        ]
+      },
+      {
+        "name": "maintenance",
+        "files": 5,
+        "sourceBytes": 37777,
+        "largest": [
+          {
+            "path": "maintenance/services/forum-directory-repair.ts",
+            "bytes": 18171
+          },
+          {
+            "path": "maintenance/forum/index.ts",
+            "bytes": 8036
+          },
+          {
+            "path": "maintenance/forum/index.wxml",
+            "bytes": 5825
+          },
+          {
+            "path": "maintenance/forum/index.wxss",
+            "bytes": 5612
+          },
+          {
+            "path": "maintenance/forum/index.json",
+            "bytes": 133
+          }
+        ]
+      }
+    ],
+    "team": [
+      {
+        "name": "main",
+        "files": 383,
+        "sourceBytes": 2079100,
+        "largest": [
+          {
+            "path": "assets/covers/waterside.jpg",
+            "bytes": 75641
+          },
+          {
+            "path": "pages/identify/index.ts",
+            "bytes": 75603
+          },
+          {
+            "path": "pages/identify/index.wxss",
+            "bytes": 60760
+          },
+          {
+            "path": "pages/profile/index.wxss",
+            "bytes": 59202
+          },
+          {
+            "path": "components/field-map/index.ts",
+            "bytes": 50192
+          }
+        ]
+      },
+      {
+        "name": "field",
+        "files": 133,
+        "sourceBytes": 2024900,
+        "largest": [
+          {
+            "path": "field/services/guide-audio-catalog.ts",
+            "bytes": 182204
+          },
+          {
+            "path": "field/social/index.wxss",
+            "bytes": 82242
+          },
+          {
+            "path": "field/hub/index.wxss",
+            "bytes": 80338
+          },
+          {
+            "path": "field/social/index.ts",
+            "bytes": 68592
+          },
+          {
+            "path": "field/hub/index.ts",
+            "bytes": 65135
+          }
+        ]
+      },
+      {
+        "name": "journal",
+        "files": 138,
+        "sourceBytes": 947011,
+        "largest": [
+          {
+            "path": "journal/editor/base.wxss",
+            "bytes": 99483
+          },
+          {
+            "path": "journal/editor/index.ts",
+            "bytes": 97683
+          },
+          {
+            "path": "journal/editor/index.wxml",
+            "bytes": 82429
+          },
+          {
+            "path": "journal/assistant/index.wxml",
+            "bytes": 21812
+          },
+          {
+            "path": "journal/services/read-only-file.ts",
+            "bytes": 21097
+          }
+        ]
+      },
+      {
+        "name": "calendar-art",
+        "files": 12,
+        "sourceBytes": 762681,
+        "largest": [
+          {
+            "path": "calendar-art/assets/hyde-park-autumn.jpg",
+            "bytes": 138816
+          },
+          {
+            "path": "calendar-art/assets/mandarin-water.jpg",
+            "bytes": 126456
+          },
+          {
+            "path": "calendar-art/assets/snowy-owl.jpg",
+            "bytes": 123204
+          },
+          {
+            "path": "calendar-art/assets/honghu-lotus.jpg",
+            "bytes": 121693
+          },
+          {
+            "path": "calendar-art/assets/common-kingfisher.jpg",
+            "bytes": 92583
+          }
+        ]
+      },
+      {
+        "name": "travel",
+        "files": 11,
+        "sourceBytes": 356281,
+        "largest": [
+          {
+            "path": "travel/assets/trip-dawn.jpg",
+            "bytes": 119682
+          },
+          {
+            "path": "travel/assets/trip-day.jpg",
+            "bytes": 69360
+          },
+          {
+            "path": "travel/assets/trip-dusk.jpg",
+            "bytes": 49869
+          },
+          {
+            "path": "travel/assets/trip-night.jpg",
+            "bytes": 35994
+          },
+          {
+            "path": "travel/trip/index.wxss",
+            "bytes": 28585
+          }
+        ]
+      },
+      {
+        "name": "encounter",
+        "files": 13,
+        "sourceBytes": 128194,
+        "largest": [
+          {
+            "path": "encounter/review/index.ts",
+            "bytes": 28075
+          },
+          {
+            "path": "encounter/services/directory-repair.ts",
+            "bytes": 19372
+          },
+          {
+            "path": "encounter/services/files.ts",
+            "bytes": 18932
+          },
+          {
+            "path": "encounter/review/index.wxml",
+            "bytes": 13288
+          },
+          {
+            "path": "encounter/services/evidence.ts",
+            "bytes": 12855
+          }
+        ]
+      },
+      {
+        "name": "personal",
+        "files": 8,
+        "sourceBytes": 124827,
+        "largest": [
+          {
+            "path": "personal/assets/companion-data.ts",
+            "bytes": 57290
+          },
+          {
+            "path": "personal/assets/kingfisher.png",
+            "bytes": 24283
+          },
+          {
+            "path": "personal/assets/longtail.png",
+            "bytes": 18563
+          },
+          {
+            "path": "personal/appearance/index.ts",
+            "bytes": 10799
+          },
+          {
+            "path": "personal/appearance/index.wxml",
+            "bytes": 7229
+          }
+        ]
+      },
+      {
+        "name": "portable",
+        "files": 9,
+        "sourceBytes": 63653,
+        "largest": [
+          {
+            "path": "portable/transfer/index.ts",
+            "bytes": 16064
+          },
+          {
+            "path": "portable/services/bundle.ts",
+            "bytes": 13624
+          },
+          {
+            "path": "portable/services/adapters.ts",
+            "bytes": 9372
+          },
+          {
+            "path": "portable/transfer/index.wxml",
+            "bytes": 7951
+          },
+          {
+            "path": "portable/services/model.ts",
+            "bytes": 7251
+          }
+        ]
+      },
+      {
+        "name": "maintenance",
+        "files": 5,
+        "sourceBytes": 37777,
+        "largest": [
+          {
+            "path": "maintenance/services/forum-directory-repair.ts",
+            "bytes": 18171
+          },
+          {
+            "path": "maintenance/forum/index.ts",
+            "bytes": 8036
+          },
+          {
+            "path": "maintenance/forum/index.wxml",
+            "bytes": 5825
+          },
+          {
+            "path": "maintenance/forum/index.wxss",
+            "bytes": 5612
+          },
+          {
+            "path": "maintenance/forum/index.json",
+            "bytes": 133
+          }
+        ]
+      }
+    ]
+  },
+  "competitionTargets": {
+    "developmentReady": "2026-12-11",
+    "submission": "2026-12-13",
+    "timezone": "Asia/Shanghai",
+    "cutoffHours": "unknown"
+  },
+  "courseRubric": "docs/CORE-READINESS-0.4.98.md in private / docs/core-readiness-0.4.98.md in team; official 2026 rubric, distinct from competition",
+  "next": {
+    "id": "R1012",
+    "order": [
+      "Receive next text/screenshots against fixed .98; no new local test requested",
+      "Core font/camera/AI bugs, real hosted provider/service acceptance and ordinary-phone/iPhone compatibility",
+      "R978 native fonts/camera/layering/hit testing/keyboard/gestures/haptics/FPS; R979 actual native Upload package; R1011 tiny fold cover",
+      "Preserve teammate compression changes and original48/all R history"
+    ],
+    "deferred": "Optional backup/recovery extensions; separate Agent/UML homework not started"
+  },
+  "remaining": [
+    "R978 native fonts/camera/layering/keyboard/hit testing/performance and provider operations",
+    "R979 actual native package/Upload analysis",
+    "R1011 tiny fold-cover layout",
+    "Teammate original-image/deployed-model comparison and all actual AI provider acceptance"
+  ],
+  "hostedActivationVerified": false,
+  "nativeAccepted": false,
+  "experienceUploaded": false,
+  "localTestRequested": false,
+  "agentInitiatedMerge": false,
+  "deployedByThisAgent": false,
+  "revisionClosedForNextScreenshotReport": true
+}

@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "activeVersion": "0.4.98",
+  "updatedDate": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "status": "源码批次已收束，可接下一组图文反馈；最终源码CI三项通过、PR62已可评审，队友另行将首个检查点纳入上游并保留压缩变更",
+  "source": {
+    "repository": "NoctisBaguette/bird-assistant",
+    "branch": "fix/client-delivery-0.4.98-20261209",
+    "commit": "4286e265150688ba0aee2715618aa0467f55e602",
+    "tree": "04fb37620d01740dc3951c9b2197e44e2d521552",
+    "parent": "6393ed7a3cac734e58ff45ad76e0025affb9a316",
+    "leaves": 3311,
+    "verifiedAllLeaves": true,
+    "changes": 77,
+    "metadataFollowupChanges": 11
+  },
+  "teamPR": 62,
+  "teamPRReadyForReview": true,
+  "currentHeadCIAllThreeGreen": true,
+  "CIRuns": [
+    {
+      "id": 48312046388,
+      "name": "native-client-ci",
+      "headSHA": "4286e265150688ba0aee2715618aa0467f55e602",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312046388",
+      "jobs": [
+        {
+          "id": 148331485155,
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312046388/job/148331485155"
+        }
+      ]
+    },
+    {
+      "id": 48312046300,
+      "name": "vision-backend-ci",
+      "headSHA": "4286e265150688ba0aee2715618aa0467f55e602",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312046300",
+      "jobs": [
+        {
+          "id": 148331483798,
+          "name": "Real dependency compatibility (CPU only)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312046300/job/148331483798"
+        },
+        {
+          "id": 148331484415,
+          "name": "test",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312046300/job/148331484415"
+        }
+      ]
+    }
+  ],
+  "upstreamMainAtPublication": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c",
+  "concurrentUpstreamIntegration": {
+    "commit": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c",
+    "tree": "f6d9cc5f7bf783f075a7535f10b2259332a95ea9",
+    "author": "54liujingcheng",
+    "parents": [
+      "693bbd75c335a6bb942ce0a6bc2e0f933ed068b8",
+      "6393ed7a3cac734e58ff45ad76e0025affb9a316"
+    ],
+    "message": "Merge pull request #62 and retain native package compression",
+    "sourceParent": true,
+    "differences": [
+      {
+        "path": "docs/AI使用与复核_0.4.98.md",
+        "upstream": "4c7e4b6226790f60dfc7286fc86f50b4b3b1efca",
+        "source": "db42e9d25a4c54b057690a89d24016b9e0b657ab"
+      },
+      {
+        "path": "docs/VERIFICATION-0.4.98.json",
+        "upstream": "6bd071a96e50faedd199e02abc7db19e2174e49c",
+        "source": "ff9c872f2ae3bbf1e20c2086a0a17a8bcd3b4ff2"
+      },
+      {
+        "path": "docs/design/core-0.4.98/README.md",
+        "upstream": "6e740f85285af48db028846e3e39f9f75d2a82e2",
+        "source": "9f5805d040681cc5ebc0104528799f8f9e626f90"
+      },
+      {
+        "path": "docs/design/core-0.4.98/captures.json",
+        "upstream": "7aa283f893bd0a1998165c1d32065ed27f547b66",
+        "source": "a205fe578bb71bb3f0cf21add1c5990ae30d94ec"
+      },
+      {
+        "path": "docs/design/core-0.4.98/dark-identifyTarget.webp",
+        "upstream": "cf7acf8ba6689e6f02494bc60f72b35bed506663",
+        "source": "7cd72d3e9ec49d098d433b7b35f67b6c958f8b79"
+      },
+      {
+        "path": "docs/design/core-0.4.98/light-editorCaption.webp",
+        "upstream": "fda8daf3cbbad49ac7fbd5179d2b5a8a46535a90",
+        "source": "29d09b099e9fa6d0cdbbeda67e77b82f23066794"
+      },
+      {
+        "path": "docs/design/core-0.4.98/light-identifyTarget.webp",
+        "upstream": "ec22e9dc2c8bcbbe6bcfc292072d6632bd836d18",
+        "source": "adfc1184e0fdd6df030cac29b03eb575c795350f"
+      },
+      {
+        "path": "docs/design/core-0.4.98/light-identifyZoomOpen.webp",
+        "upstream": "c41a201606f36f4146ccf638b2fca3dae95960b9",
+        "source": "f41a4650237ee85cb2c8d5bdcdb78a34b566d038"
+      },
+      {
+        "path": "docs/design/core-0.4.98/light-journalReader.webp",
+        "upstream": "1ad9d1cb54bfb8a93a2419f86e8ef0597c168b33",
+        "source": "d32380ce14c963dae6518127a7c549d0a7db6b86"
+      },
+      {
+        "path": "docs/design/core-0.4.98/light-journalSetup.webp",
+        "upstream": "785314bdc94a3fb8965787a6330d63c9777eada7",
+        "source": "b7ffa847333a492119676af56da6c553cb449785"
+      },
+      {
+        "path": "miniprogram/docs/VERIFICATION-0.4.98.json",
+        "upstream": "6bd071a96e50faedd199e02abc7db19e2174e49c",
+        "source": "ff9c872f2ae3bbf1e20c2086a0a17a8bcd3b4ff2"
+      },
+      {
+        "path": "miniprogram/miniprogram/field/services/guide-audio-catalog.ts",
+        "upstream": "38508fee668b1531e723cf7df2c222b93575cb91",
+        "source": "237d413fa8e028c0bbd774dfd4c29536420a8563"
+      },
+      {
+        "path": "miniprogram/scripts/build-guide-audio.mjs",
+        "upstream": "c1b654ead06d53d4ab3d7987600c175bb3faed9f",
+        "source": "4d7f4d46edfbbfc94bc9ade8b5657beaabe3bd81"
+      },
+      {
+        "path": "miniprogram/scripts/guide-audio-format.mjs",
+        "upstream": "f8667c3fb1a02d869c7013e7bd9187e00b1a94ba",
+        "source": "b9aafd96bedf41a7964f51a47cf8585833222624"
+      },
+      {
+        "path": "miniprogram/scripts/release-preflight.mjs",
+        "upstream": "2f5e3e382ed8e45887e054b122a2cb5b0858b5ce",
+        "source": "7dcceb6958bdfdc38a3c5eb2556d7f0c1612ed7c"
+      },
+      {
+        "path": "miniprogram/tests/guide-audio.test.cjs",
+        "upstream": "d977cd0e10a184b6e305078a3885f938b3324f05",
+        "source": "a6687b2aea76e59610f98055f40c3ad9c80e8d58"
+      },
+      {
+        "path": "miniprogram/tests/release-preflight.test.cjs",
+        "upstream": "f7b9ab5111c018db03175f6b77ad4b3f0e167875",
+        "source": "43528ea5965b0c7a4847c104ed93952378048e31"
+      }
+    ],
+    "runtimeDifferences": [
+      {
+        "path": "miniprogram/miniprogram/field/services/guide-audio-catalog.ts",
+        "upstream": "38508fee668b1531e723cf7df2c222b93575cb91",
+        "source": "237d413fa8e028c0bbd774dfd4c29536420a8563"
+      },
+      {
+        "path": "miniprogram/scripts/build-guide-audio.mjs",
+        "upstream": "c1b654ead06d53d4ab3d7987600c175bb3faed9f",
+        "source": "4d7f4d46edfbbfc94bc9ade8b5657beaabe3bd81"
+      },
+      {
+        "path": "miniprogram/scripts/guide-audio-format.mjs",
+        "upstream": "f8667c3fb1a02d869c7013e7bd9187e00b1a94ba",
+        "source": "b9aafd96bedf41a7964f51a47cf8585833222624"
+      },
+      {
+        "path": "miniprogram/scripts/release-preflight.mjs",
+        "upstream": "2f5e3e382ed8e45887e054b122a2cb5b0858b5ce",
+        "source": "7dcceb6958bdfdc38a3c5eb2556d7f0c1612ed7c"
+      },
+      {
+        "path": "miniprogram/tests/guide-audio.test.cjs",
+        "upstream": "d977cd0e10a184b6e305078a3885f938b3324f05",
+        "source": "a6687b2aea76e59610f98055f40c3ad9c80e8d58"
+      },
+      {
+        "path": "miniprogram/tests/release-preflight.test.cjs",
+        "upstream": "f7b9ab5111c018db03175f6b77ad4b3f0e167875",
+        "source": "43528ea5965b0c7a4847c104ed93952378048e31"
+      }
+    ],
+    "currentMain": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c",
+    "performedByThisAgent": false,
+    "includesFirstSourceCheckpoint": true,
+    "finalMetadataFollowupNotInObservedUpstream": true,
+    "allThreePushCIJobsGreen": true,
+    "ci": [
+      {
+        "id": 48312570606,
+        "name": "native-client-ci",
+        "headSHA": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c",
+        "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312570606",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "id": 148333330897,
+            "name": "verify",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 48312570625,
+        "name": "vision-backend-ci",
+        "headSHA": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c",
+        "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48312570625",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "id": 148333330699,
+            "name": "Real dependency compatibility (CPU only)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 148333331336,
+            "name": "test",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "preservation": "Do not overwrite teammate audio/package compression changes. Source-branch CI and upstream-push CI correspond to distinct trees. PR62 API remains open/unmerged despite the separate first-checkpoint merge."
+  },
+  "localChecks": {
+    "privateTests": 1838,
+    "teamTests": 1840,
+    "newTestsPerVariant": 25,
+    "backend": {
+      "passed": 1033,
+      "skipped": 3,
+      "coveragePercent": 90.57,
+      "scope": "CPU/local, with installed detector dependencies; hosted/provider/native acceptance is separate"
+    },
+    "focusedBackend": 134,
+    "nativeCompilers": {
+      "private": {
+        "WCC": 81,
+        "WCSC": 93
+      },
+      "team": {
+        "WCC": 73,
+        "WCSC": 85
+      }
+    }
+  },
+  "publicationRecord": "docs/PUBLICATION-0.4.98.json",
+  "remainingPlan": "docs/DEV-STATE.md",
+  "competitionTargets": {
+    "developmentReady": "2026-12-11",
+    "submission": "2026-12-13",
+    "timezone": "Asia/Shanghai",
+    "cutoffHours": "unknown"
+  },
+  "nextTrackingId": "R1012",
+  "open": [
+    "R978 native fonts/camera/layering/keyboard/hit testing/performance and provider operations",
+    "R979 actual native package/Upload analysis",
+    "R1011 tiny fold-cover layout",
+    "Teammate original-image/deployed-model comparison and all actual AI provider acceptance"
+  ],
+  "original48AndAllTrackingRetained": true,
+  "nativeAccepted": false,
+  "hostedActivationVerified": false,
+  "experienceUploaded": false,
+  "localTestRequested": false,
+  "agentInitiatedMerge": false,
+  "deployedByThisAgent": false,
+  "revisionClosedForNextScreenshotReport": true
+}

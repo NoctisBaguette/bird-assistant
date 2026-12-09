@@ -1,0 +1,37 @@
+{
+  "engine": "WebKit26.5",
+  "captures": [
+    {
+      "path": "dark-identifyTarget.webp",
+      "bytes": 37182,
+      "sha256": "8e14ebfbfa785df0f6a5ef811fe6ff0913d9e1095bff93720a0e438ed6c2000e"
+    },
+    {
+      "path": "light-editorCaption.webp",
+      "bytes": 18676,
+      "sha256": "c6e875edba1defb055d18dcc2b069912b05a74281e4ca34f742488791a0afe6b"
+    },
+    {
+      "path": "light-identifyTarget.webp",
+      "bytes": 37042,
+      "sha256": "c413167a6132b16a68266fbce3ee9d5b9ba1869e678edb2945495183a1d486fd"
+    },
+    {
+      "path": "light-identifyZoomOpen.webp",
+      "bytes": 39820,
+      "sha256": "1fd5c742f00f0154166ba48d67e31fbbd2a28f260c419989966c98b0970a3cbb"
+    },
+    {
+      "path": "light-journalReader.webp",
+      "bytes": 14842,
+      "sha256": "48fce86911cda5f3f1b6aa598d517b71ed57d83ed61417e77f0d6ab46054a519"
+    },
+    {
+      "path": "light-journalSetup.webp",
+      "bytes": 14864,
+      "sha256": "f2df9739d62df221e118eb7409d248e726997dc4f9e78d82ad10c4e3210de167"
+    }
+  ],
+  "initialFailureRetained": true,
+  "sourceScope": "Actual source; licensed photo and explicitly controlled candidates, not native/provider output."
+}
