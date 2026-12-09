@@ -1,0 +1,235 @@
+{
+  "version": "0.4.97",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "basis": "团队源码、受控客户端／媒体验证与精确提交CI；不代表真机、提供方、托管或送达验收。",
+  "teamSource": {
+    "repository": "NoctisBaguette/bird-assistant",
+    "branch": "fix/client-delivery-0.4.97-20261209",
+    "commit": "02f54b07ad1c7713f8b9d553c69056235e6d2bb7",
+    "tree": "40308f668aecb689c5daf1c9fcc042bda760745c",
+    "parentCheckpoint": "e5b95d190ac1f082d311d190d265551bcf389abe",
+    "treeProof": {
+      "everyEntryExact": true,
+      "leafEntries": 3270,
+      "deltaPaths": 95,
+      "outsideScopeChanges": 0
+    }
+  },
+  "review": {
+    "repository": "bird-assistant/bird-assistant",
+    "number": 61,
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/61",
+    "headSHA": "02f54b07ad1c7713f8b9d553c69056235e6d2bb7",
+    "baseSHA": "4d22ed2f215c065e403e0fd9d9a673fd733e706c",
+    "readyForReview": true,
+    "merged": false,
+    "state": "open",
+    "includesUnmerged096": true,
+    "previousPR": 60
+  },
+  "CI": {
+    "allThreeJobsGreen": true,
+    "runs": [
+      {
+        "id": 48285968640,
+        "name": "native-client-ci",
+        "event": "pull_request",
+        "headSHA": "02f54b07ad1c7713f8b9d553c69056235e6d2bb7",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48285968640",
+        "attempt": 1,
+        "completedAt": "2026-12-09T10:55:50Z",
+        "jobs": [
+          {
+            "id": 148240603278,
+            "name": "verify",
+            "status": "completed",
+            "conclusion": "success",
+            "checkoutSHA": "faab8973d77255e7d3b49c3d2af762edd94a3a57"
+          }
+        ]
+      },
+      {
+        "id": 48285969104,
+        "name": "vision-backend-ci",
+        "event": "pull_request",
+        "headSHA": "02f54b07ad1c7713f8b9d553c69056235e6d2bb7",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48285969104",
+        "attempt": 1,
+        "completedAt": "2026-12-09T10:59:56Z",
+        "jobs": [
+          {
+            "id": 148240604811,
+            "name": "Real dependency compatibility (CPU only)",
+            "status": "completed",
+            "conclusion": "success",
+            "checkoutSHA": "faab8973d77255e7d3b49c3d2af762edd94a3a57"
+          },
+          {
+            "id": 148240605573,
+            "name": "test",
+            "status": "completed",
+            "conclusion": "success",
+            "checkoutSHA": "faab8973d77255e7d3b49c3d2af762edd94a3a57"
+          }
+        ]
+      }
+    ],
+    "testedMergeProof": {
+      "sha": "faab8973d77255e7d3b49c3d2af762edd94a3a57",
+      "tree": "40308f668aecb689c5daf1c9fcc042bda760745c",
+      "parents": [
+        "4d22ed2f215c065e403e0fd9d9a673fd733e706c",
+        "02f54b07ad1c7713f8b9d553c69056235e6d2bb7"
+      ],
+      "entireSourceTreeExact": true,
+      "basis": "Exact tree SHA identity with the independently fully verified final team source tree."
+    },
+    "clientTests": 1815,
+    "backend": {
+      "passed": 979,
+      "skipped": 57,
+      "coveragePercent": 88.07,
+      "coverageThresholdPercent": 80
+    },
+    "cpuCompatibilityTests": 94,
+    "newRecoveryContract": {
+      "separateClientProcesses": 3,
+      "archivedSlots": 3,
+      "realOriginalsDecoded": 3,
+      "backupAndDraftHashesExact": true
+    }
+  },
+  "localClientChecks": {
+    "private": 1813,
+    "team": 1815,
+    "newRegressions": 54,
+    "privateWCCWCSC": [
+      81,
+      93
+    ],
+    "teamWCCWCSC": [
+      73,
+      85
+    ]
+  },
+  "sourceVisualReview": {
+    "sourceViewExecutions": 5088,
+    "geometryObservations": 16528,
+    "scrollObservations": 11440,
+    "pressChecks": 14144,
+    "reducedMotionObservations": 2528,
+    "matchedJournalComparisons": 1424,
+    "allComparedRectanglesExact": 1424,
+    "PNGByteExact": 1134,
+    "PNGDifferencesRetained": 290,
+    "sameInputControlComparisons": 104,
+    "sameInputPNGDifferences": 12,
+    "initialScreenshotTimeouts": 3,
+    "focusedRetryResolved": true,
+    "individualCapturesPerVariant": 54,
+    "declaredRoutes": {
+      "private": 48,
+      "team": 40
+    },
+    "visibleRoutes": 39,
+    "basis": "Controlled production source projections and declared-feedback checks; no native/device acceptance."
+  },
+  "sourceInventory": {
+    "team": {
+      "main": {
+        "sourceBytes": 2073854,
+        "marginTo2MiB": 23298
+      },
+      "field": {
+        "sourceBytes": 2024900,
+        "marginTo2MiB": 72252
+      },
+      "journal": {
+        "sourceBytes": 945998,
+        "marginTo2MiB": 1151154
+      },
+      "calendar-art": {
+        "sourceBytes": 762681,
+        "marginTo2MiB": 1334471
+      },
+      "travel": {
+        "sourceBytes": 356281,
+        "marginTo2MiB": 1740871
+      },
+      "encounter": {
+        "sourceBytes": 128194,
+        "marginTo2MiB": 1968958
+      },
+      "personal": {
+        "sourceBytes": 124827,
+        "marginTo2MiB": 1972325
+      },
+      "portable": {
+        "sourceBytes": 63653,
+        "marginTo2MiB": 2033499
+      },
+      "maintenance": {
+        "sourceBytes": 37777,
+        "marginTo2MiB": 2059375
+      }
+    }
+  },
+  "acceptance": {
+    "native": false,
+    "hostedActivation": false,
+    "realProviderQuality": false,
+    "experienceUpload": false,
+    "merged": false,
+    "localTestRequested": false
+  },
+  "tracking": {
+    "range": "R981-R998",
+    "next": "R999",
+    "original48AndAllRRetained": true,
+    "nativeR978Open": true,
+    "nativePackageR979Open": true
+  },
+  "mainPolicy": {
+    "scope": "README／根docs，未提升运行时代码",
+    "protectedNonDocLeaves": 67,
+    "allProtectedPreserved": true,
+    "expectedHeadNonForced": true
+  },
+  "previousVersionRefs": [
+    {
+      "repo": "NoctisBaguette/bird-assistant",
+      "branch": "fix/client-delivery-0.4.94-20261208",
+      "sha": "f7cc28641fc99713f14f45d86e4dfabe30493b8f",
+      "preserved": true
+    },
+    {
+      "repo": "NoctisBaguette/bird-assistant",
+      "branch": "fix/client-delivery-0.4.93-20261208",
+      "sha": "bf9e86153fcc920c3c6917ab3592a808b718772f",
+      "preserved": true
+    },
+    {
+      "repo": "NoctisBaguette/bird-assistant",
+      "branch": "fix/client-delivery-0.4.95-20261208",
+      "sha": "1e879e8e6ce7e462fe7bc76a6af7d466870c632f",
+      "preserved": true
+    },
+    {
+      "repo": "NoctisBaguette/bird-assistant",
+      "branch": "fix/client-delivery-0.4.96-20261209",
+      "sha": "ec0264b6ea2fa4aa24d5e180e0b4875c254bd3dd",
+      "preserved": true
+    }
+  ],
+  "currentHandoff": "docs/DEV-STATE.md",
+  "nextDevelopment": [
+    "继续薄弱页面的手机／iPhone视觉和交互复核。",
+    "继续媒体草稿槽／明确归属恢复，保留原发送意图与回执。",
+    "真机、真实业务／H5／模型、字体权利、管理范围和票券目的地仍待核实。"
+  ]
+}
