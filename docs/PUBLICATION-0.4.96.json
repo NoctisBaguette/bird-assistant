@@ -1,0 +1,311 @@
+{
+  "version": "0.4.96",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "recordedAt": "2026-12-09T08:18:08.248Z",
+  "teamSource": {
+    "repository": "NoctisBaguette/bird-assistant",
+    "branch": "fix/client-delivery-0.4.96-20261209",
+    "commit": "ec0264b6ea2fa4aa24d5e180e0b4875c254bd3dd",
+    "tree": "e46a3bb86e5555335bd170efbf11bfee07961201",
+    "parentCheckpoint": "9d7af7387fe8d52e1e7c4151f5baa1c187bae1a1",
+    "upstreamBase": "4d22ed2f215c065e403e0fd9d9a673fd733e706c",
+    "treeProof": {
+      "tree": "e46a3bb86e5555335bd170efbf11bfee07961201",
+      "entries": 3174,
+      "deltaPaths": 75,
+      "everyEntryExact": true,
+      "outsideScopeChanges": 0,
+      "preservedPriorCheckpoint": true
+    }
+  },
+  "review": {
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/60",
+    "number": 60,
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "headSHA": "ec0264b6ea2fa4aa24d5e180e0b4875c254bd3dd",
+    "mergeCommitSHA": "a37a91e824ecda5d044ce2a8c1a4484b45529858",
+    "bodyUpdated": true,
+    "maintainerEditAndSecretAccess": false
+  },
+  "CI": {
+    "allThreeJobsGreen": true,
+    "runs": [
+      {
+        "id": 48257510239,
+        "name": "native-client-ci",
+        "event": "pull_request",
+        "headSHA": "ec0264b6ea2fa4aa24d5e180e0b4875c254bd3dd",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48257510239",
+        "attempt": 1,
+        "completedAt": "2026-12-09T08:05:40Z",
+        "jobs": [
+          {
+            "id": 148142784169,
+            "name": "verify",
+            "status": "completed",
+            "conclusion": "success",
+            "checkoutSHA": "a37a91e824ecda5d044ce2a8c1a4484b45529858"
+          }
+        ]
+      },
+      {
+        "id": 48257510325,
+        "name": "vision-backend-ci",
+        "event": "pull_request",
+        "headSHA": "ec0264b6ea2fa4aa24d5e180e0b4875c254bd3dd",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48257510325",
+        "attempt": 1,
+        "completedAt": "2026-12-09T08:08:39Z",
+        "jobs": [
+          {
+            "id": 148142784686,
+            "name": "Real dependency compatibility (CPU only)",
+            "status": "completed",
+            "conclusion": "success",
+            "checkoutSHA": "a37a91e824ecda5d044ce2a8c1a4484b45529858"
+          },
+          {
+            "id": 148142784944,
+            "name": "test",
+            "status": "completed",
+            "conclusion": "success",
+            "checkoutSHA": "a37a91e824ecda5d044ce2a8c1a4484b45529858"
+          }
+        ]
+      }
+    ],
+    "testedMergeProof": {
+      "sha": "a37a91e824ecda5d044ce2a8c1a4484b45529858",
+      "tree": "e46a3bb86e5555335bd170efbf11bfee07961201",
+      "parents": [
+        "4d22ed2f215c065e403e0fd9d9a673fd733e706c",
+        "ec0264b6ea2fa4aa24d5e180e0b4875c254bd3dd"
+      ],
+      "entireSourceTreeExact": true
+    },
+    "clientTests": 1761,
+    "backend": {
+      "passed": 979,
+      "skipped": 57,
+      "coveragePercent": 88.07,
+      "coverageThresholdPercent": 80
+    },
+    "cpuCompatibilityTests": 94
+  },
+  "controlledRegressionEvidence": {
+    "executionHeadSHA": "ec0264b6ea2fa4aa24d5e180e0b4875c254bd3dd",
+    "testedCheckout": "a37a91e824ecda5d044ce2a8c1a4484b45529858",
+    "jobID": 148142784944,
+    "basis": "当前团队源码的 CI 重新运行生产客户端、受控本地 HTTP 后端和真实媒体解码；不是两台真机，也不是外部服务商验收。",
+    "editableOriginalSync": {
+      "contractVersion": "0.4.84",
+      "realHTTPRequests": 53,
+      "controlledAccounts": 2,
+      "controlledClients": 2,
+      "byteExactOriginals": 4,
+      "decodable": [
+        "JPEG",
+        "WAV",
+        "MP4"
+      ],
+      "lostCommit": true,
+      "lostRestoreReceipt": true,
+      "interruptedChunk": true,
+      "cleanUpdateAfterQuotaFailure": true,
+      "divergentFork": true,
+      "accountRefreshGuard": true,
+      "retainedVersions": true,
+      "remoteDeletionPreservesLocal": true
+    },
+    "forumMedia": {
+      "version": "0.4.85",
+      "realHTTPRequests": 68,
+      "failed": 0,
+      "accounts": 3,
+      "orderedOriginals": 3,
+      "decodable": [
+        "JPEG",
+        "WAV",
+        "MP4",
+        "normalized AAC",
+        "normalized H264"
+      ],
+      "lostPostAcknowledgement": true,
+      "lostGroupAcknowledgementAfterLeave": true,
+      "moderatedMultiClipPost": true,
+      "moderatedReplyClips": true,
+      "conversationIsolation": true,
+      "senderWithdrawalAfterLeaveOrBlock": true,
+      "accountRefreshGuard": true,
+      "byteExactLocalOriginals": true,
+      "noProviderMessages": true
+    },
+    "encounterReview": {
+      "version": "0.4.86",
+      "realHTTPRequests": 19,
+      "failed": 0,
+      "accounts": 2,
+      "decoding": [
+        "JPEG",
+        "WAV through real ffmpeg"
+      ],
+      "model": "controlled fixture only",
+      "photoGatewayAndVision": true,
+      "sharedMobileAudioAuth": true,
+      "explicitMultiTarget": true,
+      "distinctScalesPreserved": true,
+      "duplicateExclusion": true,
+      "privateByteExactOriginals": true,
+      "privateReportReopen": true,
+      "mismatchedProofsRejected": 3,
+      "noUploadOnCapabilityAccountMismatch": true,
+      "cancellationAndLateResults": true,
+      "noExternalProviders": true
+    },
+    "independentOriginalArchive": {
+      "contractVersion": "0.4.88",
+      "basis": "compiled production export/import with real JPEG/WAV/H264 bytes, Pillow/ffprobe native shims and independent Python parser; not native WeChat",
+      "scopes": [
+        {
+          "scope": "studio",
+          "realOriginals": 3,
+          "byteExact": true,
+          "independentMediaDecode": true,
+          "independentExtraction": true,
+          "existingOutputPreserved": true,
+          "rejectedBeforeExtraction": true,
+          "corruptionsRejected": 4
+        },
+        {
+          "scope": "encounter",
+          "realOriginals": 2,
+          "byteExact": true,
+          "independentMediaDecode": true,
+          "independentExtraction": true,
+          "existingOutputPreserved": true,
+          "rejectedBeforeExtraction": true,
+          "corruptionsRejected": 4
+        }
+      ]
+    },
+    "encounterRecovery": {
+      "passed": true,
+      "separateProcesses": true,
+      "independentPython": true,
+      "archivedSlots": 3,
+      "originals": 2
+    }
+  },
+  "sourceVisualReview": {
+    "visibleRoutes": 38,
+    "controlledWindows": 16,
+    "themes": 2,
+    "variants": 2,
+    "engines": [
+      {
+        "name": "Chromium headless shell",
+        "version": "156.0.8078.129"
+      },
+      {
+        "name": "WebKit",
+        "version": "26.5"
+      }
+    ],
+    "playwright": "1.62.1",
+    "sourceViewExecutionsIncludingFocusedReruns": 17920,
+    "geometryObservations": 50968,
+    "scrollObservationsIncluded": 33048,
+    "declaredPressFeedbackChecks": 52396,
+    "reducedMotionObservations": 432,
+    "rawFindingsRetained": true,
+    "allFindingsClassifiedWithinFixtures": true,
+    "nativeAcceptance": false,
+    "referenceAnchor": {
+      "width": 365,
+      "height": 814,
+      "basis": "Existing Pura 80 Pro DevTools window; Pura 70 Pro+ runtime unmeasured"
+    },
+    "artifacts": "docs/design/compatibility-0.4.96/README.md",
+    "verification": "docs/VERIFICATION-0.4.96.json"
+  },
+  "acceptance": {
+    "nativeDevices": false,
+    "realProvider": false,
+    "hostedActivation": false,
+    "experienceUpload": false,
+    "merged": false,
+    "localTestRequested": false
+  },
+  "tracking": {
+    "batch": "R961–R980",
+    "next": "R981",
+    "nativeOpen": "R978",
+    "packageHeadroomPartial": "R979",
+    "original48AndPriorRHistoriesRetained": true
+  },
+  "mainPolicy": {
+    "scope": "仅更新 README.md 与根 docs/；MAIN 运行时代码保持原基线，0.4.96 源码见交付分支。",
+    "nonForceExpectedHeadUpdates": true
+  },
+  "limits": [
+    "源码投影视图不能代替微信 iOS／Android／HarmonyOS 真机字体、触控、原生键盘、FPS 和触觉反馈验收。",
+    "原始几何标记包含已分类或已被后续修复替代的观察，不能宣称所有计数为零。",
+    "原生 Upload 包体及主包余量仍待分析。",
+    "真实 H5／业务服务启用、Qwen 证据质量及两台真机／账号仍待验收。",
+    "保留原始功能与视觉队列，本批不代表整个小程序全部完成。"
+  ],
+  "basis": "0.4.96 手机窗口、键盘时序与视觉复核最终回执：源码已提交，PR60 已可审查，未合并、未部署、未 Upload。",
+  "localClientChecks": {
+    "team": 1761,
+    "newRegressions": 54,
+    "WCCWCSC": [
+      72,
+      83
+    ]
+  },
+  "rawSourcePackages": {
+    "main": {
+      "bytes": 2092800,
+      "marginTo2MiB": 4352
+    },
+    "field": {
+      "bytes": 2050642,
+      "marginTo2MiB": 46510
+    },
+    "nativeUploadSize": false
+  },
+  "previousFrozenRefs": [
+    {
+      "repo": "NoctisBaguette/bird-assistant",
+      "branch": "fix/client-delivery-0.4.94-20261208",
+      "sha": "f7cc28641fc99713f14f45d86e4dfabe30493b8f",
+      "preserved": true
+    },
+    {
+      "repo": "NoctisBaguette/bird-assistant",
+      "branch": "fix/client-delivery-0.4.93-20261208",
+      "sha": "bf9e86153fcc920c3c6917ab3592a808b718772f",
+      "preserved": true
+    },
+    {
+      "repo": "NoctisBaguette/bird-assistant",
+      "branch": "fix/client-delivery-0.4.95-20261208",
+      "sha": "1e879e8e6ce7e462fe7bc76a6af7d466870c632f",
+      "preserved": true
+    }
+  ],
+  "mainPublicationBase": {
+    "repository": "NoctisBaguette/bird-assistant",
+    "parent": "3c1aa0e3dffd2e697eb493e1d511a413db583b46",
+    "protectedNonDocBlobs": 67,
+    "protectedBlobsPreserved": true
+  },
+  "nextSteps": "docs/DEV-STATE.md"
+}
