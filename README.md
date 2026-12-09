@@ -1,11 +1,11 @@
-# 羽迹 Bird Assistant — 0.4.98 客户端源码检查点
+# 羽迹 Bird Assistant — 0.4.99 识别源码检查点
 
-本轮修复手帐逐字混合字体、旧封面缓存、页面字体归属，以及识别框/标签/变焦/取景状态和AI写作等待。保留原稿、素材、AppID/配置、字体版本和既有提交祖先。
-独立观察到上游6d12a1f的push CI三项任务也已通过；该结果对应另一棵源码树，不能替代真机Upload/供应商验收。
+修复识别后工具框高度不更新、详情内容遮挡、嵌套滚动和短横屏帮助入口；快门独立显示。当前目标优先于旧丢失预测。真实 CPU 复现的 ByteTrack IoU/置信度重复门槛已在源码修复，附独立补丁，未覆盖队友有效回滚或部署。
 
+[当前交接](docs/DEV-STATE.md) · [精确源码/CI/冻结指针](docs/PUBLICATION-0.4.99.json) · [交付说明](docs/client-delivery-0.4.99-20261209.md) · [实际源码截图](docs/design/identification-0.4.99/README.md) · [PR #63](https://github.com/bird-assistant/bird-assistant/pull/63)。
 
-[当前交接](docs/DEV-STATE.md) · [精确提交/CI/冻结指针](docs/PUBLICATION-0.4.98.json) · [交付说明](docs/client-delivery-0.4.98-20261209.md) · [源码视觉证据](docs/design/core-0.4.98/README.md) · [核心目标/评分/展示主线](docs/core-readiness-0.4.98.md) · [PR62](https://github.com/bird-assistant/bird-assistant/pull/62)。
+私仓 1845 / 团队 1848 测试、本地后端 1038 通过/3跳过；准确提交的三项 CI 通过，PR 待评审。288 个识别动作源投影状态与额外 120 个静态状态完成复核；受控同 JPEG 回放丢失预测 12→0，检测帧数不变，不代表通用准确率、自然运动、线上 AI 或真机验收。
 
-目标为12月11日前开发就绪、13日前比赛提交，具体时刻未知。真实线上AI/模型效果、iPhone/华为真机兼容、实际Upload包体及R1011超小折叠窗口仍待验收。本轮未要求本机测试，未由本代理执行合并、部署或体验版上传。队友并行将首个.98源码检查点纳入上游6d12a1f，并保留音频/打包压缩变更；冻结源码与上游差异见回执。
+保留上游鸟声/压缩六文件原字节。12 月 11 日开发就绪、13 日比赛提交，时刻未知；识别优先，暂缓大范围美化/适配扩展。R978/R979/R1011 与真实服务/更广泛问题仍开放。未要求新的用户本机测试，未由代理合并、部署或 Upload。
 
-本自有fork MAIN仅更新README/根docs；运行源码请使用回执指定的版本分支。原48项与所有R历史保留，下一项R1012。[上一版README](docs/history/README-0.4.97.md)。
+本自有 fork MAIN 仅 README/根 docs；运行源码请用回执中的版本分支。原稿、配置、许可、字体差异、冻结发布及原48/全部R历史保留，下一项 R1019。[上一版 README](docs/history/README-0.4.98.md)。
