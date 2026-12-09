@@ -1,0 +1,48 @@
+{
+  "version": "0.4.97",
+  "status": "进行中检查点，未固定版本／未完成真机验收",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "source": {
+    "repository": "NoctisBaguette/bird-assistant",
+    "branch": "fix/client-delivery-0.4.97-20261209",
+    "parent": "ec0264b6ea2fa4aa24d5e180e0b4875c254bd3dd",
+    "commit": "e5b95d190ac1f082d311d190d265551bcf389abe",
+    "tree": "54da78b30846770f499ad2fc613d9cc553988e02",
+    "treeProof": {
+      "entries": 3193,
+      "everyEntryExact": true,
+      "deltaPaths": 50,
+      "outsideScopeChanges": 0
+    }
+  },
+  "checks": {
+    "teamClient": 1813,
+    "newChecks": 52,
+    "WCCWCSC": [
+      73,
+      85
+    ],
+    "realFileProcesses": 3,
+    "independentPython": true,
+    "archivedSlots": 3,
+    "realOriginalsDecoded": 3
+  },
+  "visualMatrix": "in progress",
+  "currentHeadCI": "pending",
+  "frozen97": false,
+  "previousReview": "https://github.com/bird-assistant/bird-assistant/pull/60",
+  "newReview": null,
+  "nativeAccepted": false,
+  "hostedActivationVerified": false,
+  "experienceUploaded": false,
+  "merged": false,
+  "localTestRequested": false,
+  "remaining": "R981–R998 completion, full visual comparison, current-head CI and final publication; original48/prior R queue retained",
+  "mainPolicy": {
+    "scope": "README.md and root docs only",
+    "base": "e3f4ef5aa06254aeb4f2f84826cd3342321c74c4",
+    "protectedNonDocBlobs": 67,
+    "preserved": true
+  }
+}
