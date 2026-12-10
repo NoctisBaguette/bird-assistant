@@ -1,3 +1,13 @@
+# 0.4.104：全程序独立复核
+
+独立发现并修复11处额外产品问题，逐一审阅39个产品页面的明暗主题及滚动末端画面。精确提交 `ff518e5dc0f471b898ed48fc4b0c21e1e6515c42` 的三个CI任务均通过：客户端1,932项；后端979项通过、65项可选依赖跳过；真实CPU依赖102项。
+
+[交付与独立判断](docs/client-delivery-0.4.104-20261211.md) · [截图／视频](docs/design/review-0.4.104/README.md) · [下一步](docs/next-steps-0.4.104.md) · [精确发布／CI记录](docs/PUBLICATION-0.4.104.json) · [团队PR #67](https://github.com/bird-assistant/bird-assistant/pull/67)
+
+真机移动相机、2022–2026设备兼容、真实部署／供应商准确率、导入视频识别及编译包体仍开放。自有MAIN仅更新根README与docs，运行代码在PR候选分支；保留队友改动与后端回滚。
+
+---
+
 # bird-assistant — 0.4.103 素材与交互核验
 
 [团队PR #67](https://github.com/bird-assistant/bird-assistant/pull/67)已开启；精确提交`657b82c`的客户端、后端与真实CPU依赖CI全部通过。追加提交仅修复复核视频编码兼容性，运行代码不变。自有MAIN仅文档；真机移动取景、逐设备兼容、编译包体与真实供应商准确率仍开放。
