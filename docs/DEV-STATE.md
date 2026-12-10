@@ -1,6 +1,6 @@
 # 当前0.4.103交接
 
-[团队PR #67](https://github.com/bird-assistant/bird-assistant/pull/67)已开启；精确提交`ddc6f8f`的客户端、后端与真实CPU依赖CI全部通过。自有MAIN仅文档，运行源码在版本分支；真机移动取景、逐设备兼容、编译包体与真实供应商准确率仍开放。
+[团队PR #67](https://github.com/bird-assistant/bird-assistant/pull/67)已开启；精确提交`657b82c`的客户端、后端与真实CPU依赖CI全部通过。追加提交仅修复复核视频编码兼容性，运行代码不变。自有MAIN仅文档；真机移动取景、逐设备兼容、编译包体与真实供应商准确率仍开放。
 
 [修复、测试与画面判断](client-delivery-0.4.103-20261211.md) · [下一步](next-steps-0.4.103.md) · [源码图集／视频](design/review-0.4.103/README.md) · [精确源码／PR／CI](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.103.json)。源码分支`fix/client-delivery-0.4.103-20261211`。PR66已独立合并；新分支父提交084aebe，四份新会议纪要与有效后端回滚均保留。
 

@@ -1,6 +1,6 @@
 # bird-assistant — 0.4.103 素材与交互核验
 
-[团队PR #67](https://github.com/bird-assistant/bird-assistant/pull/67)已开启；精确提交`ddc6f8f`的客户端、后端与真实CPU依赖CI全部通过。自有MAIN仅文档，运行源码在版本分支；真机移动取景、逐设备兼容、编译包体与真实供应商准确率仍开放。
+[团队PR #67](https://github.com/bird-assistant/bird-assistant/pull/67)已开启；精确提交`657b82c`的客户端、后端与真实CPU依赖CI全部通过。追加提交仅修复复核视频编码兼容性，运行代码不变。自有MAIN仅文档；真机移动取景、逐设备兼容、编译包体与真实供应商准确率仍开放。
 
 统一缩略图、原图比例、红色操作、音频进度、透明图标、明暗层级与弹性选项；减少相机重复编码，真机卡顿仍待验收。[交付与测试](docs/client-delivery-0.4.103-20261211.md) · [图集／视频](docs/design/review-0.4.103/README.md) · [下一步](docs/next-steps-0.4.103.md) · [精确发布／PR／CI](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.103.json)。新分支基于PR66之后的上游084aebe，保留四份新会议纪要与后端有效回滚；未自动合并／部署／Upload。下方保留历史与原项目说明。
 

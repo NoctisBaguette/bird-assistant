@@ -1,6 +1,6 @@
 {
   "version": "0.4.103",
-  "recordedAt": "2026-12-11T03:57:40.627961+08:00",
+  "recordedAt": "2026-12-11T04:09:44.671700+08:00",
   "timezone": "Asia/Shanghai",
   "status": "源码已发布；团队PR #67开启，三项精确提交CI通过；真机移动取景、设备、编译包体和真实供应商准确率仍开放",
   "source": {
@@ -11,7 +11,11 @@
     "branch": "fix/client-delivery-0.4.103-20261211",
     "message": "修复0.4.103素材交互、明暗对比并减少取景重复编码",
     "tree": "1538e2877f123eae528df3abea1e6187d73f23d8",
-    "sha": "ddc6f8fa09e26f4d71b342d7516541227cedeb1b"
+    "sha": "ddc6f8fa09e26f4d71b342d7516541227cedeb1b",
+    "runtimeTestedSHA": "ddc6f8fa09e26f4d71b342d7516541227cedeb1b",
+    "candidateHeadSHA": "657b82c0249dba18522c89623e6195b10fab052b",
+    "candidateHeadTree": "7a868a6cf584f91aa4b9da7c2758e71667d810e4",
+    "artifactOnlyFollowup": true
   },
   "upstreamPR": {
     "number": 67,
@@ -19,21 +23,21 @@
     "state": "open",
     "draft": false,
     "merged": false,
-    "headSHA": "ddc6f8fa09e26f4d71b342d7516541227cedeb1b",
+    "headSHA": "657b82c0249dba18522c89623e6195b10fab052b",
     "baseSHA": "084aebe64605cbfd2a419d914362f5205c9aed75",
     "maintainerCanModify": false
   },
   "ci": {
     "allJobsPassed": true,
-    "headSHA": "ddc6f8fa09e26f4d71b342d7516541227cedeb1b",
-    "checkedAt": "2026-12-10T19:57:39.727Z",
+    "headSHA": "657b82c0249dba18522c89623e6195b10fab052b",
+    "checkedAt": "2026-12-10T20:09:34.286Z",
     "jobs": [
       {
-        "id": 149462699982,
+        "id": 149470932241,
         "name": "verify",
         "status": "completed",
         "conclusion": "success",
-        "run_id": 48633286843,
+        "run_id": 48635585653,
         "logs_url": null,
         "steps": [
           {
@@ -99,11 +103,11 @@
         ]
       },
       {
-        "id": 149462699675,
+        "id": 149470931800,
         "name": "test",
         "status": "completed",
         "conclusion": "success",
-        "run_id": 48633287365,
+        "run_id": 48635585708,
         "logs_url": null,
         "steps": [
           {
@@ -241,11 +245,11 @@
         ]
       },
       {
-        "id": 149462700180,
+        "id": 149470932571,
         "name": "Real dependency compatibility (CPU only)",
         "status": "completed",
         "conclusion": "success",
-        "run_id": 48633287365,
+        "run_id": 48635585708,
         "logs_url": null,
         "steps": [
           {
@@ -325,29 +329,29 @@
     ],
     "workflowRuns": [
       {
-        "id": 48633286843,
+        "id": 48635585653,
         "name": "native-client-ci",
-        "headSHA": "ddc6f8fa09e26f4d71b342d7516541227cedeb1b",
+        "headSHA": "657b82c0249dba18522c89623e6195b10fab052b",
         "event": "pull_request",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48633286843",
-        "createdAt": "2026-12-10T19:52:31Z",
-        "updatedAt": "2026-12-10T19:53:16Z"
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48635585653",
+        "createdAt": "2026-12-10T20:04:18Z",
+        "updatedAt": "2026-12-10T20:05:04Z"
       },
       {
-        "id": 48633287365,
+        "id": 48635585708,
         "name": "vision-backend-ci",
-        "headSHA": "ddc6f8fa09e26f4d71b342d7516541227cedeb1b",
+        "headSHA": "657b82c0249dba18522c89623e6195b10fab052b",
         "event": "pull_request",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48633287365",
-        "createdAt": "2026-12-10T19:52:31Z",
-        "updatedAt": "2026-12-10T19:56:26Z"
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48635585708",
+        "createdAt": "2026-12-10T20:04:18Z",
+        "updatedAt": "2026-12-10T20:08:26Z"
       }
     ],
-    "note": "All three jobs belong to 0.4.103 head ddc6f8f; no earlier CI reused"
+    "note": "All three jobs belong to the current 0.4.103 PR head, including the documentation-only video repair; no earlier CI reused"
   },
   "localChecks": {
     "privateClientPassed": 1913,
@@ -414,6 +418,100 @@
       "protectedMatches": 10
     }
   ],
+  "artifactFollowupProof": [
+    {
+      "key": "private",
+      "compareURL": "https://github.com/NoctisBaguette/bird-assistant-miniprogram/compare/8edb89a1834a37864123d3180614d046c4f5efd8...01d37ef34d215e480db93fc477c8a2e4a065f767",
+      "parentSHA": "8edb89a1834a37864123d3180614d046c4f5efd8",
+      "headSHA": "01d37ef34d215e480db93fc477c8a2e4a065f767",
+      "onlyDocumentationChanged": true,
+      "runtimeIdentical": true,
+      "changedFiles": [
+        {
+          "path": "docs/design/review-0.4.103/README.md",
+          "sha": "b5e65e586500cb4b1279ab6f42081be1938af1d9",
+          "status": "modified"
+        },
+        {
+          "path": "docs/design/review-0.4.103/tab-motion.mp4",
+          "sha": "78689227389af183d7a4aa6c7c603f6344d5d04d",
+          "status": "modified"
+        },
+        {
+          "path": "docs/validation/0.4.103/export-playback.json",
+          "sha": "00ec7638b17a5c06ad75bf71f435d7f0211f63f0",
+          "status": "added"
+        }
+      ],
+      "runtimeFrozenCheckpointPreserved": true
+    },
+    {
+      "key": "team",
+      "compareURL": "https://github.com/NoctisBaguette/bird-assistant/compare/ddc6f8fa09e26f4d71b342d7516541227cedeb1b...657b82c0249dba18522c89623e6195b10fab052b",
+      "parentSHA": "ddc6f8fa09e26f4d71b342d7516541227cedeb1b",
+      "headSHA": "657b82c0249dba18522c89623e6195b10fab052b",
+      "onlyDocumentationChanged": true,
+      "runtimeIdentical": true,
+      "changedFiles": [
+        {
+          "path": "docs/design/review-0.4.103/README.md",
+          "sha": "600157060c6a6b5d58957c62cca49fa7eaac9361",
+          "status": "modified"
+        },
+        {
+          "path": "docs/design/review-0.4.103/tab-motion.mp4",
+          "sha": "78689227389af183d7a4aa6c7c603f6344d5d04d",
+          "status": "modified"
+        },
+        {
+          "path": "docs/validation/0.4.103/export-playback.json",
+          "sha": "00ec7638b17a5c06ad75bf71f435d7f0211f63f0",
+          "status": "added"
+        }
+      ],
+      "runtimeFrozenCheckpointPreserved": true
+    }
+  ],
+  "offlinePlayback": {
+    "version": "0.4.103",
+    "scope": "Offline review viewer in WebKit, not native mini-program acceptance",
+    "engine": "26.0",
+    "galleryItems": 66,
+    "passingNamedCases": 3829,
+    "filteredAudioStages": 6,
+    "filenameSearch": "6 matching cases (first 120 shown)",
+    "darkThemeFilter": true,
+    "variantFilter": true,
+    "playback": [
+      {
+        "duration": 52.8,
+        "time": 0.125634487,
+        "ready": 3,
+        "width": 850,
+        "height": 1080,
+        "error": null
+      },
+      {
+        "duration": 4.834,
+        "time": 0.091786389,
+        "ready": 3,
+        "width": 850,
+        "height": 1080,
+        "error": null
+      }
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "missingGalleryImages": [],
+    "exportRepair": {
+      "originalH264Level": 60,
+      "finalH264Level": 32,
+      "finalFrameRate": "30/1",
+      "change": "Resample recorded timestamps to a 30 fps review export and H.264 High level 3.2. Production runtime unchanged; this is not a native 30 FPS claim.",
+      "originalSHA256": "7d53e16c7828b4e69624e190a18bed07259215e5329ebdc4f7d21ec0037b6d61",
+      "finalSHA256": "022362c1251ae938e3654e737c273a44fb3af79392427fadff8699c5d887c171"
+    }
+  },
   "sourceInventory": {
     "scope": "Raw source inventory; not native compiled/upload size",
     "privateMainBytes": 2084942,
@@ -514,8 +612,8 @@
       "README.md",
       "docs/**"
     ],
-    "parentSHA": "981a5c1dce0611b814bc19774bcc72dd9ae5ad57",
-    "parentTree": "74bc890c435cadba1cb35deef3a6ed8ada1a70e7"
+    "parentSHA": "2df76e7e4a1883400ab188b2d14f36d563faf711",
+    "parentTree": "bdea1a4255bc343129511ddd639a6dd7235bfbd8"
   },
   "report": "docs/client-delivery-0.4.103-20261211.md",
   "verification": "docs/VERIFICATION-0.4.103.json",
