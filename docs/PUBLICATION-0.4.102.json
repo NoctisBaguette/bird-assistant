@@ -1,0 +1,451 @@
+{
+  "version": "0.4.102",
+  "recordedAt": "2026-12-10T20:37:55.092145+08:00",
+  "timezone": "Asia/Shanghai",
+  "status": "源码已发布；团队PR #66开启，三项精确提交CI通过；真机／真实供应商／视频识别仍开放",
+  "source": {
+    "key": "team",
+    "repo": "NoctisBaguette/bird-assistant",
+    "parent": "d2a2ad7da41f45b0487cf051e134a5b1486d145d",
+    "base": "67c459809a8d0f7744be385f055d5595e4c1660e",
+    "tree": "45151ae459229423102e0eea3c17f9579ac8c448",
+    "proof": {
+      "unchangedBaseLeaves": 3412,
+      "selectedExistingLeaves": 16,
+      "addedLeaves": 44,
+      "unexpectedChanges": 0,
+      "deletions": 0,
+      "allSelectedBytesMatch": true
+    },
+    "sha": "6b6e775780d1fdda39c922a175f19e531f8a3307",
+    "branch": "fix/client-delivery-0.4.102-20261210"
+  },
+  "upstreamPR": {
+    "number": 66,
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/66",
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "headSHA": "6b6e775780d1fdda39c922a175f19e531f8a3307",
+    "baseSHA": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c"
+  },
+  "ci": {
+    "allJobsPassed": true,
+    "headSHA": "6b6e775780d1fdda39c922a175f19e531f8a3307",
+    "checkedAt": "2026-12-10T20:37:32.204+08:00",
+    "jobs": [
+      {
+        "id": 149151378802,
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 48546341470,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run npm ci --ignore-scripts",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run npm run setup",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run npm run verify",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run npm run verify:cloud",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          }
+        ]
+      },
+      {
+        "id": 149151379194,
+        "name": "Real dependency compatibility (CPU only)",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 48546341491,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python scripts/lock_dependencies.py --profile cpu-test --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python -m pip install --only-binary=:all: --require-hashes -r requirements-cpu-test-lock.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run python -m pip install --no-deps --no-build-isolation -e '.[test,gpu]'",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run python -m pip check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Exercise CPU NMS and real ByteTrack without model downloads",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Test local OpenCLIP checkpoint, species, and tracking",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 18
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 19
+          }
+        ]
+      },
+      {
+        "id": 149151379270,
+        "name": "test",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 48546341491,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python -m pip install --only-binary=:all: --require-hashes -r requirements-dev-lock.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python scripts/lock_dependencies.py --profile base --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run python -m pip install --no-deps --no-build-isolation -e '.[test]'",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run python -m pip check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Verify companion artwork and unchanged existing pixels",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Run ruff check src tests scripts",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Run ruff format --check scripts tests/test_scripts.py",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Install real media codecs for journal and forum regression checks",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Run pytest -W error::DeprecationWarning",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13
+          },
+          {
+            "name": "Verify real editable-original client and HTTP backend together",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Check CPU smoke and strict GPU refusal",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          },
+          {
+            "name": "Business service startup and readiness",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16
+          },
+          {
+            "name": "Run ruff format --check src tests scripts",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 18
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 34
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 35
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 36
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 37
+          }
+        ]
+      }
+    ],
+    "workflowRuns": [
+      {
+        "id": 48546341470,
+        "name": "native-client-ci",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 172,
+        "jobs_url": "https://api.github.com/repos/bird-assistant/bird-assistant/actions/runs/48546341470/jobs",
+        "logs_url": "https://api.github.com/repos/bird-assistant/bird-assistant/actions/runs/48546341470/logs",
+        "workflow_id": 422768424
+      },
+      {
+        "id": 48546341491,
+        "name": "vision-backend-ci",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 148,
+        "jobs_url": "https://api.github.com/repos/bird-assistant/bird-assistant/actions/runs/48546341491/jobs",
+        "logs_url": "https://api.github.com/repos/bird-assistant/bird-assistant/actions/runs/48546341491/logs",
+        "workflow_id": 395267831
+      }
+    ],
+    "note": "These jobs belong to 0.4.102 head6b6e775; no prior revision CI reused"
+  },
+  "localChecks": {
+    "privateClientPassed": 1896,
+    "teamClientPassed": 1899,
+    "backendPassed": 1041,
+    "backendOptionalSkips": 3,
+    "backendCoveragePercent": 90.63,
+    "newFaultRegressions": 15,
+    "retained04101Failures": 12,
+    "retained04101Passes": 3,
+    "newTargetedVisualObservations": 336,
+    "newActionStates": 448,
+    "additionalAudioRecordings": 9,
+    "audioFocalSpecies": 6,
+    "audioExpectedTop": 6,
+    "audioUnknown": 3,
+    "audioWrongTop": 0,
+    "audioIsAccuracyEstimate": false,
+    "realLocalNginxReadinessBefore": [
+      404,
+      404
+    ],
+    "realLocalNginxReadinessAfter": [
+      200,
+      503
+    ]
+  },
+  "hostedObservation": {
+    "timestamp": "2026-12-10T19:40:56.176823+08:00",
+    "readOnly": true,
+    "authenticated": false,
+    "visionReady": 200,
+    "audioReady": 404,
+    "journalCapabilities": 401,
+    "deployedSHAOrWeightsKnown": false
+  },
+  "boundaries": {
+    "physicalDevicesExercised": 0,
+    "targetBrandFamilies": 16,
+    "controlledLogicalProfiles": 14,
+    "hostedQwenQualityAccepted": false,
+    "realASRAccepted": false,
+    "videoIdentificationImplemented": false,
+    "backendDeployed": false,
+    "upstreamMerged": false,
+    "weChatUploaded": false,
+    "sourceReplayPacingSynthetic": true
+  },
+  "protectedUpstreamFiles": {
+    "referenceSHA": "6d12a1fc8d7412d83a28c5a0c0fa5207628c933c",
+    "byteIdentical": true,
+    "gitBlobSHA": {
+      "miniprogram/miniprogram/field/services/guide-audio-catalog.ts": "38508fee668b1531e723cf7df2c222b93575cb91",
+      "miniprogram/scripts/build-guide-audio.mjs": "c1b654ead06d53d4ab3d7987600c175bb3faed9f",
+      "miniprogram/scripts/guide-audio-format.mjs": "f8667c3fb1a02d869c7013e7bd9187e00b1a94ba",
+      "miniprogram/scripts/release-preflight.mjs": "2f5e3e382ed8e45887e054b122a2cb5b0858b5ce",
+      "miniprogram/tests/guide-audio.test.cjs": "d977cd0e10a184b6e305078a3885f938b3324f05",
+      "miniprogram/tests/release-preflight.test.cjs": "f7b9ab5111c018db03175f6b77ad4b3f0e167875"
+    }
+  },
+  "mainPolicy": {
+    "documentationOnly": true,
+    "allowed": [
+      "README.md",
+      "docs/**"
+    ],
+    "parentSHA": "57d808bd87ed194b1350b9fde1d9f667336a90ea",
+    "parentTree": "cc14620ed23eda1ace3d06ff9f79c0e8d8867595"
+  },
+  "report": "docs/client-delivery-0.4.102-20261210.md",
+  "verification": "docs/VERIFICATION-0.4.102.json",
+  "open": [
+    "R1026",
+    "R1034",
+    "R1035",
+    "R1037",
+    "R978",
+    "R979",
+    "R1011"
+  ],
+  "nextTrackingId": "R1048",
+  "deadlines": {
+    "developmentReady": "2026-12-11",
+    "competitionSubmission": "2026-12-13",
+    "timezone": "Asia/Shanghai",
+    "cutoffHours": "unknown"
+  },
+  "sourceInventory": {
+    "scope": "Raw source inventory from final preflight; NOT native compiled/upload package size",
+    "privateMainBytes": 2080906,
+    "teamMainBytes": 2091571,
+    "sourceGateBytes": 2097152,
+    "privateRawMainMarginBytes": 16246,
+    "teamRawMainMarginBytes": 5581,
+    "actualCompiledPackageAccepted": false
+  }
+}

@@ -1,6 +1,10 @@
-# bird-assistant — 0.4.101 全流程源码核验
+# bird-assistant — 0.4.102 视觉与AI会话核验
 
-[团队PR #65](https://github.com/bird-assistant/bird-assistant/pull/65)已开启；0.4.101精确提交 `d2a2ad7` 的客户端、后端及真实CPU依赖CI全部通过。MAIN仅承载文档，运行源码位于版本分支；真机／线上模型／视频识别边界见本轮报告。
+[团队PR #66](https://github.com/bird-assistant/bird-assistant/pull/66)已开启；精确提交`6b6e775`的客户端、后端与真实CPU依赖CI全部通过。自有MAIN仅文档，运行源码在版本分支；真机／线上模型／视频识别仍开放。
+
+候选／未知标题、登录与旧401归属、随手问取消／超时及音频就绪模板已修复并核验。[交付与画面判断](docs/client-delivery-0.4.102-20261210.md) · [图集／MP4](docs/design/review-0.4.102/README.md) · [下一步](docs/next-steps-0.4.102.md) · [实时发布／PR／CI](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.102.json)。客户端1,896／1,899、后端1,041通过；新增336窗口观察／448动作状态／9真实本地录音。真实供应商、真机与视频识别继续开放；保留队友回滚，未合并／部署／Upload。下方保留历史。
+
+# bird-assistant — 0.4.101 全流程源码核验
 
 修复导入／取消归属、缩略图独立操作与手帐AI主题。[交付结果](docs/client-delivery-0.4.101-20261210.md) · [当前交接](docs/DEV-STATE.md) · [源码截图／MP4](docs/design/review-0.4.101/README.md) · [实时源码／PR／CI回执](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.101.json)。保留队友有效后端回滚；真机／真实供应商／视频识别仍开放，未自动合并、部署或Upload。原项目说明和协作约定保留在下方。
 
