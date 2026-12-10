@@ -2,7 +2,7 @@
   "version": "0.4.100",
   "publishedAt": "2026-12-10T07:38:39.312Z",
   "timezone": "Asia/Shanghai",
-  "status": "双仓源码已发布；本仓源码与完整树核验完成。上游PR创建待所有者授权，当前提交尚无上游PR CI；未合并／部署／Upload",
+  "status": "0.4.100源码已发布；经授权创建上游PR #64，当前提交三项CI通过；0.4.101全流程核验进行中。未合并／部署／Upload",
   "source": {
     "team": {
       "repo": "NoctisBaguette/bird-assistant",
@@ -17,21 +17,54 @@
   },
   "teamReview": {
     "repository": "bird-assistant/bird-assistant",
-    "number": null,
-    "state": "prepared, not submitted",
-    "approvalRequired": true,
+    "number": 64,
+    "state": "open",
+    "approvalRequired": false,
     "sourceHead": "0a59578ae5db3af832486d07e9fcbc87279f1a52",
     "compareUrl": "https://github.com/bird-assistant/bird-assistant/compare/main...NoctisBaguette:bird-assistant:fix/client-delivery-0.4.100-20261210?expand=1",
     "connectorFailure": "403 Resource not accessible by integration",
     "automaticApprovalReview": {
       "approvalRequired": true,
-      "reason": "团队PR创建尚待所有者明确授权，未绕过"
-    }
+      "reason": "团队PR创建尚待所有者明确授权，未绕过",
+      "resolvedBy": "Explicit user authorization, followed by verified successful submission",
+      "bypassed": false
+    },
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/64",
+    "userAuthorization": "Explicitly granted in the continuation request",
+    "merged": false
   },
   "ci": {
-    "status": "not_started",
-    "workflowRuns": [],
-    "reason": "The upstream PR has not been created; do not substitute 0.4.99 CI results for this head"
+    "status": "success",
+    "sourceHead": "0a59578ae5db3af832486d07e9fcbc87279f1a52",
+    "workflowRuns": [
+      {
+        "id": 48500916068,
+        "name": "native-client-ci",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "name": "verify",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 48500916221,
+        "name": "vision-backend-ci",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "name": "test",
+            "conclusion": "success"
+          },
+          {
+            "name": "Real dependency compatibility (CPU only)",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "newReviewRound": "0.4.101 not yet published; do not attribute these results to later modifications"
   },
   "localChecks": {
     "version": "0.4.100",
@@ -444,5 +477,6 @@
       "unchanged": true,
       "documentChanges": 28
     }
-  }
+  },
+  "updatedAt": "2026-12-10T08:27:54.706Z"
 }
