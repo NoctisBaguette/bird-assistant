@@ -2,7 +2,7 @@
   "version": "0.4.100",
   "publishedAt": "2026-12-10T07:38:39.312Z",
   "timezone": "Asia/Shanghai",
-  "status": "0.4.100源码已发布；经授权创建上游PR #64，当前提交三项CI通过；0.4.101全流程核验进行中。未合并／部署／Upload",
+  "status": "0.4.100源码已发布并冻结；上游PR #64开启，三项精确提交CI通过。未合并／部署／Upload",
   "source": {
     "team": {
       "repo": "NoctisBaguette/bird-assistant",
@@ -478,5 +478,9 @@
       "documentChanges": 28
     }
   },
-  "updatedAt": "2026-12-10T08:27:54.706Z"
+  "updatedAt": "2026-12-10T08:27:54.706Z",
+  "supersededBy": {
+    "version": "0.4.101",
+    "receipt": "https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.101.json"
+  }
 }

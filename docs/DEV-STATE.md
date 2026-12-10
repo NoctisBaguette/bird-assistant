@@ -1,8 +1,8 @@
-# 0.4.100 PR与新一轮核验
+# 0.4.101 全流程源码核验检查点
 
-已获所有者明确授权，[上游PR #64](https://github.com/bird-assistant/bird-assistant/pull/64)已创建；源码 `0a59578ae5db3af832486d07e9fcbc87279f1a52` 的客户端、后端与CPU真实依赖三项CI均通过。固定0.4.100不变；未合并、部署或Upload。
+[团队PR #65](https://github.com/bird-assistant/bird-assistant/pull/65)已开启；0.4.101精确提交 `d2a2ad7` 的客户端、后端及真实CPU依赖CI全部通过。MAIN仅承载文档，运行源码位于版本分支；真机／线上模型／视频识别边界见本轮报告。
 
-0.4.101全流程核验进行中：[测试范围与证据边界](review-0.4.101-plan.md)。涵盖2022–2026常见品牌、动态交互、全部识别模式、导入素材与手帐等AI流程；源码投影／受控供应商／本地真实模型／线上服务／真机验收分别记录。当前进行中的改动尚未发布，不能套用0.4.100 CI。
+[本轮修复／测试及边界](client-delivery-0.4.101-20261210.md) · [图集／MP4](design/review-0.4.101/README.md) · [下一步](next-steps-0.4.101.md) · [精确发布回执](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.101.json)。源码测试与本地真实模型证据完成；真机、真实Qwen、视频识别及有效后端部署核对仍开放。保留队友工作回滚与全部原队列；未自动合并、部署或Upload。
 
 # 0.4.100 当前交接
 

@@ -1,19 +1,73 @@
-# 0.4.100 源码已发布，团队PR待授权
+# bird-assistant — 0.4.101 全流程源码核验
 
-当前源码 `0a59578ae5db3af832486d07e9fcbc87279f1a52`。[交付](docs/client-delivery-0.4.100-20261210.md) · [同帧实际源码对比](docs/design/identification-0.4.100/README.md) · [当前交接](docs/DEV-STATE.md) · [精确发布状态](docs/PUBLICATION-0.4.100.json)。
+[团队PR #65](https://github.com/bird-assistant/bird-assistant/pull/65)已开启；0.4.101精确提交 `d2a2ad7` 的客户端、后端及真实CPU依赖CI全部通过。MAIN仅承载文档，运行源码位于版本分支；真机／线上模型／视频识别边界见本轮报告。
 
-团队PR尚未创建，待所有者明确授权；当前提交尚无上游PR CI，旧CI不作为本轮结果。保留队友有效后端回滚和鸟声／压缩；未自动合并、部署或Upload。自有main仅README／根docs，运行源码在版本分支。暂不要求本机测试；R1026与真机／供应商验收仍开放。
+修复导入／取消归属、缩略图独立操作与手帐AI主题。[交付结果](docs/client-delivery-0.4.101-20261210.md) · [当前交接](docs/DEV-STATE.md) · [源码截图／MP4](docs/design/review-0.4.101/README.md) · [实时源码／PR／CI回执](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.101.json)。保留队友有效后端回滚；真机／真实供应商／视频识别仍开放，未自动合并、部署或Upload。原项目说明和协作约定保留在下方。
 
-以下保留上一检查点信息。
+# bird-assistant — 0.4.100 识别检查点
 
-# 羽迹 Bird Assistant — 0.4.99 识别源码检查点
+修复上传重连与空／丢失搜索节奏，将真实未确认当前目标明确显示为暂定目标。身份连续性、鸟种和真实漏检不作完成声明。[当前交接](docs/DEV-STATE.md) · [交付](docs/client-delivery-0.4.100-20261210.md) · [实际源码／模型回放](docs/design/identification-0.4.100/README.md) · [精确发布／CI／PR](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.100.json)。
 
-修复识别后工具框高度不更新、详情内容遮挡、嵌套滚动和短横屏帮助入口；快门独立显示。当前目标优先于旧丢失预测。真实 CPU 复现的 ByteTrack IoU/置信度重复门槛已在源码修复，附独立补丁，未覆盖队友有效回滚或部署。
+源码分支 `fix/client-delivery-0.4.100-20261210`；自有 fork main 仅更新 README／根 docs。保留队友有效后端回滚、鸟声与包体压缩改动。R1026、R978/R979/R1011、真实供应商／真机仍开放；未自动合并、部署或 Upload，暂不要求用户本机测试。12月11日开发就绪、13日比赛提交，北京时间。
 
-[当前交接](docs/DEV-STATE.md) · [精确源码/CI/冻结指针](docs/PUBLICATION-0.4.99.json) · [交付说明](docs/client-delivery-0.4.99-20261209.md) · [实际源码截图](docs/design/identification-0.4.99/README.md) · [PR #63](https://github.com/bird-assistant/bird-assistant/pull/63)。
+原项目简介、实现及需求入口保留在 [历史 README](docs/history/README-0.4.99-source.md)。
 
-私仓 1845 / 团队 1848 测试、本地后端 1038 通过/3跳过；准确提交的三项 CI 通过，PR 待评审。288 个识别动作源投影状态与额外 120 个静态状态完成复核；受控同 JPEG 回放丢失预测 12→0，检测帧数不变，不代表通用准确率、自然运动、线上 AI 或真机验收。
+## 项目说明与既有协作约定
 
-保留上游鸟声/压缩六文件原字节。12 月 11 日开发就绪、13 日比赛提交，时刻未知；识别优先，暂缓大范围美化/适配扩展。R978/R979/R1011 与真实服务/更广泛问题仍开放。未要求新的用户本机测试，未由代理合并、部署或 Upload。
+以下保留原项目说明与历史核验记录；当前版本及下一步以上方入口为准。
 
-本自有 fork MAIN 仅 README/根 docs；运行源码请用回执中的版本分支。原稿、配置、许可、字体差异、冻结发布及原48/全部R历史保留，下一项 R1019。[上一版 README](docs/history/README-0.4.98.md)。
+# 0.4.98 核心字体、识别视觉与AI稳定核验
+
+源代码修订；合并、部署、真机和真实供应商验收分别管理。已保留小目标漏检、额外检测及超小折叠窗口问题。 [当前交接](docs/core-readiness-0.4.98.md).
+
+# bird-assistant
+2026软工项目组！做一个观鸟助手
+
+最新客户端审阅：**0.4.97素材目录恢复、手帐热区与包体余量**。[当前状态](docs/DEV-STATE.md) · [交付](docs/client-delivery-0.4.97-20261209.md) · [实际源码图](docs/design/recovery-0.4.97/README.md) · [精确源码／当前CI／PR](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.97.json)。保留未合并.96祖先、PR60与旧固定版本。自有fork main只README／根docs，保留67个非文档对象；未自动合并、部署或Upload。
+
+## 当前实现
+
+- 原生微信小程序源码检查点：[运行与交接说明](https://github.com/NoctisBaguette/bird-assistant/blob/fix/client-delivery-0.4.97-20261209/miniprogram/README.md) · [验证记录](https://github.com/NoctisBaguette/bird-assistant/blob/fix/client-delivery-0.4.97-20261209/miniprogram/TESTING.md)。0.4.97五Tab候选含整本H5、可编辑同步、媒体、相遇及Finder证据；真实托管／提供方／真机仍待验收。
+
+- 第 1 周视觉与音频可行性预研：[即时鸟类识别](docs/即时鸟类识别/识别技术预研-README.md)
+- 可部署视觉后端：[backend](backend/README.md)
+- 视觉后端架构与接口：[视觉识别后端](docs/视觉识别后端/README.md)
+- 完整需求规格说明书：[Markdown 源文件](docs/需求规格说明书/羽迹观鸟助手_软件需求规格说明书_V1.1.md) / [提交版 PDF](docs/需求规格说明书/羽迹观鸟助手_软件需求规格说明书_V1.1.pdf)
+
+视觉后端已经提供实时会话、图片安全校验、鸟体检测、会话级跟踪、BioCLIP 2、AviList v2026 全球 11,172 种名录、未知鸟拒识、GBIF 当地列表严格优先与低相似度全球回退、最新帧背压、WebSocket、鉴权、指标和自动化测试。地区与出现次数不修改模型原始相似度；只有当地列表没有视觉可用候选时才使用全球模型。物种候选仍需使用本地鸟类评测集完成准确率与阈值校准验收，不能把模型原始分数称为正确率。
+
+感谢大家参与观鸟助手项目的开发！我是组长刘景程。
+
+以下是一些公告，会不时更新：
+
+1:项目统一使用github管理，微信群则用于临时沟通和提醒、约时间，希望大家不要错过相关消息。云文档暂时都放在/docs下，有需要再用腾讯文档之类的工具
+
+2:我会创建issue，然后在Projects下的看板中发布（当然也可以在Issues直接看到）。包括但不限于：产品调研；需求分析；具体功能（前后端）；测试；部署；写文档。我会指派issue的负责人，给出截止时间，具体要干什么，如果对issue有疑问直接v我。
+
+3:每次完成任务更新一下看板状态和文档，大家主动维护文档，可以自由添加修改（最好不要删除）云文档。看板状态从TODO：还没做，In Progress：在做了，In Review：做完了还没审，Done：结了；如果进度卡住在看板上注明并联系我，然后找其他组员或者我协助。
+
+4:代码分支：任何人都不要直接在 main 上开发，也不要直接向 main 强制推送代码。main分支是保存核验过的代码的。
+
+开始新任务前：
+- 更新本地 main；
+- 从最新 main 创建任务分支；
+- 在任务分支中开发；
+- 完成后发起 Pull Request；
+- 评审和自动检查通过后再合并。
+
+推荐分支命名统一为：
+- 新功能：feat/Issue编号-简短名称
+- Bug 修复：fix/Issue编号-简短名称
+- 文档：docs/Issue编号-简短名称
+- 技术实验：spike/Issue编号-简短名称
+- 重构：refactor/Issue编号-简短名称
+
+commit也建议添加以上前缀
+
+5:PR审阅：每次提交一个PR一定要在本地做好测试再交，自己写好测试程序，然后把测试的详情结果也交上来。开会的时候商量一下谁来审阅PR，审阅PR到底是严格重复测试一遍还是看两眼给过，详细内容留待讨论。发现bug提交成issue并更新看板
+
+6:暂定每周开一次线上短会交流迭代情况，我会做会议纪要留档。具体要做怎么样的观鸟助手还没有清晰的认知，在会上我们要详细讨论。
+
+7:其他：修改别人负责的模块前，先通知相关负责人；工作量明显不平衡时及时联系我；代码、调研、设计、测试、评审、部署和文档都属于项目贡献；不要把敏感信息，比如apikey、密码、.env文件、令牌提交到仓库中。
+
+8:推荐使用wsl开发（Linux最好的发行版），里面可以用code，可以谷歌如何在wsl里面使用梯子和codex，如果在windows里开发做好跨平台。
