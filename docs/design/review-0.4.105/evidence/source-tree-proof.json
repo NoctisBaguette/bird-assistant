@@ -1,0 +1,21 @@
+{
+  "team": {
+    "key": "team",
+    "repo": "NoctisBaguette/bird-assistant",
+    "parent": "ff518e5dc0f471b898ed48fc4b0c21e1e6515c42",
+    "baseTree": "d73bd7e95e0463f873493f0b082613876a3ab894",
+    "branch": "fix/client-delivery-0.4.103-20261211",
+    "tree": "99f22515085e62dee0fc77a492a6f4623cd8a1a7",
+    "selectedPaths": 83,
+    "baseLeaves": 3632,
+    "publishedLeaves": 3694,
+    "unselectedPreserved": 3611,
+    "deletions": 0,
+    "unexpectedChanges": 0,
+    "backendPrefix": "backend/",
+    "backendLeaves": 426,
+    "backendUnchanged": true,
+    "historicalAuditUnchanged": true,
+    "protectedExact": 10
+  }
+}
