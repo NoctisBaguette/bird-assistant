@@ -1,0 +1,116 @@
+{
+  "version": "0.4.109",
+  "scope": "0.4.109最终源码、草稿PR与精确CI回执；源码交付不等于真机/提供方/部署/体验Upload验收",
+  "deadline": {
+    "provisional": "2026-12-12T13:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "suggestedFeatureFreeze": "2026-12-12T10:30:00+08:00",
+    "suggestedFinalValidationWindow": "11:30–12:30 Beijing"
+  },
+  "source": {
+    "team": {
+      "repo": "NoctisBaguette/bird-assistant",
+      "sha": "cabdd1a36351377ec840170891a308c7be1a6ecf",
+      "parent": "2c4cd654712343967820a4f65171f105bb9a3ead",
+      "tree": "60795ab60b6ac195eb568516cc0e3634da57ad10",
+      "branch": "fix/client-delivery-0.4.109-20261212",
+      "initialSource": "2c4cd654712343967820a4f65171f105bb9a3ead"
+    }
+  },
+  "pr": {
+    "number": 69,
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/69",
+    "state": "open",
+    "draft": true,
+    "head": "cabdd1a36351377ec840170891a308c7be1a6ecf",
+    "base": "7d17503a76219286cfc09be201c60c810eaad961",
+    "commits": 2,
+    "files": 80,
+    "maintainerCanModify": false
+  },
+  "checks": {
+    "privateTests": 2085,
+    "teamTests": 2088,
+    "targetedAssertions": 36,
+    "preserved108Failures": 34,
+    "preserved108Passes": 2,
+    "renderedSourceStates": 128,
+    "sourceCaptureVariants": 384,
+    "sourceAuditFailures": 0,
+    "pressureColourMoves": 40000,
+    "pressureCalendarMoves": 20000,
+    "choiceReopenCycles": 1000,
+    "realBrowserJpegExports": 120,
+    "byteIdenticalPairs": 60,
+    "sourceProof": "SOURCE-TREE-PROOF-0.4.109.json",
+    "mirroredChangedCodeAndAssets": {
+      "leaves": 43,
+      "equal": true,
+      "packageIdentityPreserved": true
+    },
+    "ci": [
+      {
+        "name": "native-client-ci",
+        "head": "cabdd1a36351377ec840170891a308c7be1a6ecf",
+        "run": 48826722790,
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48826722790",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "id": 150129830654,
+            "name": "verify",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "name": "vision-backend-ci",
+        "head": "cabdd1a36351377ec840170891a308c7be1a6ecf",
+        "run": 48826721831,
+        "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48826721831",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "id": 150129827356,
+            "name": "Real dependency compatibility (CPU only)",
+            "conclusion": "success"
+          },
+          {
+            "id": 150129828064,
+            "name": "test",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "backendBaseSuite": {
+      "passed": 979,
+      "skipped": 65
+    },
+    "backendCPUCompatibility": {
+      "passed": 102,
+      "skipped": 0
+    },
+    "backendServiceEvidence": "Loopback/controlled service and real media/original recovery checks in CI; deployed providers remain OPEN"
+  },
+  "integrityFollowup": {
+    "initialTeamHead": "2c4cd654712343967820a4f65171f105bb9a3ead",
+    "initialBackendRun": 48825835221,
+    "initialFailure": "PNG重压新版字节清单遗漏",
+    "finalCorrection": "保留历史像素/扫描行/附加块权威并严格串联新版哈希；像素篡改及伪造新版字节哈希均拒绝",
+    "historicalAuditsUnchanged": true,
+    "backendLeavesUnchanged": 426
+  },
+  "mainUpdate": "仅文档，未提升运行时代码",
+  "acceptance": {
+    "camera": "R1048仍PARTIAL/真机开放",
+    "wholeApp": "R1095/R1106开放",
+    "compileUploadSize": "待真机/DevTools核验",
+    "experienceUpload": "未执行",
+    "mergeDeployment": "未执行"
+  },
+  "nextUnusedId": "R1125",
+  "verifiedCICompletedTimeUTC": "2026-12-11T16:39:49Z"
+}
