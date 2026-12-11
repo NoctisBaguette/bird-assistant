@@ -1,0 +1,70 @@
+{
+  "version": "0.4.107",
+  "publishedAt": "2026-12-11T09:03:51.052Z",
+  "source": {
+    "team": {
+      "repo": "NoctisBaguette/bird-assistant",
+      "branch": "fix/client-delivery-0.4.103-20261211",
+      "sha": "4dfb2c0b176c9f13e0657b3c235ce5b2404c91c9",
+      "tree": "095d8c1d058d4e486d6f48038bf34fe1eb5bffc6",
+      "newSha": "33fadf09505f604d0877323567e315dfd6c8e788",
+      "newTree": "1acd200a485aed2a3dec979ec3688f00092171d9",
+      "proof": {
+        "key": "team",
+        "repo": "NoctisBaguette/bird-assistant",
+        "parent": "4dfb2c0b176c9f13e0657b3c235ce5b2404c91c9",
+        "sha": "33fadf09505f604d0877323567e315dfd6c8e788",
+        "tree": "1acd200a485aed2a3dec979ec3688f00092171d9",
+        "blobLeaves": 3785,
+        "changedLeaves": 70,
+        "selectedFiles": 70,
+        "unrelatedChanges": [],
+        "wrongSelected": [],
+        "backendLeaves": 426,
+        "backendUnchanged": true,
+        "configurationUnchanged": true
+      }
+    }
+  },
+  "teamAlias": "fix/client-delivery-0.4.107-20261211",
+  "pullRequest": {
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/67",
+    "number": 67,
+    "title": "0.4.105：继续独立复核，修复素材、AI历史与旋转键盘",
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "head": "33fadf09505f604d0877323567e315dfd6c8e788",
+    "headRef": "fix/client-delivery-0.4.103-20261211",
+    "base": "main"
+  },
+  "ci": {
+    "workflow_runs": [
+      {
+        "id": 48750361198,
+        "name": "vision-backend-ci",
+        "status": "in_progress",
+        "conclusion": null,
+        "run_number": 156,
+        "jobs_url": "https://api.github.com/repos/bird-assistant/bird-assistant/actions/runs/48750361198/jobs",
+        "logs_url": "https://api.github.com/repos/bird-assistant/bird-assistant/actions/runs/48750361198/logs",
+        "workflow_id": 395267831
+      },
+      {
+        "id": 48750361207,
+        "name": "native-client-ci",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 180,
+        "jobs_url": "https://api.github.com/repos/bird-assistant/bird-assistant/actions/runs/48750361207/jobs",
+        "logs_url": "https://api.github.com/repos/bird-assistant/bird-assistant/actions/runs/48750361207/logs",
+        "workflow_id": 422768424
+      }
+    ]
+  },
+  "说明": "原生客户端CI已通过；后端以各run实际状态为准。本地真实HTTP/解码/压力检查已通过。未合并、部署或Upload，真机和模型验收继续开放。",
+  "nativePhones": 0,
+  "merged": false,
+  "deployed": false,
+  "experienceUpload": false
+}
