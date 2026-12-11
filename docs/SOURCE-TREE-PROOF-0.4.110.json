@@ -1,0 +1,37 @@
+{
+  "version": "0.4.110",
+  "team": {
+    "sourceSha": "c4a800e349c38c3c95dbd88b9d6821edd1da3eb2",
+    "parentSha": "cabdd1a36351377ec840170891a308c7be1a6ecf",
+    "baseTree": "60795ab60b6ac195eb568516cc0e3634da57ad10",
+    "resultTree": "9e487619b4ebdad3fa2ba2b61393aa2b21371c62",
+    "changedPaths": [
+      ".github/workflows/native-client-ci.yml",
+      "docs/NEXT-STEPS.md",
+      "docs/client-delivery-0.4.110-20261212.md",
+      "miniprogram/docs/DELIVERY-0.4.110.md",
+      "miniprogram/docs/NEXT-STEPS.md",
+      "miniprogram/docs/REMAINING-WORK.md",
+      "miniprogram/docs/VERIFICATION-0.4.110.json",
+      "miniprogram/miniprogram/pages/identify/index.ts",
+      "miniprogram/miniprogram/services/build.ts",
+      "miniprogram/miniprogram/services/camera-buffer.ts",
+      "miniprogram/package-lock.json",
+      "miniprogram/package.json",
+      "miniprogram/scripts/camera-pump-pressure-04110.cjs",
+      "miniprogram/scripts/compact-styles.mjs",
+      "miniprogram/scripts/journal-style-split.mjs",
+      "miniprogram/scripts/style-text.mjs",
+      "miniprogram/tests/camera-pump-04110.test.cjs",
+      "miniprogram/tests/helpers/camera-pump-04110.cjs",
+      "miniprogram/tests/windows-styles-04110.test.cjs"
+    ],
+    "backendLeavesUnchanged": 426,
+    "protectedConfigOrArtworkOrTemplatesChanged": false
+  },
+  "commonChangedClientFiles": {
+    "commonChangedFiles": 12,
+    "identical": true
+  },
+  "scope": "与真实0.4.109父提交逐Git树比较；本轮配置/AppID、app.json、模板、样式和美术未改；不是设备验收"
+}

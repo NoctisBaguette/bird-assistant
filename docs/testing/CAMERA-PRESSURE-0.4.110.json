@@ -1,0 +1,147 @@
+{
+  "version": "0.4.110",
+  "source": {
+    "team": "c4a800e349c38c3c95dbd88b9d6821edd1da3eb2"
+  },
+  "ciJobs": [
+    150249467601,
+    150249468279
+  ],
+  "scope": "Compiled production CameraBuffer and controlled 30Hz native acquisition with virtual clock. Native callback/operation counts, not phone FPS, GPU/thermal behavior, or real JPEG performance.",
+  "rows": [
+    {
+      "mode": "quick",
+      "offeredNativeFrameOpportunities": 150,
+      "nativeCallbacks": 5,
+      "nativeStarts": 5,
+      "nativeStops": 5,
+      "canvasUploads": 5,
+      "retainedBytesAfterStop": 0,
+      "activeAfterStop": false,
+      "errors": [],
+      "diagnostic": {
+        "at": "1970-01-01T00:00:15.000Z",
+        "mode": "quick",
+        "paced": true,
+        "received": 5,
+        "blocked": 0,
+        "samples": 5,
+        "native": 0,
+        "fallback": 5,
+        "nativeStarts": 5,
+        "nativeStops": 5,
+        "lateCallbacks": 0,
+        "maxPrepareMs": 0,
+        "maxEncodeMs": 0,
+        "maxCallbackMs": 0,
+        "maxGapMs": 1000.0000000000182
+      }
+    },
+    {
+      "mode": "wait",
+      "offeredNativeFrameOpportunities": 150,
+      "nativeCallbacks": 10,
+      "nativeStarts": 10,
+      "nativeStops": 10,
+      "canvasUploads": 10,
+      "retainedBytesAfterStop": 0,
+      "activeAfterStop": false,
+      "errors": [],
+      "diagnostic": {
+        "at": "1970-01-01T00:00:15.000Z",
+        "mode": "wait",
+        "paced": true,
+        "received": 10,
+        "blocked": 0,
+        "samples": 10,
+        "native": 0,
+        "fallback": 10,
+        "nativeStarts": 10,
+        "nativeStops": 10,
+        "lateCallbacks": 0,
+        "maxPrepareMs": 0,
+        "maxEncodeMs": 0,
+        "maxCallbackMs": 0,
+        "maxGapMs": 500.0000000000091
+      }
+    },
+    {
+      "mode": "burst",
+      "offeredNativeFrameOpportunities": 150,
+      "nativeCallbacks": 25,
+      "nativeStarts": 25,
+      "nativeStops": 25,
+      "canvasUploads": 25,
+      "retainedBytesAfterStop": 0,
+      "activeAfterStop": false,
+      "errors": [],
+      "diagnostic": {
+        "at": "1970-01-01T00:00:15.000Z",
+        "mode": "wait",
+        "paced": true,
+        "received": 25,
+        "blocked": 0,
+        "samples": 25,
+        "native": 0,
+        "fallback": 25,
+        "nativeStarts": 25,
+        "nativeStops": 25,
+        "lateCallbacks": 0,
+        "maxPrepareMs": 0,
+        "maxEncodeMs": 0,
+        "maxCallbackMs": 0,
+        "maxGapMs": 200.00000000000364
+      }
+    },
+    {
+      "mode": "online",
+      "offeredNativeFrameOpportunities": 150,
+      "nativeCallbacks": 19,
+      "nativeStarts": 19,
+      "nativeStops": 19,
+      "canvasUploads": 5,
+      "retainedBytesAfterStop": 0,
+      "activeAfterStop": false,
+      "errors": [],
+      "diagnostic": {
+        "at": "1970-01-01T00:00:15.000Z",
+        "mode": "quick",
+        "paced": true,
+        "received": 19,
+        "blocked": 0,
+        "samples": 5,
+        "native": 0,
+        "fallback": 5,
+        "nativeStarts": 19,
+        "nativeStops": 19,
+        "lateCallbacks": 0,
+        "maxPrepareMs": 0,
+        "maxEncodeMs": 0,
+        "maxCallbackMs": 0,
+        "maxGapMs": 266.6666666666715
+      }
+    },
+    {
+      "mode": "recording",
+      "offeredNativeFrameOpportunities": 150,
+      "nativeCallbacks": 0,
+      "nativeStarts": 0,
+      "nativeStops": 0,
+      "canvasUploads": 0,
+      "retainedBytesAfterStop": 0,
+      "activeAfterStop": false,
+      "errors": [],
+      "diagnostic": {}
+    }
+  ],
+  "lifecycle": {
+    "cycles": 100,
+    "offeredNativeFrameOpportunities": 6000,
+    "nativeCallbacks": 300,
+    "nativeStarts": 300,
+    "nativeStops": 300,
+    "retainedBytesAfterStop": 0,
+    "activeListenersAfterStop": 0
+  },
+  "bothTeamClientJobsIdentical": true
+}

@@ -1,0 +1,114 @@
+{
+  "version": "0.4.110",
+  "sourceSha": "c4a800e349c38c3c95dbd88b9d6821edd1da3eb2",
+  "ci": {
+    "head": "c4a800e349c38c3c95dbd88b9d6821edd1da3eb2",
+    "linuxPassed": 2109,
+    "windowsPassed": 2109,
+    "failed": 0,
+    "skipped": 0,
+    "wcc": 74,
+    "wcsc": 87,
+    "cloud": {
+      "passed": 4,
+      "skipped": 0,
+      "auditVulnerabilities": 0
+    },
+    "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48860405820"
+  },
+  "backend": {
+    "head": "c4a800e349c38c3c95dbd88b9d6821edd1da3eb2",
+    "base": {
+      "passed": 979,
+      "skipped": 65
+    },
+    "cpuCompatibility": {
+      "passed": 102
+    },
+    "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48860405868"
+  },
+  "windows": {
+    "staleBefore": 44,
+    "staleAfter": 0,
+    "trueCssEditsRejected": true,
+    "noCheckWrites": true,
+    "realGitAutocrlfClone": true,
+    "preflightSourceKiB": {
+      "team": 2063,
+      "limit": 2048,
+      "meaning": "Source-count warning in CRLF checkout. Full DevTools Compile/package analysis and actual Upload are still OPEN."
+    }
+  },
+  "nativeAcquisitionRequestedHz": {
+    "quick": 1,
+    "wait": 2,
+    "burst": 5,
+    "online": 4
+  },
+  "initialPreserved109Baseline": {
+    "assertions": 19,
+    "fail": 15,
+    "pass": 4,
+    "final21CaseLog": "Not recovered; not claimed"
+  },
+  "runtimeByteDelta": 3099,
+  "rawMainBytes": {
+    "team": 2096463,
+    "limit": 2097152,
+    "compiledUpload": "OPEN"
+  },
+  "controlledPressure": {
+    "report": "../../docs/testing/CAMERA-PRESSURE-0.4.110.json",
+    "allFourClientJobsIdentical": true,
+    "modeRows": [
+      {
+        "mode": "quick",
+        "offeredNativeFrameOpportunities": 150,
+        "nativeCallbacks": 5,
+        "retainedBytesAfterStop": 0,
+        "activeAfterStop": false
+      },
+      {
+        "mode": "wait",
+        "offeredNativeFrameOpportunities": 150,
+        "nativeCallbacks": 10,
+        "retainedBytesAfterStop": 0,
+        "activeAfterStop": false
+      },
+      {
+        "mode": "burst",
+        "offeredNativeFrameOpportunities": 150,
+        "nativeCallbacks": 25,
+        "retainedBytesAfterStop": 0,
+        "activeAfterStop": false
+      },
+      {
+        "mode": "online",
+        "offeredNativeFrameOpportunities": 150,
+        "nativeCallbacks": 19,
+        "retainedBytesAfterStop": 0,
+        "activeAfterStop": false
+      },
+      {
+        "mode": "recording",
+        "offeredNativeFrameOpportunities": 150,
+        "nativeCallbacks": 0,
+        "retainedBytesAfterStop": 0,
+        "activeAfterStop": false
+      }
+    ],
+    "lifecycle": {
+      "cycles": 100,
+      "offeredNativeFrameOpportunities": 6000,
+      "nativeCallbacks": 300,
+      "nativeStarts": 300,
+      "nativeStops": 300,
+      "retainedBytesAfterStop": 0,
+      "activeListenersAfterStop": 0
+    },
+    "scope": "Compiled production CameraBuffer and controlled 30Hz native acquisition with virtual clock. Native callback/operation counts, not phone FPS, GPU/thermal behavior, or real JPEG performance."
+  },
+  "gemini": "补丁未提供或合并",
+  "nativeFPS": "OPEN；受控回调/取样间隔不等于预览FPS",
+  "nextUnusedId": "R1129"
+}
