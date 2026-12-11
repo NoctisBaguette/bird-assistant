@@ -22,7 +22,7 @@
 
 后续顺序：拿现有队友视频对照取景卡顿 → 剩余共享弹窗/选择器/随手记 → 手帐 → 讨论/消息/群聊 → 地图/资料库/行程 → 剩余识别/音频/复核 → 个人/备份/同步/维护。每区分别记录视觉、正常/边界、失败/中断、压力、性能及真机证据。R1048仍为PARTIAL/真机开放；R1095/R1106、原48项及全部历史编号保留。下一R1114。
 
-[精确检查](VERIFICATION-0.4.108.json) · [源码视图及证据](design/review-0.4.108/README.md) · [交付回执](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.108.json)。团队PR67已由团队合并，本轮从其合并提交829013e建立独立跟进分支`fix/client-delivery-0.4.108-20261211`；新PR和CI见回执。未执行本轮合并、部署或体验版Upload。
+[精确检查](VERIFICATION-0.4.108.json) · [源码视图及证据](design/review-0.4.108/README.md) · [交付回执](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/PUBLICATION-0.4.108.json)。团队PR67已由团队合并，本轮从其合并提交829013e建立独立跟进分支`fix/client-delivery-0.4.108-20261211`；本轮[草稿PR68](https://github.com/bird-assistant/bird-assistant/pull/68)已创建，客户端CI通过；后端CI及最终状态见回执。未执行本轮合并、部署或体验版Upload。
 
 ## 已准备的源码检查命令
 

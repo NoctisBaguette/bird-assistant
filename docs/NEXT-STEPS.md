@@ -1,3 +1,5 @@
 # 0.4.108实时取景优先
 
 [本轮源码及检查命令](client-delivery-0.4.108-20261211.md) · [源码/PR/CI回执](PUBLICATION-0.4.108.json)。团队PR67已合并；本轮独立跟进，真机卡顿和全应用交互审查仍开放。
+
+[本轮草稿PR68](https://github.com/bird-assistant/bird-assistant/pull/68)：客户端CI通过，后端CI状态见回执。
