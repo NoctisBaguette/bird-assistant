@@ -1,0 +1,43 @@
+{
+  "version": "0.4.108",
+  "说明": "源码及文档交付；R1048真机取景流畅度仍开放",
+  "source": {
+    "repository": "NoctisBaguette/bird-assistant",
+    "branch": "fix/client-delivery-0.4.108-20261211",
+    "sha": "2c39f25c6cd174a4340f40dad1e2da23429d46e6",
+    "tree": "4cf03ac2914b16dc2da6ce66e569a49af17bd881",
+    "parent": "829013e1e34310de5b0dfe92fa9fd11439842242",
+    "backendLeavesUnchanged": 426
+  },
+  "priorPR": {
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/67",
+    "merged": true,
+    "mergeSha": "829013e1e34310de5b0dfe92fa9fd11439842242"
+  },
+  "followupPR": {
+    "status": "GitHub集成创建PR返回403，尚未创建；正在检查浏览器交付途径",
+    "compareUrl": "https://github.com/bird-assistant/bird-assistant/compare/main...NoctisBaguette:bird-assistant:fix/client-delivery-0.4.108-20261211?expand=1"
+  },
+  "checks": {
+    "privateTests": 2049,
+    "teamTests": 2052,
+    "privateTemplates": [
+      82,
+      95
+    ],
+    "teamTemplates": [
+      74,
+      87
+    ],
+    "newAssertions": 20,
+    "beforeFailedAssertions": 19,
+    "sourceViewStates": 132,
+    "decodedMovingViews": 18
+  },
+  "ci": {
+    "status": "not started for new source: no pull_request run yet",
+    "head": "2c39f25c6cd174a4340f40dad1e2da23429d46e6"
+  },
+  "边界": "未执行本轮合并、部署或体验版Upload；真机、提供方、全应用剩余交互审查及Upload体积待验收",
+  "下一编号": "R1114"
+}
