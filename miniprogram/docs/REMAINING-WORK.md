@@ -1,3 +1,9 @@
+# 当前交接 — 0.4.114
+
+[短屏、横屏和输入交互](DELIVERY-0.4.114.md) · [更新命令与持续集成](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/NEXT-STEPS.md)
+
+R1141–R1146 包含地图、手帐、相机变焦与恢复、聊天键盘和多窗口检查。微信原生交互、页面卡顿、主包体积和真机兼容性仍待验收。保留历次检查项。下一编号 **R1147**。
+
 # 当前交接 — 0.4.113
 
 [本轮说明](DELIVERY-0.4.113.md) · [精确提交、CI 和更新命令](https://github.com/NoctisBaguette/bird-assistant/blob/main/docs/NEXT-STEPS.md) · [草稿 PR #69](https://github.com/bird-assistant/bird-assistant/pull/69)

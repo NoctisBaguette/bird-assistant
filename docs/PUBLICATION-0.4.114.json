@@ -1,0 +1,152 @@
+{
+  "version": "0.4.114",
+  "date": "2026-12-12",
+  "repository": "NoctisBaguette/bird-assistant",
+  "branch_name": "fix/client-delivery-0.4.114-20261212",
+  "sha": "b899a1a4c870810080e9fb448302b79d3fbf11bc",
+  "tree": "20b4a45d699a75d091247cf7d184da36089a95ef",
+  "originalBranch": "fix/client-delivery-0.4.109-20261212",
+  "priorRevision": "9b9dbd80f73936e726b432b7baa3795cd01756d5",
+  "native": {
+    "DevToolsCompile": "pending",
+    "phone": "deferred",
+    "experienceUpload": false
+  },
+  "windowsRawMainBytes": 2028149,
+  "testsOnEachCIHost": 2190,
+  "workflows": [
+    {
+      "id": 48971124541,
+      "name": "vision-backend-ci",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124541",
+      "head_sha": "b899a1a4c870810080e9fb448302b79d3fbf11bc",
+      "event": "pull_request",
+      "jobs": [
+        {
+          "id": 150621960252,
+          "name": "test",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124541/job/150621960252",
+          "current": []
+        },
+        {
+          "id": 150621960688,
+          "name": "Real dependency compatibility (CPU only)",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124541/job/150621960688",
+          "current": []
+        }
+      ]
+    },
+    {
+      "id": 48971124511,
+      "name": "native-client-ci",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124511",
+      "head_sha": "b899a1a4c870810080e9fb448302b79d3fbf11bc",
+      "event": "pull_request",
+      "jobs": [
+        {
+          "id": 150621960013,
+          "name": "windows-verify",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124511/job/150621960013",
+          "current": []
+        },
+        {
+          "id": 150621960184,
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124511/job/150621960184",
+          "current": []
+        }
+      ]
+    }
+  ],
+  "teamReview": {
+    "number": 69,
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/69",
+    "title": "fix(取景与识别): 0.4.112 Worker 编码、原帧保护、小目标复核与分包",
+    "draft": true,
+    "state": "open",
+    "merged": false,
+    "base": "10dcf52a3e5b92a8bbf3773521ac28097f1fe45e",
+    "head": "b899a1a4c870810080e9fb448302b79d3fbf11bc",
+    "mergeable": true,
+    "mergeable_state": "blocked",
+    "temporaryMerge": "9f60a15587324f90792aff9127b8bebb23b2f078",
+    "parents": [
+      "10dcf52a3e5b92a8bbf3773521ac28097f1fe45e",
+      "b899a1a4c870810080e9fb448302b79d3fbf11bc"
+    ],
+    "tree": "20b4a45d699a75d091247cf7d184da36089a95ef",
+    "identical": true
+  },
+  "teamBase": "10dcf52a3e5b92a8bbf3773521ac28097f1fe45e",
+  "teamChecks": [
+    {
+      "id": 48971124541,
+      "name": "vision-backend-ci",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124541",
+      "head_sha": "b899a1a4c870810080e9fb448302b79d3fbf11bc",
+      "event": "pull_request",
+      "jobs": [
+        {
+          "id": 150621960252,
+          "name": "test",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124541/job/150621960252",
+          "current": []
+        },
+        {
+          "id": 150621960688,
+          "name": "Real dependency compatibility (CPU only)",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124541/job/150621960688",
+          "current": []
+        }
+      ]
+    },
+    {
+      "id": 48971124511,
+      "name": "native-client-ci",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124511",
+      "head_sha": "b899a1a4c870810080e9fb448302b79d3fbf11bc",
+      "event": "pull_request",
+      "jobs": [
+        {
+          "id": 150621960013,
+          "name": "windows-verify",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124511/job/150621960013",
+          "current": []
+        },
+        {
+          "id": 150621960184,
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48971124511/job/150621960184",
+          "current": []
+        }
+      ]
+    }
+  ],
+  "backend": "通过 990 项，跳过 67 项，覆盖率 87.11%。另有 110 项 CPU 依赖测试通过，客户端与 HTTP 后端联调通过。",
+  "screenPassSource": "9acdd626feb62038962908fba5ccfa5a54bc96f4",
+  "appTreeUnchanged": true
+}

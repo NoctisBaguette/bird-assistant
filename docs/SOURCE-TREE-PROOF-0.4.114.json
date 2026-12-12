@@ -1,0 +1,349 @@
+{
+  "version": "0.4.114",
+  "parentRelease": "9b9dbd80f73936e726b432b7baa3795cd01756d5",
+  "revision": "b899a1a4c870810080e9fb448302b79d3fbf11bc",
+  "tree": "20b4a45d699a75d091247cf7d184da36089a95ef",
+  "files": 3967,
+  "upstream70": "10dcf52a3e5b92a8bbf3773521ac28097f1fe45e",
+  "teamServiceAndArtFiles": [
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/blossom.png",
+      "sha": "7dc306420902c562d2839f39ead7a1364779944b"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/branch.png",
+      "sha": "9d339704aad723974a87962812a6c8c09cdc9a6d"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/butterfly.png",
+      "sha": "625363fc9649c9eb467102c7d75a6f1d52830b97"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/cloudlet.png",
+      "sha": "f6656fe24372332c69c6dce3ec83fc9c5e6cf9c6"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/compass.png",
+      "sha": "cef8aa9815a6a83ea2324a67d476f982744dad8b"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/flower.png",
+      "sha": "7ccc0a40f3d09654f541ab781535a3ef43722ea5"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/ginkgo.png",
+      "sha": "a19eca953ca3637c43d67d2c810b99b7828be033"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/moon.png",
+      "sha": "f83b54417bacca2145302ea9767221d64c9f3a65"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/postmark.png",
+      "sha": "62964d06b779cfd2f5e0d1c978163f5c44e077a2"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/stamp.png",
+      "sha": "d0025af55167a99074e587f8d8a01ae47f753c06"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/star.png",
+      "sha": "2020ceb7ffdab37ed8ea4a98cc906d5250370022"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/sun.png",
+      "sha": "518fcf509fde15dea984d6ee989c55ab103315b1"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/camera-buffer.ts",
+      "sha": "9e18d9dbe2ce941ceb22ad9e9f1b562fbcfbe96e"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/canvas-readback.ts",
+      "sha": "2077a03789b42cdf8ba75e335b36aaf9534703fd"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/jpeg-worker.ts",
+      "sha": "936cc6c5616d0a56eb04163f41e97b421c109248"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/live-sampling.ts",
+      "sha": "5e6c90473c9d6975e16b72248a2328856fb837e6"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/vision-live.ts",
+      "sha": "f1675d472408358ab03add9e5af88c4fff2b42ca"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/vk-live-camera.ts",
+      "sha": "dd4899d3d36eefde6874c57fdb4e1f8b2442a75b"
+    },
+    {
+      "path": "miniprogram/miniprogram/workers/jpeg-encoder.js",
+      "sha": "a8cdd69d4ca824a7961d0337a53c25782b635e92"
+    },
+    {
+      "path": "miniprogram/tests/camera-integration-04112.test.cjs",
+      "sha": "b5bcabf44575455a66bb214e16bfd137f1d90ce3"
+    },
+    {
+      "path": "miniprogram/tests/camera-recognition-fix.test.cjs",
+      "sha": "09be093207cabd823d8e2e44c435e9fc6009ac62"
+    }
+  ],
+  "changes": [
+    {
+      "path": "miniprogram/docs/DELIVERY-0.4.114.md",
+      "sha": "668eaef34bc2f951592284b34fcc41835cf330a2"
+    },
+    {
+      "path": "miniprogram/docs/REMAINING-WORK.md",
+      "sha": "9eb0ebf94d2f0664e201e15032f369df365b9181"
+    },
+    {
+      "path": "miniprogram/docs/VERIFICATION-0.4.114.json",
+      "sha": "ef3309b37c3755b9c3c12393661b4f1a0d73204b"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/blossom.png",
+      "sha": "f446fe4759a172284a6669723ff5153a3bc6f510"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/branch.png",
+      "sha": "fbba42339df3d62ee0c3e5c03924c10ebba10cd4"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/butterfly.png",
+      "sha": "4ce65f58905e613f90387372edcdfe4631d61cbd"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/cloudlet.png",
+      "sha": "597491dda881dba80a95f4742f7c98e436dfda51"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/compass.png",
+      "sha": "2b15234a9f2808bdf31c741a74d8c94eac428d02"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/flower.png",
+      "sha": "9859b21d39782be836256d1c63ee5364e3fd2bf3"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/ginkgo.png",
+      "sha": "e32363ff4af59a72d1cf44ae026aef0a3e711d50"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/moon.png",
+      "sha": "e5768077f93dc9ad862e1d2b13ae521fd1336791"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/postmark.png",
+      "sha": "c5c5f08f4932afd07690538a0f5695f29d7cdf6e"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/stamp.png",
+      "sha": "bf4019cd9263b8e4a6e74761bf0166af7b1fc340"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/star.png",
+      "sha": "79721c7f13945784f70dc595ba6776141b13489b"
+    },
+    {
+      "path": "miniprogram/docs/design/review-0.4.114/original-decorations/sun.png",
+      "sha": "2a55b3dc4d176308676584861050c1ff13d243b5"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/blossom.png",
+      "sha": "7dc306420902c562d2839f39ead7a1364779944b"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/branch.png",
+      "sha": "9d339704aad723974a87962812a6c8c09cdc9a6d"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/butterfly.png",
+      "sha": "625363fc9649c9eb467102c7d75a6f1d52830b97"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/cloudlet.png",
+      "sha": "f6656fe24372332c69c6dce3ec83fc9c5e6cf9c6"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/compass.png",
+      "sha": "cef8aa9815a6a83ea2324a67d476f982744dad8b"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/flower.png",
+      "sha": "7ccc0a40f3d09654f541ab781535a3ef43722ea5"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/ginkgo.png",
+      "sha": "a19eca953ca3637c43d67d2c810b99b7828be033"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/moon.png",
+      "sha": "f83b54417bacca2145302ea9767221d64c9f3a65"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/postmark.png",
+      "sha": "62964d06b779cfd2f5e0d1c978163f5c44e077a2"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/stamp.png",
+      "sha": "d0025af55167a99074e587f8d8a01ae47f753c06"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/star.png",
+      "sha": "2020ceb7ffdab37ed8ea4a98cc906d5250370022"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/decorations/sun.png",
+      "sha": "518fcf509fde15dea984d6ee989c55ab103315b1"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/field-map/index.ts",
+      "sha": "e984a9fc9ee6ff371648a1209eaa5a320cfc3714"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/field-map/index.wxml",
+      "sha": "90f64e7bec975f8f57228e8b0703be156278a985"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/field-map/index.wxss",
+      "sha": "ee59951109e4a4ba76b3d12431399e119fa55c2c"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.ts",
+      "sha": "bd4e997235aaa94e23804991a907f6c3068dfae7"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.wxml",
+      "sha": "131de8b6210828edae23b81e01c1784cd77ccf66"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.wxss",
+      "sha": "159ac99eb9fe05dec3dc18e74c4933631280a5e0"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/editor/base.wxss",
+      "sha": "37fd844cdcfaa24b27e6c4412f1973dfd1de4022"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/identify/index.ts",
+      "sha": "d7e49870935a36c9e78c8ec90e3dcdb711b5e236"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/identify/index.wxml",
+      "sha": "9bfeb30bc07e558c22b61ed6962fdbad5ab9a266"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/identify/index.wxss",
+      "sha": "5b848b46c4d45c6209a7478dbd7602c92c592a86"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/journal/index.wxml",
+      "sha": "dfb0ad654afb34ba9b241d2aefd3c82cc3b90b5b"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/journal/index.wxss",
+      "sha": "e448e99d58cc7235e8176b10035d5f17614db847"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/journal/shelf.ts",
+      "sha": "e295de0db839f7513b2944b693eaf02ee471b725"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/build.ts",
+      "sha": "e16076560be5d0cdf1a10e5220f7d3bff1d9920d"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/camera-buffer.ts",
+      "sha": "9e18d9dbe2ce941ceb22ad9e9f1b562fbcfbe96e"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/canvas-readback.ts",
+      "sha": "2077a03789b42cdf8ba75e335b36aaf9534703fd"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/capture-workspace.ts",
+      "sha": "9ce19649425d1538f86d80e332a4905451075737"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/jpeg-worker.ts",
+      "sha": "936cc6c5616d0a56eb04163f41e97b421c109248"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/live-sampling.ts",
+      "sha": "5e6c90473c9d6975e16b72248a2328856fb837e6"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/map-presentation.ts",
+      "sha": "86cb90e262b745d124be84874da5f7956ba1fd50"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/vision-live.ts",
+      "sha": "f1675d472408358ab03add9e5af88c4fff2b42ca"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/vk-live-camera.ts",
+      "sha": "dd4899d3d36eefde6874c57fdb4e1f8b2442a75b"
+    },
+    {
+      "path": "miniprogram/miniprogram/workers/jpeg-encoder.js",
+      "sha": "a8cdd69d4ca824a7961d0337a53c25782b635e92"
+    },
+    {
+      "path": "miniprogram/package-lock.json",
+      "sha": "497374abc252ce27f595209c3dcc7c1b10656738"
+    },
+    {
+      "path": "miniprogram/package.json",
+      "sha": "e692844b25fae3b59a76aba86baf05da38c63a04"
+    },
+    {
+      "path": "miniprogram/scripts/delivery-0498-fixtures.mjs",
+      "sha": "100536692c29b161c6ba233297f61f8a045901a9"
+    },
+    {
+      "path": "miniprogram/scripts/review-phone-layouts.mjs",
+      "sha": "ab213412bbd2a189d6bcab3c3721d50f3c34d230"
+    },
+    {
+      "path": "miniprogram/scripts/verify_appearance_art.py",
+      "sha": "367b6be4f11a3b6cc568d2348b54c33776bda569"
+    },
+    {
+      "path": "miniprogram/styles/authoring/components/field-map/index.wxss",
+      "sha": "ebdd9d92e94ab78b39fa951ba852788cc9e1128b"
+    },
+    {
+      "path": "miniprogram/styles/authoring/field/social/index.wxss",
+      "sha": "7899bd27d2aa2f7e98818238d472f7d5a414d660"
+    },
+    {
+      "path": "miniprogram/styles/authoring/journal/editor/base.wxss",
+      "sha": "acfd9ac197ef78b0fb87507d9bd2557c574ad5c7"
+    },
+    {
+      "path": "miniprogram/styles/authoring/pages/identify/index.wxss",
+      "sha": "651c4ee2ab940931c006260ed2e5aa0c3257374c"
+    },
+    {
+      "path": "miniprogram/styles/authoring/pages/journal/index.wxss",
+      "sha": "bc0c1f8beb224a9dad243c458f628c20e2c22f8e"
+    },
+    {
+      "path": "miniprogram/tests/camera-integration-04112.test.cjs",
+      "sha": "b5bcabf44575455a66bb214e16bfd137f1d90ce3"
+    },
+    {
+      "path": "miniprogram/tests/camera-recognition-fix.test.cjs",
+      "sha": "09be093207cabd823d8e2e44c435e9fc6009ac62"
+    },
+    {
+      "path": "miniprogram/tests/interaction-windows-04114.test.cjs",
+      "sha": "5b4cb793fce962dd6c5c587be0cfc2460734a245"
+    }
+  ],
+  "appFilesMatchingScreenPass": true
+}
