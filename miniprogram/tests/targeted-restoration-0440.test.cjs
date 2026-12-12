@@ -72,7 +72,8 @@ test('share fog fully covers the heading by first contact, including a cover imm
  const {paperSharePose,PAPER_HOLD_MS}=require('../.test-build/services/paper-gesture.js');
  assert.equal(PAPER_HOLD_MS,1000);
  for(const height of [120,400,800]){
-  const at=p=>paperSharePose(p,500,280,height,100,280);
+  // Hold total height constant as the feather grows.
+  const at=p=>paperSharePose(p,500,280,height,100,100+180*.61/.76);
   assert.equal(at(.06).fog,0);assert.ok(at(.1).fog>0&&at(.1).fog<1);
   if(height===120)assert.ok(at(.27).fog<1);
   assert.equal(at(.28).fog,1);assert.equal(at(1).fog,1);

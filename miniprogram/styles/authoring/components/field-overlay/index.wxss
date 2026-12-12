@@ -34,3 +34,15 @@
 .memo-short .memo-title{display:none}.memo-heading{min-width:0;overflow:hidden;text-overflow:ellipsis}
 
 @import "../../styles/action-controls.wxss";
+.field-overlay .companion-rail,.field-overlay .companion-open{z-index:1320}
+.field-overlay .dialog-shade{background:var(--ui-scrim,rgba(14,33,24,.44))}
+.field-overlay .prompt-card{background:rgba(253,254,249,.97);border:1px solid rgba(255,255,255,.62);box-shadow:0 14px 42px rgba(8,29,21,.22);border-radius:22px;color:var(--ui-ink,#203d31)}
+.ui-dark.field-overlay .prompt-card{background:rgba(33,54,44,.98);border-color:rgba(199,228,211,.21);box-shadow:0 16px 46px rgba(0,0,0,.4)}
+.prompt-card .dialog-title{font-weight:650;flex:1;min-width:0;line-height:1.38}
+.prompt-card .dialog-copy{line-height:1.65;font-size:14px;color:var(--ui-ink,#324d40)}
+.prompt-card .dialog-actions>.overlay-button{display:flex;justify-content:center;align-items:center;padding:9px 8px;min-height:46px;font-weight:550;line-height:1.4;border-radius:14px}
+.prompt-card .dialog-actions .dialog-cancel{color:var(--ui-ink,#315342);background:var(--ui-soft,#e8f0e8);border:1px solid var(--ui-line,#dce7de)}
+.prompt-card .dialog-actions .dialog-danger{background:var(--ui-danger-strong,#a3483e);color:#fff;border:1px solid transparent}
+.ui-dark .prompt-card .dialog-actions .dialog-danger{background:#efad9e;color:#351a16}
+.prompt-card .dialog-actions .dialog-pressed{opacity:.74}
+.prompt-card.dialog-compact .dialog-actions>.overlay-button{padding:6px;min-height:44px}

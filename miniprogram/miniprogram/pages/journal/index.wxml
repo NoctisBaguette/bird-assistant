@@ -7,9 +7,12 @@
     <view wx:for="{{paperBirds}}" wx:key="id" class="cloud-bird cloud-bird-{{item.id}}" style="{{item.style}}"/>
     <view class="cloud-whisper" style="opacity:{{paperFog > 0.5 ? paperFog * 2 - 1 : 0}}"><image src="/assets/sharing-whisper.png" mode="aspectFit" aria-label="让这一页，乘风去见鸟友"/></view>
   </view>
-  <view class="library-side">
+  <view class="library-side {{paperFog >= 0.5 ? 'library-mist' : ''}}">
     <view style="opacity:{{paperFog < 0.5 ? 1 - paperFog * 2 : 0}}" class="library-heading {{paperFog >= 0.5 ? 'shelf-under-cloud' : ''}}">
-      <view class="library-title">我的手帐<text class="library-count-seal">{{libraryTotal}} 份</text></view>
+      <view wx:if="{{undoJournalKey && !shareOpen && !libraryToolsOpen}}" class="shelf-undo" aria-live="polite">
+  <text>手帐已删除</text><button catchtap="undoJournal" data-id="{{undoJournalKey}}">恢复</button>
+</view>
+      <view wx:else class="library-title">我的手帐<text class="library-count-seal">{{libraryTotal}} 份</text></view>
       <button id="tour-journal-tools" class="library-mini-filter library-tools-button" bindtap="openLibraryTools" aria-label="查找与筛选手帐"><image class="ui-glyph" src="/assets/icons/settings.png"/></button>
       <button id="tour-journal-new" class="button-with-icon primary library-new" bindtap="newJournal" hover-class="press-feedback" hover-start-time="0" hover-stay-time="70" aria-label="新建手帐">
         <image class="ui-glyph inline-symbol" src="/assets/icons/plus.png"/><text>新建</text>
@@ -22,11 +25,11 @@
 
 
   <view wx:if="{{libraryRows.length}}" class="journal-deck-frame"><view class="journal-deck {{deckSettling ? 'deck-settling' : ''}}" style="height:{{deckHeight}}px;width:{{deckLaneWidth}}px"><view class="deck-track">
-    <view wx:for="{{deckSlots}}" wx:key="id" class="deck-item {{item.slot === 0 ? 'deck-active' : item.slot < 0 ? 'deck-left' : 'deck-right'}}" style="width:{{deckPaperWidth}}px;height:{{deckPreviewHeight}}px;margin-left:-{{deckPaperWidth/2}}px;top:{{(deckHeight-deckPreviewHeight)/2}}px;{{item.pose}}"><view class="deck-card {{paperArmedId === item.id ? 'paper-armed' : ''}} {{paperVisualId === item.id ? 'paper-flight paper-'+paperPhase : ''}} {{item.slot === 0 && deckArrival ? 'deck-arrival-'+deckArrival : ''}}" style="{{paperVisualId === item.id ? paperDragStyle : ''}}" data-id="{{item.id}}" data-index="{{item.index}}" catchtap="deckCard" bindtouchstart="deckTouchStart" bindtouchmove="deckTouchMove" bindtouchend="deckTouchEnd" bindtouchcancel="cancelPaper">
+    <view wx:for="{{deckSlots}}" wx:key="id" class="deck-item {{deckArrival && item.shift ? 'deck-orbit' : ''}} {{item.slot === 0 ? 'deck-active' : item.slot < 0 ? 'deck-left' : 'deck-right'}}" style="width:{{deckPaperWidth}}px;height:{{deckPreviewHeight}}px;margin-left:-{{deckPaperWidth/2}}px;top:{{(deckHeight-deckPreviewHeight)/2}}px;{{item.pose}}"><view class="deck-card {{paperArmedId === item.id ? 'paper-armed' : ''}} {{paperVisualId === item.id ? 'paper-flight paper-'+paperPhase : ''}} {{item.slot === 0 && deckArrival ? 'deck-arrival-'+deckArrival : ''}}" style="{{paperVisualId === item.id ? paperDragStyle : ''}}" data-id="{{item.id}}" data-index="{{item.index}}" catchtap="deckCard" bindtouchstart="deckTouchStart" bindtouchmove="deckTouchMove" bindtouchend="deckTouchEnd" bindtouchcancel="cancelPaper">
       <view class="deck-surface"><view class="deck-cover deck-composition" style="height:{{deckPreviewHeight}}px" aria-label="{{item.title}}的手帐排版预览">
         <view wx:if="{{deckReady[item.id] !== deckThumbnails[item.id] || !deckThumbnails[item.id]}}" class="deck-fallback"><view class="deck-placeholder"><text>FIELD NOTES / 羽迹</text><text class="cover-placeholder-title">{{item.title}}</text><view class="cover-placeholder-lines"/><text class="tiny">{{previewErrors[item.id] ? '预览可重试 · 手帐仍保留' : '正在载入已存预览'}}</text></view></view>
         <image wx:if="{{deckThumbnails[item.id]}}" class="deck-bitmap" src="{{deckThumbnails[item.id]}}" mode="aspectFill" data-id="{{item.id}}" data-path="{{deckThumbnails[item.id]}}" bindload="thumbnailLoaded" binderror="thumbnailFailed"/>
-        <button wx:if="{{previewErrors[item.id] && !deckThumbnails[item.id]}}" class="text-button deck-preview-retry" data-id="{{item.id}}" catchtap="retryThumbnail">预览未完成 · 重试</button>
+        <button wx:if="{{item.slot === 0 && previewErrors[item.id] && !deckThumbnails[item.id]}}" class="text-button deck-preview-retry" data-id="{{item.id}}" catchtap="retryThumbnail">预览未完成 · 重试</button>
       </view><view class="deck-shade" style="opacity:{{item.shade || 0}}"/></view>
     </view></view>
   </view></view></view><view wx:if="{{paperArmedId || paperPhase === 'depart-delete'}}" class="paper-bin {{paperDragDown ? 'paper-bin-visible' : ''}} {{paperDragAction === 'delete' ? 'paper-bin-ready' : ''}}" aria-hidden="true"><view class="bin-lid"/><view class="bin-body"/></view>  <view wx:if="{{paperArmedId && !paperDragDown}}" class="paper-share-hint"><text>{{paperDragAction === 'share' ? '松手，让这一页飞向分享' : '上划分享 · 下划删除'}}</text><text class="paper-cancel-note">轻点空白处或左右划动退出</text></view><view class="deck-fade deck-fade-left" style="top:{{headerHeight}}px"/><view class="deck-fade deck-fade-right" style="top:{{headerHeight}}px"/>
@@ -37,9 +40,7 @@
   <view class="library-bottom {{(paperArmedId || paperPhase) && paperPhase !== 'returning' ? 'paper-armed-bottom' : ''}}"><text>左右切换 · 长按1秒操作</text><button class="text-button" data-count="2" bindtap="sample">示例构图</button></view>
 </view></view>
 
-<view wx:if="{{undoJournalKey && !shareOpen && !libraryToolsOpen}}" class="shelf-undo {{uiThemeClass}}" style="{{uiThemeStyle}}" aria-live="polite">
-  <text>手帐已删除</text><button catchtap="undoJournal" data-id="{{undoJournalKey}}">恢复</button>
-</view>
+
 <canvas id="journal-export" type="2d" class="export-canvas" style="width:{{journalExportWidth || 900}}px;height:{{journalExportHeight || 1200}}px"/><canvas id="journal-thumbnail-export" type="2d" class="export-canvas" style="width:{{journalThumbnailExportWidth || 900}}px;height:{{journalThumbnailExportHeight || 1200}}px"/>
 <view wx:if="{{shareOpen}}" class="modal-backdrop {{uiThemeClass}}" catchtap="closeShare" catchtouchmove="holdSheet" style="{{uiThemeStyle}}"/>
 <view wx:if="{{shareOpen}}" class="journal-share sheet-frame sheet-enter {{journalSplit ? 'studio-side-sheet' : ''}} {{uiThemeClass}}" aria-role="dialog" aria-label="分享手帐" style="{{uiThemeStyle}}{{journalSplit ? 'top:'+headerHeight+'px;width:'+inspectorWidth+'px;' : ''}}{{sheetDragStyle}}">

@@ -213,3 +213,32 @@ for (const [position,decision] of [[0,null],[0,''],[1,'']]) {
     p.closePaperAction();
   });
 }
+
+test('undo reverses the same swipe arc and restores the deleted identity, including duplicate titles',async t=>{
+  const {p,a,b,start,ids}=shelf(t);
+  p.data.view='home';
+  const from=p.data.libraryRows.findIndex(x=>x.id===a.id);
+  p.projectDeck(from);
+  const side=from?'left':'right';
+  const neighbour=p.data.deckSlots.find(s=>s.id===b.id);
+  const before=neighbour.pose.split(';')[0].slice(10);
+  const {answer}=await start();
+  await answer('');
+  assert.deepEqual(ids(),[b.id]);
+  assert.equal(p.data.deckArrival,side);
+  const centre=p.data.deckSlots[0];
+  assert.equal(centre.slot,0);
+  assert.ok(centre.pose.endsWith('--from-shade:'+neighbour.shade));
+  assert.equal(centre.shade,0);
+  assert.ok(centre.pose.includes('--from-pose:'+before+';'));
+  assert.match(centre.pose,/--mid-pose:.*rotateY/);
+  await p.undoJournal(tap(p.data.undoJournalKey));
+  assert.equal(p.data.deckArrival,'restore-'+side);
+  assert.equal(p.data.deckSlots.find(s=>s.slot===0).id,a.id);
+  const restored=p.data.deckSlots.find(s=>s.id===b.id);
+  assert.ok(restored.pose.endsWith('--from-shade:'+centre.shade));
+  assert.equal(restored.shade,neighbour.shade);
+  assert.equal(restored.pose.split(';')[0],neighbour.pose.split(';')[0]);
+  assert.ok(restored.pose.includes('--from-pose:'+centre.pose.split(';')[0].slice(10)+';'));
+  p.closePaperAction();
+});

@@ -9,7 +9,7 @@ export function paperCloudBounds(header:number,headingBottom:number,controlsBott
   const edge=Math.max(top+2,headingBottom,controlsBottom);
   const room=cardTop>top?cardTop-top:edge-top+(tiny?8:16);
   const height=Math.max(2,Math.min(room-2,edge-top+(tiny?8:16)));
-  const feather=height*.24; // opaque core is 76% in the sheet art
+  const feather=height*.39; // opaque core is 61% in the sheet art
   return {top,height,bottom:top+height-feather};
 }
 
@@ -50,7 +50,7 @@ export function paperSharePose(progress:number,origin:number,width:number,height
   // Complete the reveal before the nearest rotated corner touches the feather.
   // The projected upper corner recedes under rotateX. Ignoring that shortening
   // and the change in scale gives a conservative bound on its upward speed.
-  const feather=(bottom-top)*.24/.76;
+  const feather=(bottom-top)*.39/.61;
   const gap=origin-h*.6-bottom-feather;
   const firstContact=Math.max(0,gap)/Math.max(1,-travel+w*.5*endAngle);
   const full=Math.min(.28,.13+.87*firstContact);
