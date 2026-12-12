@@ -1,0 +1,161 @@
+{
+  "version": "0.4.112",
+  "dateBeijing": "2026-12-12",
+  "repository": "NoctisBaguette/bird-assistant",
+  "branch": "fix/client-delivery-0.4.109-20261212",
+  "head": "7fabe61dcdac8a70265b28fa532a615494f55683",
+  "tree": "00069e0d8a235fd3143245b2b09a490133d6fdbe",
+  "frozenBranch": "fix/client-delivery-0.4.112-20261212",
+  "frozenHeadReadBack": "7fabe61dcdac8a70265b28fa532a615494f55683",
+  "prior": "305250380541e303c55d97b6a6dbb9448f1a2704",
+  "proposal": "https://github.com/bird-assistant/bird-assistant/commit/36f11e30f3de8eeaa706c6d17d7fb1236687085e",
+  "pr": "https://github.com/bird-assistant/bird-assistant/pull/69",
+  "prState": "draft",
+  "teamReadback": {
+    "synthetic": "c0c64ad536251ec070e438371ab574043cf845bf",
+    "base": "7d17503a76219286cfc09be201c60c810eaad961",
+    "head": "7fabe61dcdac8a70265b28fa532a615494f55683",
+    "tree": "00069e0d8a235fd3143245b2b09a490133d6fdbe",
+    "equalsHeadTree": true
+  },
+  "actualPackageSize": "OPEN",
+  "phone": "OPEN",
+  "experienceUpload": "OPEN",
+  "serverDeployment": "OPEN",
+  "ci": [
+    {
+      "name": "vision-backend-ci",
+      "headSha": "7fabe61dcdac8a70265b28fa532a615494f55683",
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48953541325",
+      "id": 48953541325,
+      "attempt": 1,
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "Real dependency compatibility (CPU only)",
+          "id": 150566129905,
+          "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48953541325/job/150566129905",
+          "conclusion": "success",
+          "checks": [
+            "110 passed in 2.93s"
+          ],
+          "steps": [
+            "Set up job",
+            "Run actions/checkout@v4",
+            "Run actions/setup-python@v5",
+            "Run python scripts/lock_dependencies.py --profile cpu-test --check",
+            "Run python -m pip install --only-binary=:all: --require-hashes -r requirements-cpu-test-lock.txt",
+            "Run python -m pip install --no-deps --no-build-isolation -e '.[test,gpu]'",
+            "Run python -m pip check",
+            "Exercise CPU NMS and real ByteTrack without model downloads",
+            "Test local OpenCLIP checkpoint, species, and tracking",
+            "Post Run actions/setup-python@v5",
+            "Post Run actions/checkout@v4",
+            "Complete job"
+          ]
+        },
+        {
+          "name": "test",
+          "id": 150566130161,
+          "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48953541325/job/150566130161",
+          "conclusion": "success",
+          "checks": [
+            "Required test coverage of 80% reached. Total coverage: 87.11%",
+            "990 passed, 67 skipped in 102.10s (0:01:42)",
+            "found 0 vulnerabilities"
+          ],
+          "steps": [
+            "Set up job",
+            "Run actions/checkout@v4",
+            "Run actions/setup-python@v5",
+            "Run python -m pip install --only-binary=:all: --require-hashes -r requirements-dev-lock.txt",
+            "Run python scripts/lock_dependencies.py --profile base --check",
+            "Run python -m pip install --no-deps --no-build-isolation -e '.[test]'",
+            "Run python -m pip check",
+            "Verify companion artwork and unchanged existing pixels",
+            "Run ruff check src tests scripts",
+            "Run ruff format --check scripts tests/test_scripts.py",
+            "Install real media codecs for journal and forum regression checks",
+            "Run pytest -W error::DeprecationWarning",
+            "Run actions/setup-node@v4",
+            "Verify real editable-original client and HTTP backend together",
+            "Check CPU smoke and strict GPU refusal",
+            "Business service startup and readiness",
+            "Run ruff format --check src tests scripts",
+            "Run actions/upload-artifact@v4",
+            "Post Run actions/setup-node@v4",
+            "Post Run actions/setup-python@v5",
+            "Post Run actions/checkout@v4",
+            "Complete job"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "native-client-ci",
+      "headSha": "7fabe61dcdac8a70265b28fa532a615494f55683",
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48953541277",
+      "id": 48953541277,
+      "attempt": 1,
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "verify",
+          "id": 150566129482,
+          "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48953541277/job/150566129482",
+          "conclusion": "success",
+          "checks": [
+            "found 0 vulnerabilities",
+            "Bundled art verified: 50 files; 47 prepared.",
+            "PASS: bundled WeChat WCC compiled 74 WXML files; WCSC compiled 87 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+            "PASS: 2145 passed; 0 failed; 0 cancelled; 0 skipped (2145 tests).",
+            "found 0 vulnerabilities",
+            "ℹ pass 4",
+            "found 0 vulnerabilities"
+          ],
+          "workerMatches": 8,
+          "steps": [
+            "Set up job",
+            "Run actions/checkout@v4",
+            "Run actions/setup-node@v4",
+            "Run npm ci --ignore-scripts",
+            "Run npm run setup",
+            "Run npm run verify",
+            "Run npm run verify:cloud",
+            "Post Run actions/setup-node@v4",
+            "Post Run actions/checkout@v4",
+            "Complete job"
+          ]
+        },
+        {
+          "name": "windows-verify",
+          "id": 150566129645,
+          "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48953541277/job/150566129645",
+          "conclusion": "success",
+          "checks": [
+            "found 0 vulnerabilities",
+            "Bundled art verified: 50 files; 47 prepared.",
+            "PASS: bundled WeChat WCC compiled 74 WXML files; WCSC compiled 87 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+            "PASS: 2145 passed; 0 failed; 0 cancelled; 0 skipped (2145 tests).",
+            "main: 2080451 bytes / 376 files",
+            "field: 2020512 bytes / 146 files"
+          ],
+          "workerMatches": 8,
+          "steps": [
+            "Set up job",
+            "Use CRLF for Windows source checkout",
+            "Run actions/checkout@v4",
+            "Run actions/setup-node@v4",
+            "Run npm ci --ignore-scripts",
+            "Run npm run setup",
+            "Run npm run verify",
+            "Run npm run preflight",
+            "Post Run actions/setup-node@v4",
+            "Post Run actions/checkout@v4",
+            "Complete job"
+          ]
+        }
+      ]
+    }
+  ]
+}

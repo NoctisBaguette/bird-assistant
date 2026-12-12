@@ -1,0 +1,449 @@
+{
+  "version": "0.4.112",
+  "repository": "NoctisBaguette/bird-assistant",
+  "commit": "7fabe61dcdac8a70265b28fa532a615494f55683",
+  "tree": "00069e0d8a235fd3143245b2b09a490133d6fdbe",
+  "parent": "305250380541e303c55d97b6a6dbb9448f1a2704",
+  "codeOnlyTree": "9944adcc9b2f398b57fa2f0bc237030691759644",
+  "readbackLeafCount": 3934,
+  "unexpectedPaths": [],
+  "unchangedMovingComponents": 5,
+  "unchangedMovedBlobs": 20,
+  "changes": [
+    {
+      "path": ".github/workflows/vision-backend-ci.yml",
+      "sha": "989e01f2c9bfb287a16d0e7a3753f233ed6832f7",
+      "size": 8562
+    },
+    {
+      "path": "backend/.env.example",
+      "sha": "fcf23ba6f6c64298df53de89863b0567680788c9",
+      "size": 7038
+    },
+    {
+      "path": "backend/src/bird_business/photo_gateway.py",
+      "sha": "0e28ef41938be7f6bf628801e6ccabb6e891b7ac",
+      "size": 12423
+    },
+    {
+      "path": "backend/src/bird_vision/analyses.py",
+      "sha": "a9381eee456609f7e55f173ed8d1048a169311a8",
+      "size": 9939
+    },
+    {
+      "path": "backend/src/bird_vision/config.py",
+      "sha": "9ccd2267b89e0193197655cd0aa60aeb1396dfd7",
+      "size": 11721
+    },
+    {
+      "path": "backend/src/bird_vision/domain.py",
+      "sha": "75e53ee02f5d06654b8bab815ceea995066aae1f",
+      "size": 6543
+    },
+    {
+      "path": "backend/src/bird_vision/inference/pipeline.py",
+      "sha": "caa5e07aed4f97775d73a7194eedb7eb816f1c6e",
+      "size": 27679
+    },
+    {
+      "path": "backend/src/bird_vision/inference/species.py",
+      "sha": "c098b9fe509ab3546b735dd56564c18a0e45674c",
+      "size": 45642
+    },
+    {
+      "path": "backend/src/bird_vision/tracking.py",
+      "sha": "312dcc3de05d9c33277989281ec1b800c00b154a",
+      "size": 26543
+    },
+    {
+      "path": "backend/tests/test_scripts.py",
+      "sha": "47d79db0e8d651bb0eb4d15358ec94049856db9b",
+      "size": 50179
+    },
+    {
+      "path": "miniprogram/.gitignore",
+      "sha": "66b3933af29322072bccdcd9bbcfefe9b25e9bec",
+      "size": 1111
+    },
+    {
+      "path": "miniprogram/miniprogram/app.json",
+      "sha": "7932ffc1ce5631fe1758097c8ba14033798e213e",
+      "size": 3555
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/identify/index.ts",
+      "sha": "693dcfcf233ab7faede2691b75b50b34f310c454",
+      "size": 83710
+    },
+    {
+      "path": "miniprogram/miniprogram/services/build.ts",
+      "sha": "e061116d67bcc25ff3ea5756a253c48d7c6b7950",
+      "size": 36
+    },
+    {
+      "path": "miniprogram/miniprogram/services/camera-buffer.ts",
+      "sha": "b58260899d1c5c27335ae582d86ae1694df04a8e",
+      "size": 8138
+    },
+    {
+      "path": "miniprogram/miniprogram/services/canvas-readback.ts",
+      "sha": "0e3d30aa32ee5844ad7f1b934b0fbb9e6c183723",
+      "size": 5768
+    },
+    {
+      "path": "miniprogram/miniprogram/services/live-review.ts",
+      "sha": "8e2276a8c7d709ec8c95ac297b61ce538d8089e3",
+      "size": 5582
+    },
+    {
+      "path": "miniprogram/miniprogram/services/live-sampling.ts",
+      "sha": "fea6cd37e8fd1b9321cc6098d2a324d13c53c5cf",
+      "size": 2714
+    },
+    {
+      "path": "miniprogram/miniprogram/services/vision-live.ts",
+      "sha": "cb4164ca009925e7c71a156bb6338335db2caf90",
+      "size": 23633
+    },
+    {
+      "path": "miniprogram/package-lock.json",
+      "sha": "7cdd5c0da35bec15799edb043e18092362229d74",
+      "size": 5957
+    },
+    {
+      "path": "miniprogram/package.json",
+      "sha": "c170a2b83483adc4239752d820f51ca03fd48a01",
+      "size": 1494
+    },
+    {
+      "path": "backend/src/bird_vision/inference/crops.py",
+      "sha": "81ae205203d9dc3527d57d199a451a19cbd5211e",
+      "size": 2522
+    },
+    {
+      "path": "backend/tests/test_camera_worker_codec.py",
+      "sha": "69263d5b6b712eb362178adf1f3803c788e716b7",
+      "size": 1606
+    },
+    {
+      "path": "backend/tests/test_gateway_dedup_04112.py",
+      "sha": "d5e46f853272f398a45c665fe8f50ad13ef825a6",
+      "size": 730
+    },
+    {
+      "path": "backend/tests/test_lowres_recognition.py",
+      "sha": "7d39b3b1712fc85efd40ca1e5fee9bff1e72d6ca",
+      "size": 16214
+    },
+    {
+      "path": "miniprogram/miniprogram/services/jpeg-worker.ts",
+      "sha": "4fb04e34696559862225e56490f3c4a8084a1b16",
+      "size": 5360
+    },
+    {
+      "path": "miniprogram/miniprogram/workers/jpeg-encoder.js",
+      "sha": "5ed20adaef08ac61cdecc821de359bd44165fa1e",
+      "size": 8370
+    },
+    {
+      "path": "miniprogram/scripts/benchmark-camera-worker-04112.cjs",
+      "sha": "f4d2f70601dcd939dd0cf2b0ab806da002ac039c",
+      "size": 2933
+    },
+    {
+      "path": "miniprogram/tests/camera-integration-04112.test.cjs",
+      "sha": "9976da6da0055f5ede5916e0884c7319a4e2eda1",
+      "size": 13913
+    },
+    {
+      "path": "miniprogram/tests/camera-ownership-04112.test.cjs",
+      "sha": "f083839244c1b406b2306b9774eb97715558f2ff",
+      "size": 5892
+    },
+    {
+      "path": "miniprogram/tests/camera-lifecycle-04112.test.cjs",
+      "sha": "9f683beccdd5e6777a755310eec8d4d9c9f1367d",
+      "size": 6342
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.json",
+      "sha": "6f613af1c68da07d6a11667b4d88f982d9ef15db",
+      "size": 553
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/editor/index.json",
+      "sha": "39020d58d89ba293c6a3d36a96e9b1d07590470b",
+      "size": 583
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/page-view/index.json",
+      "sha": "aa5369cbfac8997f32629138165e7a908b6b4552",
+      "size": 166
+    },
+    {
+      "path": "miniprogram/scripts/review-phone-layouts.mjs",
+      "sha": "a1dd286bf0744165a93152e273bdc5588f857948",
+      "size": 169187
+    },
+    {
+      "path": "miniprogram/tests/chat-dictation-0435.test.cjs",
+      "sha": "1524cf443cea334cfe15aa250521ab163178e91f",
+      "size": 7752
+    },
+    {
+      "path": "miniprogram/tests/followup-0452.test.cjs",
+      "sha": "4dabb8bfa72b8405200a5efed145590428832b4e",
+      "size": 20925
+    },
+    {
+      "path": "miniprogram/tests/helpers/shared-area-04109.cjs",
+      "sha": "a8b0420fa38fcc625d45c39fca2124addfb07483",
+      "size": 3105
+    },
+    {
+      "path": "miniprogram/tests/hotfix-0453.test.cjs",
+      "sha": "79d0eda4be1c2534ba3c47ad1e074713c4ae4d0d",
+      "size": 11011
+    },
+    {
+      "path": "miniprogram/tests/interaction-followup-0416.test.cjs",
+      "sha": "66660a54395245386598775bc0d0b31b975b9302",
+      "size": 18440
+    },
+    {
+      "path": "miniprogram/tests/messaging-polish-0434.test.cjs",
+      "sha": "7b0b726097a011101396acc5461a59aa9c39eac8",
+      "size": 10690
+    },
+    {
+      "path": "miniprogram/tests/recovery-and-clarity-0439.test.cjs",
+      "sha": "0d5dec95c823015a9a84f6c3a03994bf18c66617",
+      "size": 15466
+    },
+    {
+      "path": "miniprogram/tests/visual-controls-0431.test.cjs",
+      "sha": "ed9380e4671242f3263e3394a844b994e3676190",
+      "size": 10384
+    },
+    {
+      "path": "miniprogram/tests/cache-map-native-0437.test.cjs",
+      "sha": "a7a6e5a6fdee481102b607cd5984a7659b100e77",
+      "size": 12548
+    },
+    {
+      "path": "miniprogram/scripts/review-shared-04109.cjs",
+      "sha": "db604c582b0568128c2be7db79285f01c7514dda",
+      "size": 9434
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/journal-ink/index.ts",
+      "sha": "7e50be64739a88f6e7849621d2d8780c834f0e15",
+      "size": 5825
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/journal-ink/index.wxml",
+      "sha": "680bc096c36c4fa5917f470121bcee22c6466212",
+      "size": 342
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/journal-ink/index.wxss",
+      "sha": "c48f8d293d1156ceced53c505f1f5e2a6d75b041",
+      "size": 172
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/journal-ink/index.json",
+      "sha": "d80dd20a6bff3a1e4094d2712d37b3f370dfc189",
+      "size": 19
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/color-picker/index.ts",
+      "sha": "2cf73dafa0c9c0413959c361bec441f3f17f41fa",
+      "size": 5616
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/color-picker/index.wxml",
+      "sha": "f7478e3c1d6eb20aa2d80313da3ee4b96b3aeea8",
+      "size": 4039
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/color-picker/index.wxss",
+      "sha": "603c2bb95db194e47ed2e538ed9f2d4ace73b088",
+      "size": 3707
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/color-picker/index.json",
+      "sha": "d80dd20a6bff3a1e4094d2712d37b3f370dfc189",
+      "size": 19
+    },
+    {
+      "path": "miniprogram/miniprogram/field/chat-dictation/index.ts",
+      "sha": "3c7bd3b0e26ab233ac446c6fd06028ab47e14e13",
+      "size": 4506
+    },
+    {
+      "path": "miniprogram/miniprogram/field/chat-dictation/index.wxml",
+      "sha": "42efc84d0b4d3207dfc5ce8548a0205f2f0cdc7e",
+      "size": 2649
+    },
+    {
+      "path": "miniprogram/miniprogram/field/chat-dictation/index.wxss",
+      "sha": "d765205c5358620931204fc38b737eb8d2fe9947",
+      "size": 3660
+    },
+    {
+      "path": "miniprogram/miniprogram/field/chat-dictation/index.json",
+      "sha": "1081ff5719b6a686e076a9a86788e4b489a3c274",
+      "size": 97
+    },
+    {
+      "path": "miniprogram/miniprogram/field/avatar-crop/index.ts",
+      "sha": "52ce721c98437950838248296b595598da5a3c7b",
+      "size": 4659
+    },
+    {
+      "path": "miniprogram/miniprogram/field/avatar-crop/index.wxml",
+      "sha": "face355a152a6367b2c77f901c32a6701cdd039f",
+      "size": 2604
+    },
+    {
+      "path": "miniprogram/miniprogram/field/avatar-crop/index.wxss",
+      "sha": "8e09590f39ea368a4dbc61e5fa0c1c0e185bff0b",
+      "size": 4835
+    },
+    {
+      "path": "miniprogram/miniprogram/field/avatar-crop/index.json",
+      "sha": "d80dd20a6bff3a1e4094d2712d37b3f370dfc189",
+      "size": 19
+    },
+    {
+      "path": "miniprogram/miniprogram/field/group-avatar/index.ts",
+      "sha": "75f5360dfce568d2bd4cd576987835fed5cf1fd4",
+      "size": 3592
+    },
+    {
+      "path": "miniprogram/miniprogram/field/group-avatar/index.wxml",
+      "sha": "424b3a2d3b1e62de77bf763069da816f45d7751f",
+      "size": 192
+    },
+    {
+      "path": "miniprogram/miniprogram/field/group-avatar/index.wxss",
+      "sha": "27e9c12a6de82058663ed71dc95076880b9da8b9",
+      "size": 205
+    },
+    {
+      "path": "miniprogram/miniprogram/field/group-avatar/index.json",
+      "sha": "245d07e6ce05bbc68db940be4f58033011875bab",
+      "size": 91
+    },
+    {
+      "path": "miniprogram/docs/DELIVERY-0.4.112.md",
+      "sha": "00fe3952064fb064bfc20274c008c603598a3423",
+      "size": 3208
+    },
+    {
+      "path": "miniprogram/docs/VERIFICATION-0.4.112.json",
+      "sha": "ce46692af780ad574e97a5dbdef148c52c5a906e",
+      "size": 9965
+    },
+    {
+      "path": "miniprogram/docs/NEXT-STEPS.md",
+      "sha": "4d5f8a5993dc08ae06d8bc883d631adb97666bed",
+      "size": 430
+    },
+    {
+      "path": "miniprogram/docs/REMAINING-WORK.md",
+      "sha": "413297cc88cd3356cf880be4ceccb0c431fafa27",
+      "size": 7960
+    },
+    {
+      "path": "docs/client-delivery-0.4.112-20261212.md",
+      "sha": "00fe3952064fb064bfc20274c008c603598a3423",
+      "size": 3208
+    },
+    {
+      "path": "docs/NEXT-STEPS.md",
+      "sha": "e4761736fd525fefb4cd91d03b549f781bd6dd97",
+      "size": 446
+    },
+    {
+      "path": "miniprogram/miniprogram/components/journal-ink/index.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/journal-ink/index.wxml",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/journal-ink/index.wxss",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/journal-ink/index.json",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/color-picker/index.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/color-picker/index.wxml",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/color-picker/index.wxss",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/color-picker/index.json",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/chat-dictation/index.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/chat-dictation/index.wxml",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/chat-dictation/index.wxss",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/chat-dictation/index.json",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/avatar-crop/index.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/avatar-crop/index.wxml",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/avatar-crop/index.wxss",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/avatar-crop/index.json",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/group-avatar/index.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/group-avatar/index.wxml",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/group-avatar/index.wxss",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/group-avatar/index.json",
+      "sha": null
+    }
+  ]
+}
