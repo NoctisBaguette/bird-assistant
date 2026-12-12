@@ -1,0 +1,308 @@
+{
+  "version": "0.4.111",
+  "scope": "确切源码及CI回执；main仅文档",
+  "finding": "R1129",
+  "source": {
+    "team": {
+      "repo": "NoctisBaguette/bird-assistant",
+      "sha": "305250380541e303c55d97b6a6dbb9448f1a2704",
+      "parent": "1cbc9bdb9838fdb6e5893b37f24dc368def3c086",
+      "tree": "6a28c6e5b3e382ca502c39a794dc788f20406c13",
+      "branch": "fix/client-delivery-0.4.109-20261212",
+      "deliveryBase": "c4a800e349c38c3c95dbd88b9d6821edd1da3eb2",
+      "alias": "fix/client-delivery-0.4.111-20261212",
+      "upstreamBase": "7d17503a76219286cfc09be201c60c810eaad961",
+      "pullRequest": "https://github.com/bird-assistant/bird-assistant/pull/69",
+      "draft": true
+    }
+  },
+  "ci": {
+    "teamClient": {
+      "repo": "bird-assistant/bird-assistant",
+      "id": 48937130146,
+      "head": "305250380541e303c55d97b6a6dbb9448f1a2704",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48937130146",
+      "createdAt": "2026-12-12T05:36:43Z",
+      "updatedAt": "2026-12-12T05:38:07Z",
+      "jobs": [
+        {
+          "id": 150513051733,
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm ci --ignore-scripts",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm run setup",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm run verify",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm run verify:cloud",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 150513052002,
+          "name": "windows-verify",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Use CRLF for Windows source checkout",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm ci --ignore-scripts",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm run setup",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm run verify",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm run preflight",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    "teamBackend": {
+      "repo": "bird-assistant/bird-assistant",
+      "id": 48937130150,
+      "head": "305250380541e303c55d97b6a6dbb9448f1a2704",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48937130150",
+      "createdAt": "2026-12-12T05:36:43Z",
+      "updatedAt": "2026-12-12T05:40:21Z",
+      "jobs": [
+        {
+          "id": 150513051877,
+          "name": "test",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python -m pip install --only-binary=:all: --require-hashes -r requirements-dev-lock.txt",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python scripts/lock_dependencies.py --profile base --check",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python -m pip install --no-deps --no-build-isolation -e '.[test]'",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python -m pip check",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify companion artwork and unchanged existing pixels",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run ruff check src tests scripts",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run ruff format --check scripts tests/test_scripts.py",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install real media codecs for journal and forum regression checks",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pytest -W error::DeprecationWarning",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify real editable-original client and HTTP backend together",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check CPU smoke and strict GPU refusal",
+              "conclusion": "success"
+            },
+            {
+              "name": "Business service startup and readiness",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run ruff format --check src tests scripts",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 150513052107,
+          "name": "Real dependency compatibility (CPU only)",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python scripts/lock_dependencies.py --profile cpu-test --check",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python -m pip install --only-binary=:all: --require-hashes -r requirements-cpu-test-lock.txt",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python -m pip install --no-deps --no-build-isolation -e '.[test,gpu]'",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python -m pip check",
+              "conclusion": "success"
+            },
+            {
+              "name": "Exercise CPU NMS and real ByteTrack without model downloads",
+              "conclusion": "success"
+            },
+            {
+              "name": "Test local OpenCLIP checkpoint, species, and tracking",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "nativeCameraSmoothness": "OPEN；相机逻辑与0.4.110相同",
+  "fullDevToolsCompile": "未确认",
+  "actualUploadPackageSize": "OPEN",
+  "experienceUpload": "未执行",
+  "merge": "未执行",
+  "deployment": "未执行",
+  "geminiPatch": "未提供或合并",
+  "nextUnusedId": "R1130",
+  "proof": "SOURCE-TREE-PROOF-0.4.111.json",
+  "verification": "../miniprogram/docs/VERIFICATION-0.4.111.json",
+  "documentationParent": "c2b03131585aa45ee2f2999b00174d405539964d"
+}

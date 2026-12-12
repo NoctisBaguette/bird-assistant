@@ -1,0 +1,120 @@
+{
+  "version": "0.4.111",
+  "finding": "R1129",
+  "cause": "Historical bundled companion encodings overwrite the smaller tracked delivered PNGs during setup.",
+  "localRegression": {
+    "sharedPassed": 6,
+    "teamScopePassed": 1,
+    "preserved04110SharedControl": {
+      "failed": 4,
+      "passed": 2
+    }
+  },
+  "pixelProof": [
+    {
+      "source": "delivery-companion-warbler.png.b64",
+      "path": "miniprogram/assets/companion/warbler.png",
+      "bytes": 4797,
+      "sha256": "3a7c239017f657666dcd19cc3f0219d5d39bf16b02de062788cd050423f6de48",
+      "legacyBytes": 5221,
+      "legacySha256": "e6a713acd823a2ddbfb93fc13e043edbb6c7645af929e9a65d24cd98b07ef2ed",
+      "dimensions": [
+        128,
+        128
+      ],
+      "decodedRGBAEqual": true,
+      "decodedRGBASha256": "5238bb1622fa4bc04a406b59964e6e431500376713d907265306b468e5527fa5",
+      "colorProfileEqual": true,
+      "deliveredPNGUnchangedFrom04110": true,
+      "legacyPNGEncodingEqual": false
+    },
+    {
+      "source": "delivery-notes-tools.png.b64",
+      "path": "miniprogram/assets/companion/notes-tools.png",
+      "bytes": 8382,
+      "sha256": "8437d82e2fb0a80495f690dffaadf7ad351ac1f34a7942fbb5a983033629ec64",
+      "legacyBytes": 9769,
+      "legacySha256": "22928351341707664e70bb1ddc397a61edef91bcab93666eea14e7c1951b721a",
+      "dimensions": [
+        502,
+        502
+      ],
+      "decodedRGBAEqual": true,
+      "decodedRGBASha256": "52487c0b2cd7beb282bd6b0a9b8cbe2349a05a37e72b0460fe0a4ebfd097925e",
+      "colorProfileEqual": true,
+      "deliveredPNGUnchangedFrom04110": true,
+      "legacyPNGEncodingEqual": false
+    },
+    {
+      "source": "delivery-field-tools.png.b64",
+      "path": "miniprogram/assets/companion/field-tools.png",
+      "bytes": 20189,
+      "sha256": "6af6e69f232e6a1d8fa65e2331a1d1a80dfdd86a2a773db2a65c981b22804bbd",
+      "legacyBytes": 22821,
+      "legacySha256": "33ac051c9acf64e43430fe48b5b5d5a1ccb9a75987fdc83c0de724a22441e08a",
+      "dimensions": [
+        631,
+        623
+      ],
+      "decodedRGBAEqual": true,
+      "decodedRGBASha256": "b946e615bcff4fa09d4b34fcac442014d897c22d3f91a249b6e32ad842c49f9b",
+      "colorProfileEqual": true,
+      "deliveredPNGUnchangedFrom04110": true,
+      "legacyPNGEncodingEqual": false
+    }
+  ],
+  "legacyManifestAndBase64Unchanged": true,
+  "deliveredPNGsUnchanged": true,
+  "ci": "See exact publication receipt for current workflow conclusions",
+  "nativeCameraAcceptance": "OPEN; camera implementation identical to 0.4.110",
+  "nextUnusedId": "R1130",
+  "exactSource": {
+    "team": "305250380541e303c55d97b6a6dbb9448f1a2704"
+  },
+  "exactDeliveredCI": {
+    "team": {
+      "linuxPassed": 2116,
+      "windowsPassed": 2116,
+      "failed": 0,
+      "skipped": 0,
+      "wcc": 74,
+      "wcsc": 87,
+      "cloudPassed": 4,
+      "auditVulnerabilities": 0,
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48937130146"
+    },
+    "backend": {
+      "passed": 979,
+      "skipped": 65,
+      "cpuCompatibilityPassed": 102,
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48937130150",
+      "conclusion": "success"
+    }
+  },
+  "rawMainSourceBytes": {
+    "teamLFTracked": 2096463,
+    "teamWindows": 2107051,
+    "limit": 2097152,
+    "compiledUpload": "OPEN"
+  },
+  "pressure": {
+    "finalClientJobs": [
+      150511626334,
+      150511626537,
+      150513051733,
+      150513052002
+    ],
+    "allIdentical": true,
+    "lifecycle": {
+      "cycles": 100,
+      "offeredNativeFrameOpportunities": 6000,
+      "nativeCallbacks": 300,
+      "nativeStarts": 300,
+      "nativeStops": 300,
+      "retainedBytesAfterStop": 0,
+      "activeListenersAfterStop": 0
+    }
+  },
+  "recoveryModel": "Private original-project command modeled separately; team source tests and paper profile retained",
+  "teamPackagingProfile": "Existing alternate-paper exclusion retained; team loader intentionally differs"
+}
