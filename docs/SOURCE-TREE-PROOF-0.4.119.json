@@ -1,0 +1,76 @@
+{
+ "version": "0.4.119",
+ "branch": "fix/client-delivery-0.4.119-20261213",
+ "commit": "004dfc674e3eb434593d120bc953d989cc3e44ac",
+ "parent": "8c6bafb92a60272dda4603c88194052cccf28ff5",
+ "tree": "0afb9dd94222af516a20aa71e852e4bedbdd296e",
+ "checkedPathCount": 13,
+ "unexpectedPaths": 0,
+ "updates": [
+  {
+   "file": "miniprogram/docs/DELIVERY-0.4.119.md",
+   "prior": null,
+   "blob": "cdcd55769af895068bff858178004d02ed00e803"
+  },
+  {
+   "file": "miniprogram/docs/NEXT-STEPS.md",
+   "prior": "402ad6821cfd019094e82b61ff1480854debff3a",
+   "blob": "9f8701a48ee797bca36ea1f81bb8d63fb69a93ff"
+  },
+  {
+   "file": "miniprogram/docs/REMAINING-WORK.md",
+   "prior": "6167e5b201f1afb1b9811e2b3bcc3ef1491299cf",
+   "blob": "ef7215a4dbe5222273f67e8536402199a04a6573"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/editor/base.wxss",
+   "prior": "f58369ac0d8a72e11bb07c6b1c45becd5544a5f2",
+   "blob": "562c72dc20a9682bbe661df61c66f9dd75b62f88"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/journal/index.wxml",
+   "prior": "17016b572d6fcb8bfa9609dcecdc771b2c4f9d7b",
+   "blob": "005702f348852b7c33f6ecae5e26f94ecfa54a4f"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/journal/index.wxss",
+   "prior": "84a21e08fe15e86e23bcd6ea4aace5859d8698d7",
+   "blob": "8498ee5bb37fd104ebc2ce3a0debd756a1028950"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/build.ts",
+   "prior": "b473a53d6ee34368b232e3241b134108140d99ac",
+   "blob": "3d5c563aba168f119975b1a15fe59982432d84f5"
+  },
+  {
+   "file": "miniprogram/package-lock.json",
+   "prior": "79288a09c8f24fc520dd2b8e3af0d45c288ba39b",
+   "blob": "4ba669bcbc7add5bcef302a2c6b9fba80e993b61"
+  },
+  {
+   "file": "miniprogram/package.json",
+   "prior": "3709dce418b4b29efaa3be4e4ba161e1ded690c1",
+   "blob": "0c55152c6463f8f8be6ea14399810ce666541827"
+  },
+  {
+   "file": "miniprogram/scripts/review-phone-layouts.mjs",
+   "prior": "a618fe61f3a8f868bc6ba59eebc797e8da4f5569",
+   "blob": "a2f2ba3403583f7e58dd7d7dd31a30d62e88e147"
+  },
+  {
+   "file": "miniprogram/styles/authoring/journal/editor/base.wxss",
+   "prior": "6b14d98edc46d9eb96edaa3f30d7b5644b6bb298",
+   "blob": "80cc757efe47e1d92b106f3620819cd0472e46f1"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/journal/index.wxss",
+   "prior": "eda398f95ae7ca73241691f4dffeda64f789aee0",
+   "blob": "ef90e52411a5a4699104cd31040ee62def6c71eb"
+  },
+  {
+   "file": "miniprogram/tests/shelf-mist-04119.test.cjs",
+   "prior": null,
+   "blob": "e6dababc861454266b130c38330ed01b6124274c"
+  }
+ ]
+}

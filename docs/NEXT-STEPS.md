@@ -1,15 +1,15 @@
-# 羽迹 0.4.118 · 团队源码交接
+# 羽迹 0.4.119 · 团队源码交接
 
-2026 年 12 月 13 日。第一轮修复手帐、讨论、消息、取景、找鸟及后端图片与署名处理，随后补充浅色对比度及横屏阅读目录修复。[草稿 PR #69](https://github.com/bird-assistant/bird-assistant/pull/69) 保留团队 [#70](https://github.com/bird-assistant/bird-assistant/pull/70) 的 iOS 取景回退。临时合并树与候选树一致，尚未合并、部署或上传体验版。
+2026 年 12 月 13 日。第一轮修复手帐、讨论、消息、取景、找鸟及后端图片与署名处理，随后修复浅色对比度、横屏阅读目录和慢拖分享时标题底色的跳变。[草稿 PR #69](https://github.com/bird-assistant/bird-assistant/pull/69) 保留团队 [#70](https://github.com/bird-assistant/bird-assistant/pull/70) 的 iOS 取景回退。临时合并树与候选树一致，尚未合并、部署或上传体验版。
 
-- [固定候选](https://github.com/NoctisBaguette/bird-assistant/tree/fix/client-delivery-0.4.118-20261213) 对应[提交 8c6bafb92a60272dda4603c88194052cccf28ff5](https://github.com/NoctisBaguette/bird-assistant/commit/8c6bafb92a60272dda4603c88194052cccf28ff5)。
-- [客户端 CI](https://github.com/bird-assistant/bird-assistant/actions/runs/48999794866) 在 Windows 和 Linux 各通过 2,215 项测试，编译 75 个 WXML 和 88 个 WXSS。
-- [后端 CI](https://github.com/bird-assistant/bird-assistant/actions/runs/48999794924) 通过 993 项，跳过 67 项，覆盖率为 87.12%。另有 110 项 CPU 依赖检查通过。
-- 团队客户端分别完成 654 次交互场景投影、294 次浅色与深色复核、36 次目录复核。横屏与竖屏长目录共 6 组双向滑动。浏览器使用示例数据，不能代替微信与真机验收。
+- [固定候选](https://github.com/NoctisBaguette/bird-assistant/tree/fix/client-delivery-0.4.119-20261213) 对应[提交 004dfc674e3eb434593d120bc953d989cc3e44ac](https://github.com/NoctisBaguette/bird-assistant/commit/004dfc674e3eb434593d120bc953d989cc3e44ac)。
+- [客户端 CI](https://github.com/bird-assistant/bird-assistant/actions/runs/49002127453) 在 Windows 和 Linux 各通过 2,216 项测试，编译 75 个 WXML 和 88 个 WXSS。
+- [后端 CI](https://github.com/bird-assistant/bird-assistant/actions/runs/49002127541) 通过 993 项，跳过 67 项，覆盖率为 87.12%。另有 110 项 CPU 依赖检查通过。
+- 团队客户端分别完成 654 次交互场景投影、294 次浅色与深色复核、36 次目录复核和 54 次云层渐变复核。6 组窗口和主题中，手帐卡片到达云层前，云层已完全显现，反向拖动回到同一采样点时无色差。横屏与竖屏长目录共 6 组双向滑动。浏览器使用示例数据，不能代替微信与真机验收。
 
 ## 更新方法
 
-在团队仓库干净工作区中使用 PowerShell。保留原有 AppID、私有配置、测试数据与原始媒体。终端显示 0.4.118 源码检查完成后，再在开发者工具完整编译。
+在团队仓库干净工作区中使用 PowerShell。保留原有 AppID、私有配置、测试数据与原始媒体。终端显示 0.4.119 源码检查完成后，再在开发者工具完整编译。
 
 ```powershell
 & {
@@ -18,12 +18,12 @@
     $root = Invoke-BirdGit rev-parse --show-toplevel
     Set-Location $root
     if (@(Invoke-BirdGit status --porcelain).Count) { throw '请保留本机修改并停止更新。' }
-    $sha = '8c6bafb92a60272dda4603c88194052cccf28ff5'
-    Invoke-BirdGit fetch https://github.com/NoctisBaguette/bird-assistant.git fix/client-delivery-0.4.118-20261213
+    $sha = '004dfc674e3eb434593d120bc953d989cc3e44ac'
+    Invoke-BirdGit fetch https://github.com/NoctisBaguette/bird-assistant.git fix/client-delivery-0.4.119-20261213
     if ((Invoke-BirdGit rev-parse FETCH_HEAD) -ne $sha) { throw '源码 SHA 不符。' }
     Invoke-BirdGit switch --detach $sha
     Set-Location (Join-Path $root 'miniprogram')
-    if ((node -p "require('./package.json').version") -ne '0.4.118') { throw '版本不符。' }
+    if ((node -p "require('./package.json').version") -ne '0.4.119') { throw '版本不符。' }
     npm ci
     if ($LASTEXITCODE) { throw '安装失败。' }
     foreach ($task in 'setup','verify','preflight') {
@@ -33,13 +33,13 @@
     if (@(Invoke-BirdGit status --porcelain).Count) { throw '发现改动，请保留并检查。' }
     node -e "const c=require('./project.config.json');process.exit(/^wx[0-9a-f]{16}$/i.test(c.appid||'')?0:1)"
     if ($LASTEXITCODE) { throw '请核对原有 AppID 和本机配置。' }
-    Write-Host '0.4.118 源码检查完成，继续开发者工具完整编译。'
+    Write-Host '0.4.119 源码检查完成，继续开发者工具完整编译。'
 }
 ```
 
 ## 重点复核
 
-1. Windows 主包原始文件共 2,058,636 字节。检查微信实际包体、媒体、仅分包使用的脚本与未依赖文件。记录鉴权请求失败与未处理异步错误的首个调用栈。
+1. Windows 主包原始文件共 2,058,922 字节。检查微信实际包体、媒体、仅分包使用的脚本与未依赖文件。记录鉴权请求失败与未处理异步错误的首个调用栈。
 2. 手帐慢拖、反向、取消、分享列表滚至最后、删除首中末项、恢复。用 32 页只读手帐复核横屏书签筛选和上下组，打开键盘后旋转设备。
 3. 讨论照片翻面、单独按住回复点赞、消息表情末项、图片比例切换、提交审核成功后的返回。后端需配套部署后复核透明图片原件、审核与读取。匿名状态不能显示身份，署名简介默认不公开，访客仅可见用户主动公开且审核通过的快照。
 4. 浮窗随手记拖至最下方及键盘上方。找鸟收起顶栏，再打开地图与出行。区县标签请求出现过 404，仍需核对服务端版本。复查日历透底、导入、编辑器及工具栏。
@@ -52,5 +52,6 @@
 | 0.4.116 | [变更说明](../miniprogram/docs/DELIVERY-0.4.116.md) | [测量](../miniprogram/docs/VERIFICATION-0.4.116.json) · [持续集成](PUBLICATION-0.4.116.json) | [文件核对](SOURCE-TREE-PROOF-0.4.116.json) |
 | 0.4.117 | [变更说明](../miniprogram/docs/DELIVERY-0.4.117.md) | [测量](../miniprogram/docs/VERIFICATION-0.4.117.json) · [持续集成](PUBLICATION-0.4.117.json) | [文件核对](SOURCE-TREE-PROOF-0.4.117.json) |
 | 0.4.118 | [变更说明](../miniprogram/docs/DELIVERY-0.4.118.md) | [测量](../miniprogram/docs/VERIFICATION-0.4.118.json) · [持续集成](PUBLICATION-0.4.118.json) | [文件核对](SOURCE-TREE-PROOF-0.4.118.json) |
+| 0.4.119 | [变更说明](../miniprogram/docs/DELIVERY-0.4.119.md) | [测量](../miniprogram/docs/VERIFICATION-0.4.119.json) · [持续集成](PUBLICATION-0.4.119.json) | [文件核对](SOURCE-TREE-PROOF-0.4.119.json) |
 
-[待办与历史记录](../miniprogram/docs/REMAINING-WORK.md) 已保留。下一编号 R1165。
+[待办与历史记录](../miniprogram/docs/REMAINING-WORK.md) 已保留。下一编号 R1166。
