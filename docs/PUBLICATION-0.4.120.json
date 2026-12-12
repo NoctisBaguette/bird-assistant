@@ -1,0 +1,71 @@
+{
+ "version": "0.4.120",
+ "repo": "NoctisBaguette/bird-assistant",
+ "branch": "fix/client-delivery-0.4.120-20261213",
+ "candidate": "fix/client-delivery-0.4.109-20261212",
+ "commit": "799f871b31889e8eafcbc5e34d8ce7485b223d5c",
+ "verifiedBranchTip": "799f871b31889e8eafcbc5e34d8ce7485b223d5c",
+ "CI": [
+  {
+   "run": 49016928316,
+   "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/49016928316",
+   "conclusion": "success",
+   "jobs": [
+    {
+     "id": 150769143146,
+     "name": "windows-verify",
+     "conclusion": "success",
+     "logExtract": [
+      "PASS: bundled WeChat WCC compiled 75 WXML files; WCSC compiled 88 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+      "PASS: 2223 passed; 0 failed; 0 cancelled; 0 skipped (2223 tests).",
+      "main: 2078954 bytes / 374 files"
+     ]
+    },
+    {
+     "id": 150769143468,
+     "name": "verify",
+     "conclusion": "success",
+     "logExtract": [
+      "PASS: bundled WeChat WCC compiled 75 WXML files; WCSC compiled 88 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+      "PASS: 2223 passed; 0 failed; 0 cancelled; 0 skipped (2223 tests)."
+     ]
+    }
+   ]
+  },
+  {
+   "run": 49016928216,
+   "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/49016928216",
+   "conclusion": "success",
+   "jobs": [
+    {
+     "id": 150769142743,
+     "name": "Real dependency compatibility (CPU only)",
+     "conclusion": "success",
+     "logExtract": [
+      "110 passed in 4.32s"
+     ]
+    },
+    {
+     "id": 150769142956,
+     "name": "test",
+     "conclusion": "success",
+     "logExtract": [
+      "{\"version\": \"0.4.120\", \"verifiedJournalAndDraftPNGs\": 22, \"legacyAuditVersion\": \"0.4.87\", \"repackedPNGs\": 22, \"existingPNGs\": 24, \"historicalDecodedPixelsUnchanged\": true, \"archivedPaletteVariants\": 12, \"paletteBytesSaved\": 79825, \"maxCompositeChannelRMS\": 1.2669, \"bytesSaved\": 26880, \"newTransparentSprites\": 2, \"runtimeBytesMatch\": true}",
+      "TOTAL                                      11305   1456    87%",
+      "Required test coverage of 80% reached. Total coverage: 87.12%",
+      "993 passed, 67 skipped in 130.97s (0:02:10)"
+     ]
+    }
+   ]
+  }
+ ],
+ "PR": 69,
+ "mergePreview": {
+  "tree": "c12cc2426d08366a9db5ff26eb6a8f5613657f72",
+  "sha": "c496edfbefe0fc99edf1a0a4270a3aec32255ec3",
+  "parents": [
+   "10dcf52a3e5b92a8bbf3773521ac28097f1fe45e",
+   "799f871b31889e8eafcbc5e34d8ce7485b223d5c"
+  ]
+ }
+}

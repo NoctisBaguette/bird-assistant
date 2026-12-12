@@ -1,0 +1,492 @@
+{
+ "version": "0.4.120",
+ "branch": "fix/client-delivery-0.4.120-20261213",
+ "commit": "799f871b31889e8eafcbc5e34d8ce7485b223d5c",
+ "parent": "cd7a539de18d56d371e81b5c05e4f4b680fbd1a8",
+ "comparisonBase": "004dfc674e3eb434593d120bc953d989cc3e44ac",
+ "tree": "c12cc2426d08366a9db5ff26eb6a8f5613657f72",
+ "checkedPathCount": 96,
+ "unexpectedPaths": 0,
+ "updates": [
+  {
+   "file": "miniprogram/miniprogram/app.wxss",
+   "prior": "57d156c3b0a9ec8fa4680bb53c4cd4e4f98997f5",
+   "blob": "95706a4e5d1c1d8c284f3d2a9beb18a15073a060"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/blossom.png",
+   "prior": "7dc306420902c562d2839f39ead7a1364779944b",
+   "blob": "6c8cd8e51da93b69d19e11b9db681db075b5103c"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/branch.png",
+   "prior": "9d339704aad723974a87962812a6c8c09cdc9a6d",
+   "blob": "a07c0edb3a36b889dab519ee76779e94ca2c2ce6"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/butterfly.png",
+   "prior": "625363fc9649c9eb467102c7d75a6f1d52830b97",
+   "blob": "44f03d39a7ae7058b9014ec284a4cdeb2d5f378f"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/cloudlet.png",
+   "prior": "f6656fe24372332c69c6dce3ec83fc9c5e6cf9c6",
+   "blob": "afcae3f079e42972b7845d887abe47ff052531cb"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/compass.png",
+   "prior": "cef8aa9815a6a83ea2324a67d476f982744dad8b",
+   "blob": "354b89ae4e5eb84a11e7d6065b544d6573748e3f"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/feather.png",
+   "prior": "cec29bdf1ae1c27cca03850fa4c2b2bed04c9f8b",
+   "blob": "f0466c10582a7b0899d897863df8aae581ce8697"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/fern.png",
+   "prior": "7cefca0a5671e051749eb8ffe08d08f414bc8c3e",
+   "blob": "bfff24e1e6cbe84799365e6975b59ec7b14cbbcc"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/flower.png",
+   "prior": "7ccc0a40f3d09654f541ab781535a3ef43722ea5",
+   "blob": "f80be6af57267a04ff2ec2da48253309c46d6464"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/frame.png",
+   "prior": "426bd0b168ba8d78dbac36c2a28607c9d3d03e3a",
+   "blob": "4ea1cbd43a61c67f97c1005bc5930602f0791dbc"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/ginkgo.png",
+   "prior": "a19eca953ca3637c43d67d2c810b99b7828be033",
+   "blob": "4041dcca5b93d6b8fc746a03721cb7537af65251"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/grass.png",
+   "prior": "c2f91f8fb66ae7dae9fc4c41c36d5b88f3ae4f50",
+   "blob": "67ffb3af17b08affe05d211e3e60c07a4778ecb4"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/label.png",
+   "prior": "1031dc6a011e1bfc80f433ac81516178107e6d47",
+   "blob": "a49c7c2b33569f64167474167a1546239f2c491a"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/leaf.png",
+   "prior": "e2a504b94990be65915de821e4c9a6c96680644c",
+   "blob": "f11f3456cab9634ab765c835c33ca7d31384b9b3"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/moon.png",
+   "prior": "f83b54417bacca2145302ea9767221d64c9f3a65",
+   "blob": "12a96b8f118f0019a2d28f9494ea07ef70d285c1"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/postmark.png",
+   "prior": "62964d06b779cfd2f5e0d1c978163f5c44e077a2",
+   "blob": "dfada2bc0c4e4a52d1e516601bc4e6f2af7f77b1"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/sprig.png",
+   "prior": "4df431d57633b4795d02d83d7b6cd1dc5eb8755f",
+   "blob": "382493854f57b0f4a67b20889b45398fe3a0a4e7"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/stamp.png",
+   "prior": "d0025af55167a99074e587f8d8a01ae47f753c06",
+   "blob": "47712af8ec519a9db7554aa848c010465278288c"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/star.png",
+   "prior": "2020ceb7ffdab37ed8ea4a98cc906d5250370022",
+   "blob": "d29bf8cd001374ac3cfef203648c859418fee949"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/sun.png",
+   "prior": "518fcf509fde15dea984d6ee989c55ab103315b1",
+   "blob": "3645ab750c56a67b3b55a7a3d5804fd43608e4ac"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/tape.png",
+   "prior": null,
+   "blob": "1f0455e376d475fc87f8fa9c14b4dcf2bdb17042"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/decorations/waves.png",
+   "prior": "7212001000c1f318d2606749cc5a3f26dc5a33f7",
+   "blob": "f3673aa4c0d737cc742715b0bcbe025d966f4f0c"
+  },
+  {
+   "file": "miniprogram/miniprogram/assets/icons/draft-inbox.png",
+   "prior": null,
+   "blob": "02b3308fcdb0a588219d111a48a61db0037fffe3"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/elastic-rail/index.wxss",
+   "prior": "45e0ad70b80fd5443ec9360bfee0fc08e8e30d4c",
+   "blob": "43cf80436e069e50be01a322b4d6414e83ed96d3"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/field-map/index.wxss",
+   "prior": "98fd2bdd6bf9c4fcc1cf7b56b47219e30eca7fd1",
+   "blob": "734b81b67c7aaaddc2f1d007fa11664d55f6a8fb"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/field-overlay/index.ts",
+   "prior": "6889099fec4b7479760008b548109778efcc6fab",
+   "blob": "b58d7d0f631742ddb4858f9dd1050a48329edb1f"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/field-overlay/index.wxml",
+   "prior": "6f9a94001b27f2029f823d6613e9d1c567f90e62",
+   "blob": "ed5dce8ac3c05538ce02fc8a4f7ed1136fb5967b"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/field-overlay/index.wxss",
+   "prior": "322c26b69de040b4d31074712ad2f9095514c6f5",
+   "blob": "bcb1959863a4dee022e59a4bf98c2d48a9b81126"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/photo-card/index.ts",
+   "prior": "2df813898556f7cda9d4dc2871650be1db0d74f0",
+   "blob": "0447e36e5c03904bf0e74841608d506e57052f2e"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/photo-card/index.wxml",
+   "prior": "85126101f6cb3333d4f173bbe8b3e50abbe0e1d1",
+   "blob": "e99e7f105b01d9b2bdd3e8388fb8598c76592e7a"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/photo-card/index.wxss",
+   "prior": "625f36946807e93be2dac18c8598dcb53fd58233",
+   "blob": "566e85b4f477b18f3b831486fd29c999061002a7"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/editor/base.wxss",
+   "prior": "562c72dc20a9682bbe661df61c66f9dd75b62f88",
+   "blob": "b23db6cbd42807a3fc63ef23db4a8facd817e082"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/editor/index.ts",
+   "prior": "9d39c06de506a57613c7927e916410d73783b0d1",
+   "blob": "359104c8b22294e95ec59abccca662fb4a6a1d23"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/editor/index.wxml",
+   "prior": "1cb9448a4bfce036e298c0c9e3b8973196d23229",
+   "blob": "ec6ac41e40b516dc597ccbe5e70aa7860191642d"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/editor/index.wxss",
+   "prior": "b619d3f7ae67417a621aad8f4851e89d079a4bba",
+   "blob": "e46af04a7f2e67be38b6997f816efb924875101a"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/journal-ink/index.ts",
+   "prior": "7e50be64739a88f6e7849621d2d8780c834f0e15",
+   "blob": "5752f46e0ae79d270f0513b7e7edb1dbb5f900a2"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/journal-ink/index.wxml",
+   "prior": "680bc096c36c4fa5917f470121bcee22c6466212",
+   "blob": "0fa05c258466a689b62703f619db69e6f97466a7"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/journal-ink/index.wxss",
+   "prior": "c48f8d293d1156ceced53c505f1f5e2a6d75b041",
+   "blob": "27014b0d976958fa77de1f6b4b9172e2d78107b3"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/page-view/index.wxml",
+   "prior": "5a6c3a4dafb519ddc5f97526da64ca049ebc8732",
+   "blob": "7ffb2184043006934953514a7f238381d9cff8ba"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/community/index.ts",
+   "prior": "c2e3d46f1c196d4ef77655e8afeed15d990951c1",
+   "blob": "cebde3a28eabccc89263ae7bd076527dcb6a665f"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/community/index.wxml",
+   "prior": "dd44286c532bd8e14d76199717c2ec760613872e",
+   "blob": "837a213285b94fab09d137669d161b482799255e"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/community/index.wxss",
+   "prior": "3e1b1343c57abf0718c0811a4d7184c4a7812b31",
+   "blob": "3f280b16b984d6512a7075c0a059e9699f2b38d7"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/identify/index.ts",
+   "prior": "e49e356fc94cf0d5279d95e72b1b6c9b9c760525",
+   "blob": "b3615abe503d34da23842da13ec29c5d74b0da68"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/identify/index.wxml",
+   "prior": "51b1d36f665a494a38a1e95bee7f82982f593f4a",
+   "blob": "63baf6ae5d675e5689348aed6cca282ac734ee12"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/identify/index.wxss",
+   "prior": "28d05a56d0cb338d878626889b3cf832a59c79b7",
+   "blob": "70d895fd2956729979079c8852acd959824c0092"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/identify/lens.wxs",
+   "prior": "3443678f4fd9a112359cc4155b74cd4fe4580b87",
+   "blob": "904971502589e14c7158faf35d287bae7cc45667"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/journal/index.wxml",
+   "prior": "005702f348852b7c33f6ecae5e26f94ecfa54a4f",
+   "blob": "a2db2720b000daa690ec67b284151760eba113d1"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/journal/index.wxss",
+   "prior": "8498ee5bb37fd104ebc2ce3a0debd756a1028950",
+   "blob": "654e8743ce254acaee69e3694a2cbd88bef499e4"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/journal/shelf.ts",
+   "prior": "5a18897409e60fe79c82602db652ec84644bf82f",
+   "blob": "3c75e28e16995854c15a2b3d0391b90068cba4ae"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/profile/index.wxss",
+   "prior": "2b509054e1e527ce6935c1315ac868700877f706",
+   "blob": "f1b9807eab56108dcdda1da0978f784f8455d45e"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/app-dialogs.ts",
+   "prior": "e895f3b045a16d7fa8ee1dbac02fc421a2b0192a",
+   "blob": "58f6b64c54662f089426cc6495b3e04f563333cb"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/build.ts",
+   "prior": "3d5c563aba168f119975b1a15fe59982432d84f5",
+   "blob": "ad7ae96bf421136c697dad61d56328c9eb7d4e4a"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/floating-note.ts",
+   "prior": "5505f586dddf741e2db5245996b3993a77d76422",
+   "blob": "f4553e5c2cc4ae5642d183b63c25528facbd7cf3"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/journal-render.ts",
+   "prior": "02c68cf3679e2ee6919776de2abab194424ae455",
+   "blob": "9ca05fe724a9e3536c19184829df926e9afc0b4b"
+  },
+  {
+   "file": "miniprogram/styles/authoring/app.wxss",
+   "prior": "e9705f43e4bbd7eea3c4e37a9823a82433a8003e",
+   "blob": "afed7a19f62288104f7550d8e6ac99eb213e22f5"
+  },
+  {
+   "file": "miniprogram/styles/authoring/components/field-map/index.wxss",
+   "prior": "8120abaca836c044e8e6744c3c47993258e155ba",
+   "blob": "fb57697b7d7f05be6150cbad58427712c0f2ef54"
+  },
+  {
+   "file": "miniprogram/styles/authoring/components/field-overlay/index.wxss",
+   "prior": "043d5493536a7bd0ba4b3cdb11b30e7e9912d350",
+   "blob": "0b0241edc4137039e1a751aceb05678206607182"
+  },
+  {
+   "file": "miniprogram/styles/authoring/components/photo-card/index.wxss",
+   "prior": "ed4f8adcd61d0488ada7574a0570d3b9584bf014",
+   "blob": "e3f56a290cca2b27a3d9efb3bf6db58f5ecbe0f1"
+  },
+  {
+   "file": "miniprogram/styles/authoring/journal/editor/base.wxss",
+   "prior": "80cc757efe47e1d92b106f3620819cd0472e46f1",
+   "blob": "c0a910c8198d1a593a6bdd4cb1cb8cfd9307efba"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/community/index.wxss",
+   "prior": "489e51542e9fe7c0e13756fcad0ec1803a51fd4c",
+   "blob": "c7ceff3eb1c9cc3ae34f0ff7487132abd2689ace"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/identify/index.wxss",
+   "prior": "49e6104bec65b4912f7e1029922d619836a41ac8",
+   "blob": "75b929550efbf81c6c7f50541d23bfb5751cc39c"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/journal/index.wxss",
+   "prior": "ef90e52411a5a4699104cd31040ee62def6c71eb",
+   "blob": "df0699067ff599d70cad548ec3a80537024a7ddc"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/profile/index.wxss",
+   "prior": "1b67fb7b69362e514c02fc64e798907c1939765d",
+   "blob": "7b2931cba65e86aae1e0d6014ce10c5c71e38ee0"
+  },
+  {
+   "file": "miniprogram/tests/followup-0452.test.cjs",
+   "prior": "7367a79b250e53473e82a00d520a25baf5b17867",
+   "blob": "f68f68291f7ce5b4b3da8e3542d82ace3198bd77"
+  },
+  {
+   "file": "miniprogram/tests/followup-0461.test.cjs",
+   "prior": "de585104e83a5ecbd70afdf71aa08b3e70f6f1a0",
+   "blob": "218461e37bb68a538152d7f6c6bc25d4cc747095"
+  },
+  {
+   "file": "miniprogram/tests/interaction-04120.test.cjs",
+   "prior": null,
+   "blob": "d0199c7177ef1807d77d0719a82751fc3c299132"
+  },
+  {
+   "file": "miniprogram/tests/interaction-recovery-04116.test.cjs",
+   "prior": "a2b1f0b0cfe2608f1a955ca1501b98eb66093b13",
+   "blob": "899e1b36cb6a8724739c9427e506499c492fa6b4"
+  },
+  {
+   "file": "miniprogram/tests/interaction-windows-04114.test.cjs",
+   "prior": "5b4cb793fce962dd6c5c587be0cfc2460734a245",
+   "blob": "bec9693e0be954db402200256b12772bdffa4e96"
+  },
+  {
+   "file": "miniprogram/scripts/review-phone-layouts.mjs",
+   "prior": "a2f2ba3403583f7e58dd7d7dd31a30d62e88e147",
+   "blob": "1aca5229c35f119a45bd7b11a615a6faaa5415fb"
+  },
+  {
+   "file": "miniprogram/package.json",
+   "prior": "0c55152c6463f8f8be6ea14399810ce666541827",
+   "blob": "fa6d020e1fdc5e59fe2e6cf24ea99e7d117e5ae3"
+  },
+  {
+   "file": "miniprogram/package-lock.json",
+   "prior": "4ba669bcbc7add5bcef302a2c6b9fba80e993b61",
+   "blob": "3024c718364e35ba1ae88da799d65347cffee999"
+  },
+  {
+   "file": "miniprogram/docs/DELIVERY-0.4.120.md",
+   "prior": null,
+   "blob": "f30da4c92314a07e145fc1792ea0495c66bdba5e"
+  },
+  {
+   "file": "miniprogram/docs/NEXT-STEPS.md",
+   "prior": "9f8701a48ee797bca36ea1f81bb8d63fb69a93ff",
+   "blob": "a2b62ac0a945f0ad928096148b145a9fb09c7a18"
+  },
+  {
+   "file": "miniprogram/docs/REMAINING-WORK.md",
+   "prior": "ef7215a4dbe5222273f67e8536402199a04a6573",
+   "blob": "7dc576a47d64e48d6f91668d8b912d1d7ae479f5"
+  },
+  {
+   "file": "miniprogram/scripts/verify_appearance_art.py",
+   "prior": "367b6be4f11a3b6cc568d2348b54c33776bda569",
+   "blob": "1e9ac011df3d0655f966c4f0556c06989556cba1"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/artwork.json",
+   "prior": null,
+   "blob": "0da3d27396a057ebcadf9cc5f1114399ca485c91"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/stamp.png",
+   "prior": null,
+   "blob": "d0025af55167a99074e587f8d8a01ae47f753c06"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/grass.png",
+   "prior": null,
+   "blob": "c2f91f8fb66ae7dae9fc4c41c36d5b88f3ae4f50"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/postmark.png",
+   "prior": null,
+   "blob": "62964d06b779cfd2f5e0d1c978163f5c44e077a2"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/frame.png",
+   "prior": null,
+   "blob": "426bd0b168ba8d78dbac36c2a28607c9d3d03e3a"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/flower.png",
+   "prior": null,
+   "blob": "7ccc0a40f3d09654f541ab781535a3ef43722ea5"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/sun.png",
+   "prior": null,
+   "blob": "518fcf509fde15dea984d6ee989c55ab103315b1"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/moon.png",
+   "prior": null,
+   "blob": "f83b54417bacca2145302ea9767221d64c9f3a65"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/waves.png",
+   "prior": null,
+   "blob": "7212001000c1f318d2606749cc5a3f26dc5a33f7"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/compass.png",
+   "prior": null,
+   "blob": "cef8aa9815a6a83ea2324a67d476f982744dad8b"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/butterfly.png",
+   "prior": null,
+   "blob": "625363fc9649c9eb467102c7d75a6f1d52830b97"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/blossom.png",
+   "prior": null,
+   "blob": "7dc306420902c562d2839f39ead7a1364779944b"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/label.png",
+   "prior": null,
+   "blob": "1031dc6a011e1bfc80f433ac81516178107e6d47"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/leaf.png",
+   "prior": null,
+   "blob": "e2a504b94990be65915de821e4c9a6c96680644c"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/fern.png",
+   "prior": null,
+   "blob": "7cefca0a5671e051749eb8ffe08d08f414bc8c3e"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/branch.png",
+   "prior": null,
+   "blob": "9d339704aad723974a87962812a6c8c09cdc9a6d"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/sprig.png",
+   "prior": null,
+   "blob": "4df431d57633b4795d02d83d7b6cd1dc5eb8755f"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/star.png",
+   "prior": null,
+   "blob": "2020ceb7ffdab37ed8ea4a98cc906d5250370022"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/feather.png",
+   "prior": null,
+   "blob": "cec29bdf1ae1c27cca03850fa4c2b2bed04c9f8b"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/cloudlet.png",
+   "prior": null,
+   "blob": "f6656fe24372332c69c6dce3ec83fc9c5e6cf9c6"
+  },
+  {
+   "file": "miniprogram/docs/design/review-0.4.120/previous-decorations/ginkgo.png",
+   "prior": null,
+   "blob": "a19eca953ca3637c43d67d2c810b99b7828be033"
+  }
+ ]
+}
