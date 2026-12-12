@@ -1,0 +1,305 @@
+{
+ "version": "0.4.116",
+ "repo": "NoctisBaguette/bird-assistant",
+ "branch": "fix/client-delivery-0.4.116-20261212",
+ "candidate": "fix/client-delivery-0.4.109-20261212",
+ "commit": "d5294982b051669a4e7625d3aa6731e7e4688464",
+ "verifiedBranchTip": "d5294982b051669a4e7625d3aa6731e7e4688464",
+ "CI": [
+  {
+   "run": 48996005971,
+   "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48996005971",
+   "conclusion": "success",
+   "jobs": [
+    {
+     "id": 150701240085,
+     "name": "verify",
+     "conclusion": "success",
+     "steps": [
+      [
+       "Set up job",
+       "success"
+      ],
+      [
+       "Run actions/checkout@v4",
+       "success"
+      ],
+      [
+       "Run actions/setup-node@v4",
+       "success"
+      ],
+      [
+       "Run npm ci --ignore-scripts",
+       "success"
+      ],
+      [
+       "Run npm run setup",
+       "success"
+      ],
+      [
+       "Run npm run verify",
+       "success"
+      ],
+      [
+       "Run npm run verify:cloud",
+       "success"
+      ],
+      [
+       "Post Run actions/setup-node@v4",
+       "success"
+      ],
+      [
+       "Post Run actions/checkout@v4",
+       "success"
+      ],
+      [
+       "Complete job",
+       "success"
+      ]
+     ],
+     "proof": [
+      "PASS: bundled WeChat WCC compiled 75 WXML files; WCSC compiled 88 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+      "PASS: 2213 passed; 0 failed; 0 cancelled; 0 skipped (2213 tests)."
+     ]
+    },
+    {
+     "id": 150701240426,
+     "name": "windows-verify",
+     "conclusion": "success",
+     "steps": [
+      [
+       "Set up job",
+       "success"
+      ],
+      [
+       "Use CRLF for Windows source checkout",
+       "success"
+      ],
+      [
+       "Run actions/checkout@v4",
+       "success"
+      ],
+      [
+       "Run actions/setup-node@v4",
+       "success"
+      ],
+      [
+       "Run npm ci --ignore-scripts",
+       "success"
+      ],
+      [
+       "Run npm run setup",
+       "success"
+      ],
+      [
+       "Run npm run verify",
+       "success"
+      ],
+      [
+       "Run npm run preflight",
+       "success"
+      ],
+      [
+       "Post Run actions/setup-node@v4",
+       "success"
+      ],
+      [
+       "Post Run actions/checkout@v4",
+       "success"
+      ],
+      [
+       "Complete job",
+       "success"
+      ]
+     ],
+     "proof": [
+      "PASS: bundled WeChat WCC compiled 75 WXML files; WCSC compiled 88 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+      "PASS: 2213 passed; 0 failed; 0 cancelled; 0 skipped (2213 tests).",
+      "main: 2058508 bytes / 372 files"
+     ]
+    }
+   ]
+  },
+  {
+   "run": 48996005916,
+   "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48996005916",
+   "conclusion": "success",
+   "jobs": [
+    {
+     "id": 150701240129,
+     "name": "test",
+     "conclusion": "success",
+     "steps": [
+      [
+       "Set up job",
+       "success"
+      ],
+      [
+       "Run actions/checkout@v4",
+       "success"
+      ],
+      [
+       "Run actions/setup-python@v5",
+       "success"
+      ],
+      [
+       "Run python -m pip install --only-binary=:all: --require-hashes -r requirements-dev-lock.txt",
+       "success"
+      ],
+      [
+       "Run python scripts/lock_dependencies.py --profile base --check",
+       "success"
+      ],
+      [
+       "Run python -m pip install --no-deps --no-build-isolation -e '.[test]'",
+       "success"
+      ],
+      [
+       "Run python -m pip check",
+       "success"
+      ],
+      [
+       "Verify companion artwork and unchanged existing pixels",
+       "success"
+      ],
+      [
+       "Run ruff check src tests scripts",
+       "success"
+      ],
+      [
+       "Run ruff format --check scripts tests/test_scripts.py",
+       "success"
+      ],
+      [
+       "Install real media codecs for journal and forum regression checks",
+       "success"
+      ],
+      [
+       "Run pytest -W error::DeprecationWarning",
+       "success"
+      ],
+      [
+       "Run actions/setup-node@v4",
+       "success"
+      ],
+      [
+       "Verify real editable-original client and HTTP backend together",
+       "success"
+      ],
+      [
+       "Check CPU smoke and strict GPU refusal",
+       "success"
+      ],
+      [
+       "Business service startup and readiness",
+       "success"
+      ],
+      [
+       "Run ruff format --check src tests scripts",
+       "success"
+      ],
+      [
+       "Run actions/upload-artifact@v4",
+       "success"
+      ],
+      [
+       "Post Run actions/setup-node@v4",
+       "success"
+      ],
+      [
+       "Post Run actions/setup-python@v5",
+       "success"
+      ],
+      [
+       "Post Run actions/checkout@v4",
+       "success"
+      ],
+      [
+       "Complete job",
+       "success"
+      ]
+     ],
+     "proof": [
+      "TOTAL                                      11305   1456    87%",
+      "Required test coverage of 80% reached. Total coverage: 87.12%",
+      "993 passed, 67 skipped in 110.93s (0:01:50)"
+     ]
+    },
+    {
+     "id": 150701240428,
+     "name": "Real dependency compatibility (CPU only)",
+     "conclusion": "success",
+     "steps": [
+      [
+       "Set up job",
+       "success"
+      ],
+      [
+       "Run actions/checkout@v4",
+       "success"
+      ],
+      [
+       "Run actions/setup-python@v5",
+       "success"
+      ],
+      [
+       "Run python scripts/lock_dependencies.py --profile cpu-test --check",
+       "success"
+      ],
+      [
+       "Run python -m pip install --only-binary=:all: --require-hashes -r requirements-cpu-test-lock.txt",
+       "success"
+      ],
+      [
+       "Run python -m pip install --no-deps --no-build-isolation -e '.[test,gpu]'",
+       "success"
+      ],
+      [
+       "Run python -m pip check",
+       "success"
+      ],
+      [
+       "Exercise CPU NMS and real ByteTrack without model downloads",
+       "success"
+      ],
+      [
+       "Test local OpenCLIP checkpoint, species, and tracking",
+       "success"
+      ],
+      [
+       "Post Run actions/setup-python@v5",
+       "success"
+      ],
+      [
+       "Post Run actions/checkout@v4",
+       "success"
+      ],
+      [
+       "Complete job",
+       "success"
+      ]
+     ],
+     "proof": [
+      "110 passed in 2.92s"
+     ]
+    }
+   ]
+  }
+ ],
+ "teamDraft": {
+  "pull": "https://github.com/bird-assistant/bird-assistant/pull/69",
+  "head": "d5294982b051669a4e7625d3aa6731e7e4688464",
+  "base": "10dcf52a3e5b92a8bbf3773521ac28097f1fe45e",
+  "preview": "efb0c602a9c7a8e2982069abd5909e744bb6e0d7",
+  "title": "修复手帐转场、相机变焦、讨论及消息交互与透明图片处理（0.4.116）",
+  "state": "open",
+  "draft": true,
+  "mergeable": true,
+  "merged": false,
+  "candidateTree": "0b1f387dfecaa9502427c5a464b5ee1da8d00c86",
+  "previewTreeMatchesTeamCandidate": true
+ },
+ "deployment": false,
+ "experienceUpload": false,
+ "nativeAcceptance": false
+}

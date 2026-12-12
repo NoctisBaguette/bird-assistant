@@ -1,0 +1,72 @@
+{
+ "version": "0.4.118",
+ "repo": "NoctisBaguette/bird-assistant",
+ "branch": "fix/client-delivery-0.4.118-20261213",
+ "candidate": "fix/client-delivery-0.4.109-20261212",
+ "commit": "8c6bafb92a60272dda4603c88194052cccf28ff5",
+ "verifiedBranchTip": "8c6bafb92a60272dda4603c88194052cccf28ff5",
+ "CI": [
+  {
+   "run": 48999794866,
+   "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48999794866",
+   "conclusion": "success",
+   "jobs": [
+    {
+     "id": 150713519672,
+     "name": "verify",
+     "conclusion": "success",
+     "logExtract": [
+      "PASS: bundled WeChat WCC compiled 75 WXML files; WCSC compiled 88 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+      "PASS: 2215 passed; 0 failed; 0 cancelled; 0 skipped (2215 tests)."
+     ]
+    },
+    {
+     "id": 150713519858,
+     "name": "windows-verify",
+     "conclusion": "success",
+     "logExtract": [
+      "PASS: bundled WeChat WCC compiled 75 WXML files; WCSC compiled 88 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+      "PASS: 2215 passed; 0 failed; 0 cancelled; 0 skipped (2215 tests).",
+      "main: 2058636 bytes / 372 files"
+     ]
+    }
+   ]
+  },
+  {
+   "run": 48999794924,
+   "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48999794924",
+   "conclusion": "success",
+   "jobs": [
+    {
+     "id": 150713520080,
+     "name": "Real dependency compatibility (CPU only)",
+     "conclusion": "success",
+     "logExtract": [
+      "110 passed in 3.64s"
+     ]
+    },
+    {
+     "id": 150713520276,
+     "name": "test",
+     "conclusion": "success",
+     "logExtract": [
+      "TOTAL                                      11305   1456    87%",
+      "Required test coverage of 80% reached. Total coverage: 87.12%",
+      "993 passed, 67 skipped in 179.00s (0:02:59)"
+     ]
+    }
+   ]
+  }
+ ],
+ "nativeCompile": false,
+ "uploaded": false,
+ "deployed": false,
+ "pr": {
+  "url": "https://github.com/bird-assistant/bird-assistant/pull/69",
+  "draft": true,
+  "base": "10dcf52a3e5b92a8bbf3773521ac28097f1fe45e",
+  "head": "8c6bafb92a60272dda4603c88194052cccf28ff5",
+  "temporaryMerge": "1c9e219667376421d9fd07e111f8c893297b423a",
+  "tree": "16139acf6feacb3df41ad317246b09bc2bcdfeb2"
+ }
+}

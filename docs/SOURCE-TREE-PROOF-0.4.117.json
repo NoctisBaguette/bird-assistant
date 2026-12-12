@@ -1,0 +1,71 @@
+{
+ "version": "0.4.117",
+ "branch": "fix/client-delivery-0.4.117-20261213",
+ "commit": "dea52f653281bb43b9d55d74f310f86fe0c84213",
+ "parent": "d5294982b051669a4e7625d3aa6731e7e4688464",
+ "tree": "c276f251b44239a7a0adfbd44385403a7276fc7e",
+ "checkedPathCount": 12,
+ "unexpectedPaths": 0,
+ "updates": [
+  {
+   "file": "miniprogram/docs/DELIVERY-0.4.117.md",
+   "prior": null,
+   "blob": "99997dd8047738e07f96e057dc6b5bbd0ba8986d"
+  },
+  {
+   "file": "miniprogram/docs/NEXT-STEPS.md",
+   "prior": "b0d71c7dd235a3b7e65de0d57f40e3c47688076a",
+   "blob": "2fd934b1932395e2ed27b658041ec52710f529ce"
+  },
+  {
+   "file": "miniprogram/docs/REMAINING-WORK.md",
+   "prior": "f1a7b38f27e67811fa23fcb740691082e5fb9e26",
+   "blob": "0d9c99047219cee9c0de5dd5b7fb5dbf84d54a71"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/studio/index.wxss",
+   "prior": "8094706fd3dd8744b92da1a51c2d81ad138b2d66",
+   "blob": "cebff87c5968a9ee3f619f35665b4af19f3acf6c"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/identify/index.wxss",
+   "prior": "116888ace7f1edbba9b70d1ad8dc65c20ee1873e",
+   "blob": "28d05a56d0cb338d878626889b3cf832a59c79b7"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/profile/index.wxss",
+   "prior": "6c705c643d297716a332135c01ecd34ce632359e",
+   "blob": "2b509054e1e527ce6935c1315ac868700877f706"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/build.ts",
+   "prior": "46a4654e37676cb5716c6e3e2ee9cc8b516d9193",
+   "blob": "86de899989d97fb84c64a38a7c3e8264aa08d09a"
+  },
+  {
+   "file": "miniprogram/package-lock.json",
+   "prior": "2eed44bb51b80101f34ab68efeb0128abf3bdb3c",
+   "blob": "88d7850220bfffa612b5b97e126db43022af7b06"
+  },
+  {
+   "file": "miniprogram/package.json",
+   "prior": "f857ffc800089900c1f58d23ba96d9a6900ea061",
+   "blob": "f67b3db860bc54407392f3ca99375dda5c0352a5"
+  },
+  {
+   "file": "miniprogram/styles/authoring/field/studio/index.wxss",
+   "prior": "1bcba41a377e60214ba4cf5466def8458002dc1f",
+   "blob": "01161e81309b0321b2cf0f760d7b151f6bb43b59"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/identify/index.wxss",
+   "prior": "487981a9fa9f74c6d3a7041deaa8073928e6860a",
+   "blob": "49e6104bec65b4912f7e1029922d619836a41ac8"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/profile/index.wxss",
+   "prior": "4d4f889ed780347543cb7671ba23d8442b88fd25",
+   "blob": "1b67fb7b69362e514c02fc64e798907c1939765d"
+  }
+ ]
+}

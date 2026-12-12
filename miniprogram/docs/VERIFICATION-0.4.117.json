@@ -1,0 +1,82 @@
+{
+ "version": "0.4.117",
+ "scope": "离线样例投影及文字中心背景抽样。非微信真机。",
+ "themes": {
+  "light": {
+   "frames": 147,
+   "states": 49,
+   "viewsWithFlags": {
+    "overflow": 0,
+    "failed": 0,
+    "small": 0,
+    "cross": 0,
+    "spill": 0,
+    "text": 18,
+    "hits": 50,
+    "faint": 36
+   },
+   "samples": {
+    "0.4.117": {
+     "2026-11": {
+      "count": 6,
+      "low": 9.05,
+      "high": 9.81
+     },
+     "分享": {
+      "count": 6,
+      "low": 7.24,
+      "high": 8.25
+     },
+     "天连续签到": {
+      "count": 6,
+      "low": 7.82,
+      "high": 8.67
+     },
+     "选用": {
+      "count": 3,
+      "low": 7.89,
+      "high": 7.89
+     }
+    }
+   }
+  },
+  "dark": {
+   "frames": 147,
+   "states": 49,
+   "viewsWithFlags": {
+    "overflow": 0,
+    "failed": 0,
+    "small": 0,
+    "cross": 0,
+    "spill": 0,
+    "text": 18,
+    "hits": 50,
+    "faint": 0
+   },
+   "samples": {
+    "0.4.117": {
+     "2026-11": {
+      "count": 6,
+      "low": 7.06,
+      "high": 8.4
+     },
+     "分享": {
+      "count": 6,
+      "low": 5.76,
+      "high": 7.4
+     },
+     "天连续签到": {
+      "count": 6,
+      "low": 6.2,
+      "high": 7.52
+     },
+     "选用": {
+      "count": 3,
+      "low": 12.83,
+      "high": 12.83
+     }
+    }
+   }
+  }
+ }
+}

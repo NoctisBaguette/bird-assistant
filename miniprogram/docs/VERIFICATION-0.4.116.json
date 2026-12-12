@@ -1,0 +1,265 @@
+{
+ "version": "0.4.116",
+ "scope": "本地示例数据与 Chromium 投影，未验证微信原生层或实际服务。",
+ "input": {
+  "team-light": {
+   "frames": 327,
+   "states": 109,
+   "profiles": 3
+  },
+  "team-dark": {
+   "frames": 327,
+   "states": 109,
+   "profiles": 3
+  }
+ },
+ "uniqueStateThemeSize": 654,
+ "flagsByUniqueView": {
+  "overflow": 0,
+  "failed": 0,
+  "small": 0,
+  "cross": 0,
+  "spill": 10,
+  "text": 36,
+  "hits": 256,
+  "faint": 21
+ },
+ "exercise": {
+  "shareSwipes": 6,
+  "contactSweeps": 6,
+  "positionsPerSweep": 201,
+  "turnAndReverse": 6,
+  "elasticFilter": 6,
+  "reachability": 30,
+  "enabledCenters": 312,
+  "scrollableInBothDirections": 28
+ },
+ "profiles": [
+  {
+   "id": "narrow",
+   "width": 320,
+   "height": 568,
+   "statusBarHeight": 24,
+   "safeBottom": 0,
+   "safeLeft": 0,
+   "safeRight": 0,
+   "ime": 244,
+   "zoomCeiling": 5,
+   "zoomOnly": true
+  },
+  {
+   "id": "pura",
+   "width": 365,
+   "height": 814,
+   "statusBarHeight": 40,
+   "safeBottom": 22,
+   "safeLeft": 0,
+   "safeRight": 0,
+   "ime": 350,
+   "zoomCeiling": 10,
+   "zoomProfile": "pura70proplus",
+   "zoomOnly": true
+  },
+  {
+   "id": "land",
+   "width": 844,
+   "height": 390,
+   "statusBarHeight": 0,
+   "safeBottom": 21,
+   "safeLeft": 47,
+   "safeRight": 47,
+   "ime": 187,
+   "zoomCeiling": 10,
+   "zoomOnly": true
+  }
+ ],
+ "keyedByHost": {
+  "encounter/repair/index": [
+   "recoverBusy"
+  ],
+  "encounter/review/index": [
+   "compatEncounterLateFocus"
+  ],
+  "field/backup/index": [
+   "backupImport"
+  ],
+  "field/capture-recovery/index": [
+   "captureRecovery"
+  ],
+  "field/cloud-vault/index": [
+   "vaultReady"
+  ],
+  "field/compare/index": [
+   "comparisonPage"
+  ],
+  "field/daily-quiz/index": [
+   "dailyQuiz"
+  ],
+  "field/help/index": [
+   "compatDevice"
+  ],
+  "field/hub/index": [
+   "birdLibrary",
+   "growth",
+   "libraryMotion",
+   "postPhoto",
+   "postPhotoBack",
+   "publish",
+   "replyPicture",
+   "threadedPostExpanded"
+  ],
+  "field/media-studio/index": [
+   "studioDirectoryEntry"
+  ],
+  "field/nearby/index": [
+   "compatNearbyError"
+  ],
+  "field/note-ai/index": [
+   "askAnswer"
+  ],
+  "field/notes/index": [
+   "lookFloatDragging",
+   "lookFloatKingfisherLeft",
+   "lookFloatLongtailFree",
+   "lookFloatLongtailOpen",
+   "lookFloatWarblerRight",
+   "notesDragging",
+   "notesEdit",
+   "notesList",
+   "notesSwipe",
+   "notesTagsSwipe"
+  ],
+  "field/picker/index": [
+   "pickerSelected"
+  ],
+  "field/post-clip/index": [
+   "clipPostPreview"
+  ],
+  "field/social/index": [
+   "accountPrivacy",
+   "chatReactions",
+   "chatScrolled",
+   "chatVoice",
+   "chatVoiceError",
+   "chatVoiceSend",
+   "forward",
+   "group",
+   "groupAvatarCrop",
+   "groupReactions",
+   "groupSettings",
+   "inbox",
+   "inboxDirect"
+  ],
+  "field/studio/index": [
+   "personalStudio"
+  ],
+  "field/trip/index": [
+   "legacyTripFailure"
+  ],
+  "journal/collection/index": [
+   "collectionSearch"
+  ],
+  "journal/discussion/index": [
+   "bookDiscussionBusy"
+  ],
+  "journal/editor/index": [
+   "assistAfter",
+   "editorMediaHome",
+   "editorPalette",
+   "editorPhotoMetadata",
+   "editorTemplates"
+  ],
+  "journal/library-backup/index": [
+   "readingBackupComplete"
+  ],
+  "journal/network/index": [
+   "networkReady"
+  ],
+  "journal/reader/index": [
+   "journalReader"
+  ],
+  "journal/received/index": [
+   "remoteReader"
+  ],
+  "journal/repair/index": [
+   "journalRepairPlan"
+  ],
+  "journal/shared/index": [
+   "sharedJournal"
+  ],
+  "journal/storage/index": [
+   "shelfManage"
+  ],
+  "journal/sync/index": [
+   "syncApplying"
+  ],
+  "journal/web/index": [
+   "webOwner"
+  ],
+  "maintenance/forum/index": [
+   "forumRepairBusy"
+  ],
+  "pages/community/index": [
+   "compose",
+   "composeHint",
+   "composePhotos",
+   "composeTall",
+   "composeWide",
+   "feedFlip",
+   "feedFlipped",
+   "forum",
+   "forumBookmarks",
+   "forumMine"
+  ],
+  "pages/home/index": [
+   "finderAI",
+   "finderAllFilters",
+   "finderFilters",
+   "finderFolded",
+   "finderMap",
+   "finderRecords",
+   "mapBFiltersOpen",
+   "mapIdle"
+  ],
+  "pages/identify/index": [
+   "cameraAudio",
+   "identifyCollapsed",
+   "identifyFragments",
+   "identifyImport",
+   "identifyLive",
+   "identifyReview",
+   "identifyScrub",
+   "identifyTarget",
+   "identifyUnanalysed",
+   "identifyZoomOpen"
+  ],
+  "pages/journal/index": [
+   "journalArmed",
+   "journalConfirm",
+   "journalDeck",
+   "journalDelete",
+   "journalMissingPreview",
+   "journalShare",
+   "journalUndo",
+   "journalUp",
+   "journalUpEarly",
+   "libraryCalendar"
+  ],
+  "pages/profile/index": [
+   "personalCalendar",
+   "personalCalendarSigned",
+   "personalDetail",
+   "personalHome"
+  ],
+  "personal/appearance/index": [
+   "lookApplyConsent"
+  ],
+  "portable/transfer/index": [
+   "backupRestore"
+  ],
+  "travel/trip/index": [
+   "mapTripAdvice",
+   "mapTripDate"
+  ]
+ }
+}

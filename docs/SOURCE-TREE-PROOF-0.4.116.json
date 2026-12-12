@@ -1,0 +1,471 @@
+{
+ "version": "0.4.116",
+ "branch": "fix/client-delivery-0.4.116-20261212",
+ "commit": "d5294982b051669a4e7625d3aa6731e7e4688464",
+ "parent": "697b727bd98dad4d07f2395209b25b6809aa6b33",
+ "tree": "0b1f387dfecaa9502427c5a464b5ee1da8d00c86",
+ "checkedPathCount": 92,
+ "unexpectedPaths": 0,
+ "updates": [
+  {
+   "file": "backend/src/bird_business/admin.py",
+   "prior": "18bff89e41ec6f202feedd5f989eabd3c63aab52",
+   "blob": "7cf373b30cf52299d16932a0daa3771f4886db13"
+  },
+  {
+   "file": "backend/src/bird_business/community.py",
+   "prior": "8d4485be33b896ebeff760e63bbca6cc4fecbf09",
+   "blob": "27a31e58db22fa00a2acf26f9e6e2066c875f8fa"
+  },
+  {
+   "file": "backend/src/bird_business/community_models.py",
+   "prior": "c838178f20dc39054593c77f89800776adb95bf1",
+   "blob": "d5d36e7427225351e075512ed8f437909bb01927"
+  },
+  {
+   "file": "backend/tests/test_community.py",
+   "prior": "ebf62c0bfc7b60f8d89f66b5eb9650e6f8dd2657",
+   "blob": "c4dd90bbe2cacd671ff5c342c8d58526bb214261"
+  },
+  {
+   "file": "miniprogram/docs/DELIVERY-0.4.116.md",
+   "prior": null,
+   "blob": "6f09e9588fe20b471ef9b262ec1d5a615ccd1185"
+  },
+  {
+   "file": "miniprogram/docs/NEXT-STEPS.md",
+   "prior": "4d5f8a5993dc08ae06d8bc883d631adb97666bed",
+   "blob": "b0d71c7dd235a3b7e65de0d57f40e3c47688076a"
+  },
+  {
+   "file": "miniprogram/docs/REMAINING-WORK.md",
+   "prior": "6ddd71f79fb8a2b3af9786542c24fdfcb96e4a08",
+   "blob": "f1a7b38f27e67811fa23fcb740691082e5fb9e26"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/art-icon/index.wxss",
+   "prior": "4a5c95294ad0160e89f56a2ca01bde58391ec19e",
+   "blob": "a780ae419f19bda3cd724e7042eca5e1bd623b7c"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/date-calendar/index.wxml",
+   "prior": "73afd7c32a78e040848c5f70f95708fe7c124484",
+   "blob": "29db109a8687d7f3f3303828ff766e18f2b72436"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/date-calendar/index.wxss",
+   "prior": "c207de77f5259c0149ce25362560667367b6ef37",
+   "blob": "147272f38a2a3e981eea7f358278c06b22886316"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/field-map/index.wxml",
+   "prior": "90f64e7bec975f8f57228e8b0703be156278a985",
+   "blob": "eab463f50334e5344e65cc9ccd63159b17f37ab8"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/field-map/index.wxss",
+   "prior": "ee59951109e4a4ba76b3d12431399e119fa55c2c",
+   "blob": "98fd2bdd6bf9c4fcc1cf7b56b47219e30eca7fd1"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/field-overlay/index.ts",
+   "prior": "94255563abe64ff8793d9ab442bf5170f2c6c72c",
+   "blob": "6889099fec4b7479760008b548109778efcc6fab"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/field-overlay/index.wxml",
+   "prior": "534484a0e59e2a31a8a026af0af09f6e47e1d688",
+   "blob": "6f9a94001b27f2029f823d6613e9d1c567f90e62"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/field-overlay/index.wxss",
+   "prior": "fe469c906a722b835e500707db1540e241f1a3b4",
+   "blob": "322c26b69de040b4d31074712ad2f9095514c6f5"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/map-inspector/index.wxml",
+   "prior": "a427b111f06f312784a31522ea46f2911fe4d177",
+   "blob": "360fe094a7f368671513b347d178f0a2e14769b0"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/photo-card/index.ts",
+   "prior": "42b80f6329c78a90e1a30ac29e0cbed94a58f748",
+   "blob": "2df813898556f7cda9d4dc2871650be1db0d74f0"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/photo-card/index.wxml",
+   "prior": "2509dafe5412f8495741fc6e17060bab13e5335b",
+   "blob": "85126101f6cb3333d4f173bbe8b3e50abbe0e1d1"
+  },
+  {
+   "file": "miniprogram/miniprogram/components/photo-card/index.wxss",
+   "prior": "c8383182c3771130ef5edd546bd8a48e1111c327",
+   "blob": "625f36946807e93be2dac18c8598dcb53fd58233"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/avatar-crop/index.ts",
+   "prior": "52ce721c98437950838248296b595598da5a3c7b",
+   "blob": "1cddc6fd91efb7360f8b8d53cf69bbeafa0b7e61"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/avatar-crop/index.wxml",
+   "prior": "face355a152a6367b2c77f901c32a6701cdd039f",
+   "blob": "ca61c60354205d9daa030d3202f4c4568a58053c"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/backup/index.wxss",
+   "prior": "7c353a9477429d0c874e35f300d3211dd08688a2",
+   "blob": "4e4cfd0589c3f86d1c1322d729b73580834f0b82"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/chat-dictation/index.ts",
+   "prior": "3c7bd3b0e26ab233ac446c6fd06028ab47e14e13",
+   "blob": "c539c191be11d12d7557e380af55c4ca3043c651"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/chat-dictation/index.wxml",
+   "prior": "42efc84d0b4d3207dfc5ce8548a0205f2f0cdc7e",
+   "blob": "3c8a9e7830eccd4613b7a64bd99c80bbee7d3210"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/chat-dictation/index.wxss",
+   "prior": "d765205c5358620931204fc38b737eb8d2fe9947",
+   "blob": "bde37cffec9e20c1fe507e9134f09b3cc3d5a6a1"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/compare/index.wxss",
+   "prior": "e9af6c2cd509d3c01788051255797ea64cbca152",
+   "blob": "96230cad79caf35c6b5fada739184fe402d6be63"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/components/bird-finder/index.ts",
+   "prior": "43d7019043894c9bcc8dd7a70224a59e1bee673d",
+   "blob": "b6190160d4996bc9e46bf0b67de7ac56b97fb982"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/components/bird-finder/index.wxml",
+   "prior": "cc8ea4e924b470d63424ac8a5868b49bc71d0833",
+   "blob": "e47b73833055eea14872ad21ff0788cf6cb78c2d"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/components/bird-finder/index.wxss",
+   "prior": "be82914772cf5ed2523c4859d4632f60b9200562",
+   "blob": "c6d2d2dbda3350f01b95bc50b355e96e88943f19"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/components/finder-insight/index.wxml",
+   "prior": "8750cd527cd0d5ee4ded8588284c3219d7cf3a19",
+   "blob": "f48c67cc21638f233f11055b45066d81859b818f"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/help/index.wxml",
+   "prior": "5b9a294124cdf3669ddeab7b123eb6ba5d640273",
+   "blob": "76167c1787d0c33a6e184b695a450c67b7f3c0fb"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/hub/index.ts",
+   "prior": "a10476e1e5722d254801a5b79ecac562a52d3fb3",
+   "blob": "ceadb9b7d50922ac6fa4b37dbb1482753d0482a6"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/hub/index.wxml",
+   "prior": "968287f87ab1a1ac0ebe2f05dcf24405edfb52da",
+   "blob": "a344aec0a824ca5ca74ccda909ac2e680f2786cd"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/hub/index.wxss",
+   "prior": "5f1bf6bd546522ff027dd31c45b4f8e0ba3bbffd",
+   "blob": "60fc4442a6e602dd21f9173ba08f50c0b6eaa14a"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/media-studio/index.wxml",
+   "prior": "9a9766994090d62a309b2c09b2ddb8a780c8aece",
+   "blob": "3fccfe6067ceefe4fcaf7a615706cb4bdf91894e"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/notes/index.wxss",
+   "prior": "9aee75dc9cf404f7cf7b617784c506394a90c4df",
+   "blob": "66ff460a2b558a636ed8a99e601c154b53f5b070"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/social/index.wxml",
+   "prior": "14281f21b7b00d5464d3bc99fc506940ce74ebe6",
+   "blob": "de04bdb587e046e9d98bba1574299395a1f54842"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/social/index.wxss",
+   "prior": "a90beb84eb84104ff5d1ed96c360a85f588d0348",
+   "blob": "7280054607698dae0fac6b9c9dbb249cecc97dbf"
+  },
+  {
+   "file": "miniprogram/miniprogram/field/studio/index.wxss",
+   "prior": "35589911936ca59052867a25c2e87414206e00dc",
+   "blob": "8094706fd3dd8744b92da1a51c2d81ad138b2d66"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/assistant/index.wxml",
+   "prior": "59ea2580608f76e89e9d24230a6fec03a9b07a99",
+   "blob": "8df71ca6d18ad1d62253f596ee739519ecc938dd"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/editor/base.wxss",
+   "prior": "12ae7c9ce6e2dfcf837e7f9a094c3d0f689ad13d",
+   "blob": "f58369ac0d8a72e11bb07c6b1c45becd5544a5f2"
+  },
+  {
+   "file": "miniprogram/miniprogram/maintenance/forum/index.wxss",
+   "prior": "9a5eb2c43e456403e293144476015d13b6541858",
+   "blob": "8de4c5ae0c91e2739c6be9918ee91508629e0be1"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/community/index.json",
+   "prior": "c14ced1068e228d6ddf2c9b71f3e7fd29eb1be8e",
+   "blob": "534d4e03456f7de3467bf7c3e0eb14708d90a243"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/community/index.ts",
+   "prior": "952e6817dee3a4842a96b37a58c4098e48e53e36",
+   "blob": "c2e3d46f1c196d4ef77655e8afeed15d990951c1"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/community/index.wxml",
+   "prior": "03533a1d44e26ecdb5e3e32e949f925a79b99f0e",
+   "blob": "dd44286c532bd8e14d76199717c2ec760613872e"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/community/index.wxss",
+   "prior": "53b13d0ef4bc174f81002cd582cbf1c90ef1cc44",
+   "blob": "3e1b1343c57abf0718c0811a4d7184c4a7812b31"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/identify/index.ts",
+   "prior": "4c6f9ea7da3b3a8cb93e8d522e02461c35428407",
+   "blob": "e49e356fc94cf0d5279d95e72b1b6c9b9c760525"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/identify/index.wxml",
+   "prior": "caabe918ad36a12fc3c942e10becca788889968e",
+   "blob": "51b1d36f665a494a38a1e95bee7f82982f593f4a"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/identify/index.wxss",
+   "prior": "c9287178acf9b0d856f69e735baaef89c31efe31",
+   "blob": "116888ace7f1edbba9b70d1ad8dc65c20ee1873e"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/identify/lens.wxs",
+   "prior": null,
+   "blob": "3443678f4fd9a112359cc4155b74cd4fe4580b87"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/journal/index.wxml",
+   "prior": "2c94d56a84c92711a292cdab64dca53a596d8aa7",
+   "blob": "17016b572d6fcb8bfa9609dcecdc771b2c4f9d7b"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/journal/index.wxss",
+   "prior": "d8184c47dddd3e3bedbe3c6d85f51bdaf9f6332c",
+   "blob": "84a21e08fe15e86e23bcd6ea4aace5859d8698d7"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/journal/shelf.ts",
+   "prior": "eba50bc6ed5ed74ff0dc6c738cb5db561012c39f",
+   "blob": "5a18897409e60fe79c82602db652ec84644bf82f"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/profile/index.wxml",
+   "prior": "5de6c2160370a2ae7377bd6cbf1f1361f3e29e60",
+   "blob": "0058e0463b05ac8343b558cd078f107e97d3d35e"
+  },
+  {
+   "file": "miniprogram/miniprogram/pages/profile/index.wxss",
+   "prior": "7c219dfece10d3ff9d43fb8a9825ceeeab9c7e1a",
+   "blob": "6c705c643d297716a332135c01ecd34ce632359e"
+  },
+  {
+   "file": "miniprogram/miniprogram/portable/transfer/index.wxml",
+   "prior": "2d4edddd4cf843744ea16b4c00d25cba0566da66",
+   "blob": "61d7c4d10775d7e97876cb4d592b0de3cafcd322"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/build.ts",
+   "prior": "3f9eb4e54bf912a93bba294418353649b1487418",
+   "blob": "46a4654e37676cb5716c6e3e2ee9cc8b516d9193"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/community.ts",
+   "prior": "d27dc7d62c8a7e78a24f51e73aa0543d7a972015",
+   "blob": "b330cc32768611e2323fad6869af0e7601f8c8e7"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/observation-photo.ts",
+   "prior": "439c2b35ac00984d648f9cc61e954e94044afa1c",
+   "blob": "58ebd6198f2bb6e2419f203a44884febad0ff2f4"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/paper-gesture.ts",
+   "prior": "73bb6d3d26cac6a2a12cde266ad3d0124811c1ad",
+   "blob": "19277d2f5b073cacdf63954a74e5979df9f98962"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/place-label.ts",
+   "prior": "b9836bd9dea13ef82ae726d20b1045bb23c0235c",
+   "blob": "a59cdde030241b0e0d534490791a6093ee881dee"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/post-media.ts",
+   "prior": "b368a1a19d728d2becc5a84fa58124dbf68e31e6",
+   "blob": "461b6cf569d613d1174bd0728787652bbd9f2754"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/theme.ts",
+   "prior": "f0c686aa8030c6c957182d0e4d69d566e666b539",
+   "blob": "47e51c65acd1d72592008678ab6e610fb7fd4261"
+  },
+  {
+   "file": "miniprogram/miniprogram/styles/close-control.wxss",
+   "prior": "af287ee8a85832d00a06b5c9f28891666171906f",
+   "blob": "65bb2227732d8751d5dfd19a61f8cbbc72bfadce"
+  },
+  {
+   "file": "miniprogram/miniprogram/travel/trip/index.wxml",
+   "prior": "9c189e168ffb089257972be52f000d6d8a0b3534",
+   "blob": "295883e9faed3c9c5b9d7dedce6668c4f32ffb50"
+  },
+  {
+   "file": "miniprogram/miniprogram/travel/trip/index.wxss",
+   "prior": "2d58b1197b93e108c3f4ad6dfb78537785aefb5a",
+   "blob": "cc668deac00f1e0c8c1cfe195ba73034d9238208"
+  },
+  {
+   "file": "miniprogram/package-lock.json",
+   "prior": "10978c6f10933f0bd38f20091b745ae0e6c8ef9a",
+   "blob": "2eed44bb51b80101f34ab68efeb0128abf3bdb3c"
+  },
+  {
+   "file": "miniprogram/package.json",
+   "prior": "8fb28dfcae670d7eff0ae70326f955ea275255d4",
+   "blob": "f857ffc800089900c1f58d23ba96d9a6900ea061"
+  },
+  {
+   "file": "miniprogram/scripts/camera-load-04116.cjs",
+   "prior": null,
+   "blob": "2362d6dcde99ec3cb428283e7c1d5b818b5b4809"
+  },
+  {
+   "file": "miniprogram/scripts/review-phone-layouts.mjs",
+   "prior": "32e38b68bd937edc62d835fb2a18add57daa9322",
+   "blob": "a618fe61f3a8f868bc6ba59eebc797e8da4f5569"
+  },
+  {
+   "file": "miniprogram/styles/authoring/components/field-map/index.wxss",
+   "prior": "ebdd9d92e94ab78b39fa951ba852788cc9e1128b",
+   "blob": "8120abaca836c044e8e6744c3c47993258e155ba"
+  },
+  {
+   "file": "miniprogram/styles/authoring/components/field-overlay/index.wxss",
+   "prior": "2cfdd94f1fe32a992227fdd06da9e632f6e1122c",
+   "blob": "043d5493536a7bd0ba4b3cdb11b30e7e9912d350"
+  },
+  {
+   "file": "miniprogram/styles/authoring/components/photo-card/index.wxss",
+   "prior": "7e7fd28bd619282aec3fefd45a83da9ac4cb5ee2",
+   "blob": "ed4f8adcd61d0488ada7574a0570d3b9584bf014"
+  },
+  {
+   "file": "miniprogram/styles/authoring/field/backup/index.wxss",
+   "prior": "8f73cb42ed1a4f0ec36b06b25b86ed3a6200f4fe",
+   "blob": "d1aeecf26b71e0cc0ed56aae34a8f09d8ec2622e"
+  },
+  {
+   "file": "miniprogram/styles/authoring/field/compare/index.wxss",
+   "prior": "127c7209d484b30ef08d9351e755b35d78df2263",
+   "blob": "9689d29a4463c51c4943f254c48ff4e3a7ebd665"
+  },
+  {
+   "file": "miniprogram/styles/authoring/field/components/bird-finder/index.wxss",
+   "prior": "4a80223a6004c4c1a0aa278575a2fe4db68cd179",
+   "blob": "fa4584dcf45cea7a03e470fef9406a936733177d"
+  },
+  {
+   "file": "miniprogram/styles/authoring/field/hub/index.wxss",
+   "prior": "c9407df80f5128c99f8e75f8dd5078bb0ca5ec6e",
+   "blob": "4df0f0dc14ef91ec1efaf42816f950d9ff4285b9"
+  },
+  {
+   "file": "miniprogram/styles/authoring/field/notes/index.wxss",
+   "prior": "b9287ff341b1b2965bb57020b31f189d8c635c18",
+   "blob": "f7d697408f628893517af7e951936d173aa7de37"
+  },
+  {
+   "file": "miniprogram/styles/authoring/field/social/index.wxss",
+   "prior": "8ddb19d0c6e88dce1e07eb53e4f480f397b09683",
+   "blob": "e5aad770785afcab382adf770a900f6930c228f2"
+  },
+  {
+   "file": "miniprogram/styles/authoring/field/studio/index.wxss",
+   "prior": "9a44b6001b9168e78a0fd9f96abcf18c76a7ed71",
+   "blob": "1bcba41a377e60214ba4cf5466def8458002dc1f"
+  },
+  {
+   "file": "miniprogram/styles/authoring/journal/editor/base.wxss",
+   "prior": "11fe63d2ab800c90b70109701522a7f4e611e2f2",
+   "blob": "6b14d98edc46d9eb96edaa3f30d7b5644b6bb298"
+  },
+  {
+   "file": "miniprogram/styles/authoring/maintenance/forum/index.wxss",
+   "prior": "0c5bb316bd8732ca4c6c14816e78918aab137dc1",
+   "blob": "3c166c33c8ea4ebc56a442c3c6df34c82ff271a8"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/community/index.wxss",
+   "prior": "6e8902400cc247b7416943780497922d36cad2da",
+   "blob": "489e51542e9fe7c0e13756fcad0ec1803a51fd4c"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/identify/index.wxss",
+   "prior": "96d6d5d4eced2f22ce97521f8a3f58d455d4edd8",
+   "blob": "487981a9fa9f74c6d3a7041deaa8073928e6860a"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/journal/index.wxss",
+   "prior": "cacaa5f3a0691c9a2eb2dd69e4849a294c90929c",
+   "blob": "eda398f95ae7ca73241691f4dffeda64f789aee0"
+  },
+  {
+   "file": "miniprogram/styles/authoring/pages/profile/index.wxss",
+   "prior": "d51ac3768f555f988c6b88ecf92164aa3508c76c",
+   "blob": "4d4f889ed780347543cb7671ba23d8442b88fd25"
+  },
+  {
+   "file": "miniprogram/styles/authoring/styles/close-control.wxss",
+   "prior": "bbe456a837bd83c65718de7eefcbfac0e8114a8a",
+   "blob": "6b744bb89f073e148c5e43f481ee4b3c76dd82df"
+  },
+  {
+   "file": "miniprogram/tests/delivery-04113.test.cjs",
+   "prior": "6a410dfc78964bbc321a59502ca846ad76fbd9f4",
+   "blob": "4dbe40646ecf27235d18e3c477e16f12f5829285"
+  },
+  {
+   "file": "miniprogram/tests/interaction-recovery-04116.test.cjs",
+   "prior": null,
+   "blob": "a2b1f0b0cfe2608f1a955ca1501b98eb66093b13"
+  },
+  {
+   "file": "miniprogram/tests/native-parity.test.cjs",
+   "prior": "7da8323e9c9045f76afe5e179697b97367672efa",
+   "blob": "c8c57b21ff92ad5c90e82207ba150061f3f91e7e"
+  },
+  {
+   "file": "miniprogram/tests/personal-workspace-0432.test.cjs",
+   "prior": "877bced78ec61836f63fc16cb5ef6681f90b364f",
+   "blob": "3fcb366e117be823e8da1a1ebc9f50db0a67671d"
+  },
+  {
+   "file": "miniprogram/tests/targeted-restoration-0440.test.cjs",
+   "prior": "51300d36cb13a540a3fc9ef111e177293d5095be",
+   "blob": "31b9a68c17e06eeef775022d6b4da2ceeb5ac19b"
+  }
+ ]
+}

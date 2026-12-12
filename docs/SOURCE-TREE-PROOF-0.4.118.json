@@ -1,0 +1,61 @@
+{
+ "version": "0.4.118",
+ "branch": "fix/client-delivery-0.4.118-20261213",
+ "commit": "8c6bafb92a60272dda4603c88194052cccf28ff5",
+ "parent": "dea52f653281bb43b9d55d74f310f86fe0c84213",
+ "tree": "16139acf6feacb3df41ad317246b09bc2bcdfeb2",
+ "checkedPathCount": 10,
+ "unexpectedPaths": 0,
+ "updates": [
+  {
+   "file": "miniprogram/docs/DELIVERY-0.4.118.md",
+   "prior": null,
+   "blob": "291ee724e911d42a83be8376c07437c986e443c5"
+  },
+  {
+   "file": "miniprogram/docs/NEXT-STEPS.md",
+   "prior": "2fd934b1932395e2ed27b658041ec52710f529ce",
+   "blob": "402ad6821cfd019094e82b61ff1480854debff3a"
+  },
+  {
+   "file": "miniprogram/docs/REMAINING-WORK.md",
+   "prior": "0d9c99047219cee9c0de5dd5b7fb5dbf84d54a71",
+   "blob": "6167e5b201f1afb1b9811e2b3bcc3ef1491299cf"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/received/index.ts",
+   "prior": "2141acdeb0d6fa893cee9d4f99ae16429fa5bb36",
+   "blob": "d110476662be2c616763532300830b3ae89f1363"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/received/index.wxml",
+   "prior": "28bcfd05f5a46799ab38f8bf3da5530e53e81eef",
+   "blob": "8236e6a63b17d5d2e66902cb7092fc40cf08006b"
+  },
+  {
+   "file": "miniprogram/miniprogram/journal/received/index.wxss",
+   "prior": "e2e27571e2f97b68c4f8a5f4ca1ff4d466219ae5",
+   "blob": "4da3ef97931e668b95ef25635ecfd0e67833d868"
+  },
+  {
+   "file": "miniprogram/miniprogram/services/build.ts",
+   "prior": "86de899989d97fb84c64a38a7c3e8264aa08d09a",
+   "blob": "b473a53d6ee34368b232e3241b134108140d99ac"
+  },
+  {
+   "file": "miniprogram/package-lock.json",
+   "prior": "88d7850220bfffa612b5b97e126db43022af7b06",
+   "blob": "79288a09c8f24fc520dd2b8e3af0d45c288ba39b"
+  },
+  {
+   "file": "miniprogram/package.json",
+   "prior": "f67b3db860bc54407392f3ca99375dda5c0352a5",
+   "blob": "3709dce418b4b29efaa3be4e4ba161e1ded690c1"
+  },
+  {
+   "file": "miniprogram/tests/received-contents-04118.test.cjs",
+   "prior": null,
+   "blob": "714e08623af64fe806d93e18f2126bc0ab6c2904"
+  }
+ ]
+}

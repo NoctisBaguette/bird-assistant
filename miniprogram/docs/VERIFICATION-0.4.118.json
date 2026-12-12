@@ -1,0 +1,478 @@
+{
+ "version": "0.4.118",
+ "scope": "浏览器投影。长目录在靠近末尾处滑动，再反向滑动。真机待测。",
+ "themes": {
+  "light": {
+   "frames": 18,
+   "states": 6,
+   "viewsWithFlags": {
+    "overflow": 0,
+    "failed": 0,
+    "small": 0,
+    "cross": 0,
+    "spill": 0,
+    "text": 0,
+    "hits": 18,
+    "faint": 0
+   },
+   "touches": 3,
+   "record": [
+    {
+     "view": "receivedContents-narrow-320x568.html",
+     "theme": "light",
+     "size": 127,
+     "current": true,
+     "pinned": true,
+     "moves": 37,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsBookmarks-narrow-320x568.html",
+     "theme": "light",
+     "size": 127,
+     "current": true,
+     "pinned": true,
+     "moves": 37,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsEmpty-narrow-320x568.html",
+     "theme": "light",
+     "size": 127,
+     "current": true,
+     "pinned": true,
+     "moves": 0,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsKeyboard-narrow-320x568.html",
+     "theme": "light",
+     "size": 76,
+     "current": true,
+     "pinned": true,
+     "moves": 14,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsLong-narrow-320x568.html",
+     "theme": "light",
+     "size": 127,
+     "current": true,
+     "pinned": true,
+     "moves": 583,
+     "filter": true,
+     "group": true,
+     "start": [
+      551,
+      32
+     ],
+     "end": [
+      583,
+      0
+     ],
+     "back": [
+      438,
+      145
+     ],
+     "swipe": true
+    },
+    {
+     "view": "receivedContentsSearch-narrow-320x568.html",
+     "theme": "light",
+     "size": 127,
+     "current": true,
+     "pinned": true,
+     "moves": 0,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContents-pura-365x814.html",
+     "theme": "light",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 46,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsBookmarks-pura-365x814.html",
+     "theme": "light",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 46,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsEmpty-pura-365x814.html",
+     "theme": "light",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 0,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsKeyboard-pura-365x814.html",
+     "theme": "light",
+     "size": 145,
+     "current": true,
+     "pinned": true,
+     "moves": 19,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsLong-pura-365x814.html",
+     "theme": "light",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 538,
+     "filter": true,
+     "group": true,
+     "start": [
+      506,
+      32
+     ],
+     "end": [
+      538,
+      0
+     ],
+     "back": [
+      409,
+      129
+     ],
+     "swipe": true
+    },
+    {
+     "view": "receivedContentsSearch-pura-365x814.html",
+     "theme": "light",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 0,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContents-land-844x390.html",
+     "theme": "light",
+     "size": 68,
+     "current": true,
+     "pinned": true,
+     "moves": 22,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsBookmarks-land-844x390.html",
+     "theme": "light",
+     "size": 68,
+     "current": true,
+     "pinned": true,
+     "moves": 22,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsEmpty-land-844x390.html",
+     "theme": "light",
+     "size": 68,
+     "current": true,
+     "pinned": true,
+     "moves": 11,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsKeyboard-land-844x390.html",
+     "theme": "light",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 28,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsLong-land-844x390.html",
+     "theme": "light",
+     "size": 68,
+     "current": true,
+     "pinned": true,
+     "moves": 346,
+     "filter": true,
+     "group": true,
+     "start": [
+      314,
+      32
+     ],
+     "end": [
+      346,
+      0
+     ],
+     "back": [
+      295,
+      51
+     ],
+     "swipe": true
+    },
+    {
+     "view": "receivedContentsSearch-land-844x390.html",
+     "theme": "light",
+     "size": 68,
+     "current": true,
+     "pinned": true,
+     "moves": 0,
+     "filter": true,
+     "group": true
+    }
+   ]
+  },
+  "dark": {
+   "frames": 18,
+   "states": 6,
+   "viewsWithFlags": {
+    "overflow": 0,
+    "failed": 0,
+    "small": 0,
+    "cross": 0,
+    "spill": 0,
+    "text": 0,
+    "hits": 18,
+    "faint": 0
+   },
+   "touches": 3,
+   "record": [
+    {
+     "view": "receivedContents-narrow-320x568.html",
+     "theme": "dark",
+     "size": 127,
+     "current": true,
+     "pinned": true,
+     "moves": 37,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsBookmarks-narrow-320x568.html",
+     "theme": "dark",
+     "size": 127,
+     "current": true,
+     "pinned": true,
+     "moves": 37,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsEmpty-narrow-320x568.html",
+     "theme": "dark",
+     "size": 127,
+     "current": true,
+     "pinned": true,
+     "moves": 0,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsKeyboard-narrow-320x568.html",
+     "theme": "dark",
+     "size": 76,
+     "current": true,
+     "pinned": true,
+     "moves": 14,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsLong-narrow-320x568.html",
+     "theme": "dark",
+     "size": 127,
+     "current": true,
+     "pinned": true,
+     "moves": 583,
+     "filter": true,
+     "group": true,
+     "start": [
+      551,
+      32
+     ],
+     "end": [
+      583,
+      0
+     ],
+     "back": [
+      436,
+      147
+     ],
+     "swipe": true
+    },
+    {
+     "view": "receivedContentsSearch-narrow-320x568.html",
+     "theme": "dark",
+     "size": 127,
+     "current": true,
+     "pinned": true,
+     "moves": 0,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContents-pura-365x814.html",
+     "theme": "dark",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 46,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsBookmarks-pura-365x814.html",
+     "theme": "dark",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 46,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsEmpty-pura-365x814.html",
+     "theme": "dark",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 0,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsKeyboard-pura-365x814.html",
+     "theme": "dark",
+     "size": 145,
+     "current": true,
+     "pinned": true,
+     "moves": 19,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsLong-pura-365x814.html",
+     "theme": "dark",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 538,
+     "filter": true,
+     "group": true,
+     "start": [
+      506,
+      32
+     ],
+     "end": [
+      538,
+      0
+     ],
+     "back": [
+      404,
+      134
+     ],
+     "swipe": true
+    },
+    {
+     "view": "receivedContentsSearch-pura-365x814.html",
+     "theme": "dark",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 0,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContents-land-844x390.html",
+     "theme": "dark",
+     "size": 68,
+     "current": true,
+     "pinned": true,
+     "moves": 22,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsBookmarks-land-844x390.html",
+     "theme": "dark",
+     "size": 68,
+     "current": true,
+     "pinned": true,
+     "moves": 22,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsEmpty-land-844x390.html",
+     "theme": "dark",
+     "size": 68,
+     "current": true,
+     "pinned": true,
+     "moves": 11,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsKeyboard-land-844x390.html",
+     "theme": "dark",
+     "size": 118,
+     "current": true,
+     "pinned": true,
+     "moves": 28,
+     "filter": true,
+     "group": true
+    },
+    {
+     "view": "receivedContentsLong-land-844x390.html",
+     "theme": "dark",
+     "size": 68,
+     "current": true,
+     "pinned": true,
+     "moves": 346,
+     "filter": true,
+     "group": true,
+     "start": [
+      314,
+      32
+     ],
+     "end": [
+      346,
+      0
+     ],
+     "back": [
+      292,
+      54
+     ],
+     "swipe": true
+    },
+    {
+     "view": "receivedContentsSearch-land-844x390.html",
+     "theme": "dark",
+     "size": 68,
+     "current": true,
+     "pinned": true,
+     "moves": 0,
+     "filter": true,
+     "group": true
+    }
+   ]
+  }
+ }
+}
