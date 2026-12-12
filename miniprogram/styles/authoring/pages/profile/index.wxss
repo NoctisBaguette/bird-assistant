@@ -19,3 +19,6 @@
 .observation-calendar .calendar-streak-actions>button[disabled]{opacity:1;background:#e1e7de;color:#495b51}
 .observation-calendar .month-panel,.observation-calendar .daily-checkin{background:transparent}
 .observation-calendar .daily-checkin button[disabled]{opacity:1;color:var(--ui-muted,#536853);background:var(--ui-soft,#edf3eb)}
+
+/* Dark ink stays legible against the photograph without changing the glass. */
+.ui-light .observation-calendar .month-panel,.ui-light .observation-calendar .daily-checkin{--ui-ink:#123529;--ui-muted:#193b30}
