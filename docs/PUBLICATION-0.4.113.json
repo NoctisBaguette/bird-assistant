@@ -1,0 +1,90 @@
+{
+  "version": "0.4.113",
+  "repository": "NoctisBaguette/bird-assistant",
+  "commit": "9b9dbd80f73936e726b432b7baa3795cd01756d5",
+  "tree": "9b929f88c6a4f01192b9883b1a6f4d7b055084b5",
+  "releaseBranch": "fix/client-delivery-0.4.113-20261212",
+  "releaseReadback": "9b9dbd80f73936e726b432b7baa3795cd01756d5",
+  "dateAsiaShanghai": "2026-12-12",
+  "workflows": [
+    {
+      "id": 48963427430,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48963427430",
+      "name": "native-client-ci",
+      "sha": "9b9dbd80f73936e726b432b7baa3795cd01756d5",
+      "jobs": [
+        {
+          "id": 150597700130,
+          "name": "windows-verify",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 150597700303,
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 48963427417,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48963427417",
+      "name": "vision-backend-ci",
+      "sha": "9b9dbd80f73936e726b432b7baa3795cd01756d5",
+      "jobs": [
+        {
+          "id": 150597700232,
+          "name": "Real dependency compatibility (CPU only)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 150597700502,
+          "name": "test",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "frontendPerOS": {
+    "passed": 2158,
+    "failed": 0,
+    "skipped": 0,
+    "wxml": 75,
+    "wxss": 88
+  },
+  "rawWindowsMainBytes": 2069258,
+  "team": {
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/69",
+    "draft": true,
+    "head": "9b9dbd80f73936e726b432b7baa3795cd01756d5",
+    "testMerge": {
+      "parents": [
+        "7d17503a76219286cfc09be201c60c810eaad961",
+        "9b9dbd80f73936e726b432b7baa3795cd01756d5"
+      ],
+      "sha": "896ed8bf50a07a485e169065151e2d78ccebabeb",
+      "tree": "9b929f88c6a4f01192b9883b1a6f4d7b055084b5"
+    },
+    "backend": {
+      "url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48963427417",
+      "passed": 990,
+      "skipped": 67,
+      "coveragePercent": 87.11,
+      "realCpuPassed": 110,
+      "httpChecks": "success"
+    }
+  },
+  "nativeCompileConfirmed": false,
+  "codeQualityRescanConfirmed": false,
+  "phonePreviewConfirmed": false,
+  "uploaded": false,
+  "deployed": false,
+  "merged": false
+}

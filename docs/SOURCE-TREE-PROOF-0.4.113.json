@@ -1,0 +1,873 @@
+{
+  "version": "0.4.113",
+  "repository": "NoctisBaguette/bird-assistant",
+  "commit": "9b9dbd80f73936e726b432b7baa3795cd01756d5",
+  "tree": "9b929f88c6a4f01192b9883b1a6f4d7b055084b5",
+  "parent": "abc865f5d749d100625ba6a0a095500634763147",
+  "prior": "7fabe61dcdac8a70265b28fa532a615494f55683",
+  "codeOnlyTree": "5c67a832ece646c46e16b4262e8943fbafe53d7e",
+  "readbackLeafCount": 3950,
+  "unexpectedPaths": [],
+  "changesSincePrior": [
+    {
+      "path": "miniprogram/docs/DELIVERY-0.4.113.md",
+      "sha": "011a0f5029eac634018fd3c67ac6a7d5054aa41f"
+    },
+    {
+      "path": "miniprogram/docs/REMAINING-WORK.md",
+      "sha": "e5abca7b5900db8e94870611fbca1141f3d1ebd3"
+    },
+    {
+      "path": "miniprogram/docs/VERIFICATION-0.4.113.json",
+      "sha": "a488156befbd06ba749c6ed8ae63a76babc40c60"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/assets/sharing-cloud.png",
+      "sha": "c9bce5a62f6862f2d760e765b94ca4ef26d4d189"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/0.png",
+      "sha": "ced95e902ac3544a882ecfcb0d37c3809a732555"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/1.png",
+      "sha": "5fa7c40cb26fe5bbf2d8c62334a57ab75a998344"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/2.png",
+      "sha": "5416d39b85cff01d3475fca22e5f32cd821eacf5"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/3.png",
+      "sha": "93f66a47970a5f1763fe53d4b00fa6f926eed0a8"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/4.png",
+      "sha": "cf8ad335bbdb7f2dbeb96e82eda05eea518bff67"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/5.png",
+      "sha": "c4d5bee5f423140196ee8bc5d0a3d8b995181cd2"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/6.png",
+      "sha": "90718520bbeac58d73ca4b58992cba2344748b44"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/7.png",
+      "sha": "1570a280d9ed88a4f4b12a1d7c7df743889c88dc"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/8.png",
+      "sha": "3adbdf04578bf8144af712f945d85245638850cd"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/9.png",
+      "sha": "83e27fa6224a955c97ba4fdc39244086964de23a"
+    },
+    {
+      "path": "miniprogram/docs/design/retired-04113/field/assets/badges/contributor-art.png",
+      "sha": "93f66a47970a5f1763fe53d4b00fa6f926eed0a8"
+    },
+    {
+      "path": "miniprogram/miniprogram/app.wxss",
+      "sha": "57d156c3b0a9ec8fa4680bb53c4cd4e4f98997f5"
+    },
+    {
+      "path": "miniprogram/miniprogram/assets/sharing-cloud.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/components/choice-sheet/index.ts",
+      "sha": "cd9d695fd5f86edaea8dc66bfbb1434d98ff581d"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/choice-sheet/index.wxss",
+      "sha": "a88991e5c3994658d88e1e4b5f534c7ea0c21c5c"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/date-calendar/index.ts",
+      "sha": "331e72fb12fdf434e84c2062e3f21731434f2258"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/date-calendar/index.wxml",
+      "sha": "73afd7c32a78e040848c5f70f95708fe7c124484"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/date-calendar/index.wxss",
+      "sha": "c207de77f5259c0149ce25362560667367b6ef37"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/elastic-rail/index.json",
+      "sha": "5c157512490a72e23900440fff5c92fbbe687982"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/elastic-rail/index.ts",
+      "sha": "37cdad0143d9fac64f76948505aa0fed037d1d39"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/elastic-rail/index.wxml",
+      "sha": "a6de7a61cfff2f43eb840a173e835c5dcd61c0dc"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/elastic-rail/index.wxss",
+      "sha": "45e0ad70b80fd5443ec9360bfee0fc08e8e30d4c"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/field-map/index.wxml",
+      "sha": "f6f2c175737479ba5aa1a24e2333a1a0e90795e0"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/field-map/index.wxss",
+      "sha": "46a9be727ed3a7a7bb671922b07a11bab2c9ebd3"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/field-overlay/index.ts",
+      "sha": "94255563abe64ff8793d9ab442bf5170f2c6c72c"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/field-overlay/index.wxml",
+      "sha": "534484a0e59e2a31a8a026af0af09f6e47e1d688"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/field-overlay/index.wxss",
+      "sha": "fe469c906a722b835e500707db1540e241f1a3b4"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/map-inspector/index.json",
+      "sha": "282e4f97313bd09b01a084d3c0fb88584ee4d567"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/map-inspector/index.wxml",
+      "sha": "a427b111f06f312784a31522ea46f2911fe4d177"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/map-inspector/index.wxss",
+      "sha": "63a8f420b53970329d8dfcb66b53016688d79efe"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/time-sheet/index.ts",
+      "sha": "25c9f083052cebefce14f027f68d7111314296f1"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/time-sheet/index.wxml",
+      "sha": "5f87233b5cbead34baa0b98287b5999d98ca7ce9"
+    },
+    {
+      "path": "miniprogram/miniprogram/components/walkthrough-overlay/index.wxml",
+      "sha": "2c395eca741748346d636ca4a6d13ae004333455"
+    },
+    {
+      "path": "miniprogram/miniprogram/encounter/repair/index.wxml",
+      "sha": "e00623b91774fcd11878010d08c161a90058d95f"
+    },
+    {
+      "path": "miniprogram/miniprogram/encounter/review/index.wxml",
+      "sha": "ee3ffb19c8637d9cb8099019dc6c5c19baf20e44"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/0.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/1.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/2.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/3.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/4.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/5.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/6.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/7.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/8.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/9.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/assets/badges/contributor-art.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/field/backup/index.ts",
+      "sha": "1a885a5386fe3c2cd63ffd8afdfa1dfbdcc073a2"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/backup/index.wxml",
+      "sha": "fc64ce3c1cf1342a161891c107517de4ea85baa1"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/backup/index.wxss",
+      "sha": "7c353a9477429d0c874e35f300d3211dd08688a2"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/capture-recovery/index.json",
+      "sha": "ad8807301fe63f0b535e319043d5295b704deb92"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/capture-recovery/index.wxml",
+      "sha": "f159f9831a0f454e31e69e8c96a4029028fd64f9"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/cloud-vault/index.wxml",
+      "sha": "802e5029be39fb98096e7140316fb4d508d6fd0e"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/compare/index.wxml",
+      "sha": "e1d76a4dceb1dd22f622170bfb1cac8cfee6c482"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/components/bird-finder/index.json",
+      "sha": "8119ce4292b79aa2e02d12d1884ae685f8f68671"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/components/bird-finder/index.wxml",
+      "sha": "cc8ea4e924b470d63424ac8a5868b49bc71d0833"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/components/bird-finder/index.wxss",
+      "sha": "be82914772cf5ed2523c4859d4632f60b9200562"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/daily-quiz/index.wxml",
+      "sha": "0f5c03d7e1483850b2d9728fcfeae3b7b643c5af"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/group-avatar/index.ts",
+      "sha": "c11ad6ddf800f995cc23d7a0954d3a621a1721f5"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/help/index.wxml",
+      "sha": "5b9a294124cdf3669ddeab7b123eb6ba5d640273"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/hub/index.ts",
+      "sha": "a10476e1e5722d254801a5b79ecac562a52d3fb3"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/hub/index.wxml",
+      "sha": "968287f87ab1a1ac0ebe2f05dcf24405edfb52da"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/hub/index.wxss",
+      "sha": "5f1bf6bd546522ff027dd31c45b4f8e0ba3bbffd"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/media-studio/index.wxml",
+      "sha": "9a9766994090d62a309b2c09b2ddb8a780c8aece"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/nearby/index.wxml",
+      "sha": "eacedd07f816e66e27c545ab258f1d03839b66e0"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/note-ai/index.wxml",
+      "sha": "958412c78bad078ea2a421715043948a10ad0a79"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/notes/index.ts",
+      "sha": "690d5c11acc1942efd1de7d039f70aab2b17a101"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/notes/index.wxml",
+      "sha": "76d08ea02520617b6b8e7a60dda7c6b8c61a58c3"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/picker/index.wxml",
+      "sha": "335c718088583ca452925ee043a49b3617be8aea"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/post-clip/index.json",
+      "sha": "d46833ab204f485cbb51287e5d44c68ce4cb6a3c"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/post-clip/index.wxml",
+      "sha": "59f30cf3e6d069eaeeaa4d79e6f66970a1203bb7"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/services/badge-art.ts",
+      "sha": "0921747df53570631df9de40f01e049731b80e8b"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/services/badge-detail.ts",
+      "sha": "ed65b735f9314b3194df2f3302a58d9f7c96660a"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/services/cloud-vault-config.ts",
+      "sha": "ec018eb2dea7d0cfab02c09c8edf1d497538a322"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/services/cloud-vault.ts",
+      "sha": "52ddd59bd9f34607a242e09ba57d0eddb15b72e8"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/services/map-ordering.ts",
+      "sha": "916fcbdc2503700f7d51f005e168bf53c3321b49"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/services/reply-drafts.ts",
+      "sha": "e8c2796d4f6d9c7ab4b0f2309aaa92d7476e7c54"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/services/reply-window.ts",
+      "sha": "acbedc350d8f8923002327db8521d3c350d1bc48"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/services/workspace-layout.ts",
+      "sha": "a6ce2b1f437f28086907558bf99e091d41d603f5"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.json",
+      "sha": "6dde2355d528bc6d26dfe2eb00810efd8355af21"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.ts",
+      "sha": "19500cc9160a99950f75218cae90709469c6e1b7"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.wxml",
+      "sha": "fd1d95c8f12e9b6d24bb31a1b7e233c862b16677"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.wxss",
+      "sha": "12784794759e9629935c6a9433161639802395e2"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/studio/index.wxml",
+      "sha": "c3d4ae9b68864a1ea0a0b7433a5e3b13cdb94496"
+    },
+    {
+      "path": "miniprogram/miniprogram/field/trip/index.wxml",
+      "sha": "0c934db79bfd982953a48fe4eb5dfab7ef5d4703"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assets/layout-above.png",
+      "sha": "58b8a88640ef0917367e59725f43f3a12bbea36b"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assets/layout-auto.png",
+      "sha": "7e128a1ad74e4e1e016a039e0bf8aa80ab03e709"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assets/layout-below.png",
+      "sha": "f189b59f5de190ba4f4d28adf52cfa755dc16ce8"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assets/layout-end.png",
+      "sha": "2f3ea8052d3f0b5984b13814f09fe204fcdccbc8"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assets/layout-left.png",
+      "sha": "ada563a4b985772874b547d27cdddc4f0548be10"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assets/layout-middle.png",
+      "sha": "43af9dfc7803841a5ffece1bd526edfbf782a6ae"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assets/layout-right.png",
+      "sha": "e4d87f6fe335cb4ea6259a5932c7302368719daa"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assets/layout-start.png",
+      "sha": "58f3d47f9f6a0156078d4107479fe484a624b292"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assets/layout-tools-04104.png",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assistant/index.json",
+      "sha": "c8126ec1a7ad3ce7977034227719fc1705cb89e3"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assistant/index.wxml",
+      "sha": "59ea2580608f76e89e9d24230a6fec03a9b07a99"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/assistant/index.wxss",
+      "sha": "cadb24b75fe9741462940ccb4f2d245c09514619"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/collection/index.json",
+      "sha": "ac967c827a936aa4e951ceef9b96e57d76ee1c7a"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/collection/index.wxml",
+      "sha": "a7b9c5e7bac5d2374264a63233fe5216e96fb66d"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/color-picker/index.wxss",
+      "sha": "8bed6b31c510ad07a8548e90e4f6da1cf4adac81"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/discussion/index.wxml",
+      "sha": "138335938e9d56ab043963ac5461e544cc4cc82b"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/editor/base.wxss",
+      "sha": "018c215c3cac26ee5b39583f07606f47d6328a7f"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/editor/index.json",
+      "sha": "68d7020ffd86b336664b0fad0327c5953b898ada"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/editor/index.ts",
+      "sha": "9d39c06de506a57613c7927e916410d73783b0d1"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/editor/index.wxml",
+      "sha": "dbe03b02b824195fdd6d6e2baf41286ac13b01e2"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/library-backup/index.wxml",
+      "sha": "f29d6df4472aa735eedd2f83036f4b4e76a75813"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/media-player/index.ts",
+      "sha": "d16b5673ec5cafd75d2c12f85c4d2c5a55239f3d"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/media-player/index.wxml",
+      "sha": "14a6eb57ad7bb6bd03b29e2810aa8940c4ff57b1"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/mixer/index.ts",
+      "sha": "7eb749e4b89bf2ae9403f40fa88020f23d7dc0ad"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/mixer/index.wxml",
+      "sha": "2d847d20c8f3103226c35632d417073fb52ff406"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/movie-panel/index.ts",
+      "sha": "5d0869bd2ab955baf6d0c3b66cebdef7bb57c7b1"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/movie-panel/index.wxml",
+      "sha": "aa7ca3d8540e9d84ef2dba96c78bbe618d6287fb"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/network/index.json",
+      "sha": "ac967c827a936aa4e951ceef9b96e57d76ee1c7a"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/network/index.wxml",
+      "sha": "0c4e1aa429ad06026c188f48807433aa1252cb3a"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/pdf.ts",
+      "sha": "b5647a36a2b898786cb2f000a58bdb3716254955"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/reader/index.ts",
+      "sha": "08126ea35323dba9f619fefd677a1942626a3d97"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/reader/index.wxml",
+      "sha": "40cf94f443ffd86b06d0096460540ddf96e07d35"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/received/index.json",
+      "sha": "336e01d3d00307766dd38585a745777114de78b8"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/received/index.ts",
+      "sha": "2141acdeb0d6fa893cee9d4f99ae16429fa5bb36"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/received/index.wxml",
+      "sha": "28bcfd05f5a46799ab38f8bf3da5530e53e81eef"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/repair/index.wxml",
+      "sha": "951731eb67b016eea25f7bb2f48a8161779664cb"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/services/binary-file.ts",
+      "sha": "63b19e72e0f4c64849b849939706bd878c213f7e"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/services/canvas-jpeg.ts",
+      "sha": "7217ccda3c9dfd86b8693ee9d2bf433294d1c791"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/services/journal-reader-draft.ts",
+      "sha": "fdb16ff6f48d53a2fb453d08e838bb7ded6e6572"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/services/journal-trash.ts",
+      "sha": "af2028f36c81863a9c121e9790c1f83307622f9b"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/services/journal-writing.ts",
+      "sha": "36fc59797886ef346b3152d184e99fee11a8df0c"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/shared/index.wxml",
+      "sha": "d3ad47212702403a36fe865dd6899adbd1463100"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/storage/index.wxml",
+      "sha": "7f39cd777f0a768896caedd41ec09cfb9278cf67"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/sync/index.wxml",
+      "sha": "657d0468c10fb8f112bda803c7e4657dc754ed2e"
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/web/index.wxml",
+      "sha": "9d71e2dac481fe6632dc00bdb6fb5271276a1443"
+    },
+    {
+      "path": "miniprogram/miniprogram/maintenance/forum/index.wxml",
+      "sha": "54402699c10ce58892417942143968711ace62fa"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/community/index.wxml",
+      "sha": "8b00eb2bd7f5c51eaeba7dbbec5d946880250b33"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/community/index.wxss",
+      "sha": "cd9499fdbe21a5f90cd53c6bb05683ab049ca4eb"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/home/index.wxml",
+      "sha": "57d13d75f5caa9e2bd7f760225677bb90cebaa71"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/identify/index.ts",
+      "sha": "9caa0053977c9700bed16192ff7aea42cf17f2d9"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/identify/index.wxml",
+      "sha": "3e4e2b746b1a4dff953a14be1e56e12360386fa0"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/identify/index.wxss",
+      "sha": "7598a9f239bed4610a55f62f2ae9584f34ab3a1e"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/journal/index.json",
+      "sha": "5132b691a72f3336faf76daa32c81b7d3f8c8d31"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/journal/index.wxml",
+      "sha": "2ae33063ee5cd9a095edac33546a8383c5822c9f"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/journal/index.wxss",
+      "sha": "b46c70597f00062feef2e54d0807f3e058cabcfe"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/journal/shelf.ts",
+      "sha": "e83d6820e186d735e1de71d08f7114150eb96348"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/profile/index.json",
+      "sha": "0fcc57f83df0799144fab194ad6e2cb582b29c38"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/profile/index.ts",
+      "sha": "fa9992f15f6d2cd63bd81e3a9ed01c6026f464bf"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/profile/index.wxml",
+      "sha": "5de6c2160370a2ae7377bd6cbf1f1361f3e29e60"
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/profile/index.wxss",
+      "sha": "b0787497be491f22346aa00dcd1f21bb3ce2455d"
+    },
+    {
+      "path": "miniprogram/miniprogram/personal/appearance/index.wxml",
+      "sha": "c724707bd6d986e4745e2127a7d6a56425d31c84"
+    },
+    {
+      "path": "miniprogram/miniprogram/portable/transfer/index.json",
+      "sha": "949a3b6f1272bd151aa871d665690795ba64350e"
+    },
+    {
+      "path": "miniprogram/miniprogram/portable/transfer/index.wxml",
+      "sha": "2d4edddd4cf843744ea16b4c00d25cba0566da66"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/adaptive-sheets.ts",
+      "sha": "f0e18e3c71a458479fd035d1a46a1ecadba48cf7"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/binary-file.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/services/build.ts",
+      "sha": "7648e6fea2237d45c9a6615944d774d4ac5a912f"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/canvas-jpeg.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/services/cloud-vault-config.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/services/journal-reader-draft.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/services/journal-storage.ts",
+      "sha": "c8b339a907ff5cf42df76ee557b2c28ddbd42832"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/journal-writing.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/services/map-ordering.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/services/modal-layer.ts",
+      "sha": "c4fd363b63468901d68591d9bec89a27f3d0713b"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/paper-gesture.ts",
+      "sha": "0c279387efcccf13a413d80f342cc1ab01adf5db"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/region-label.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/services/reply-drafts.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/services/reply-window.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/services/sheet-interaction.ts",
+      "sha": "3d97d7fc4a3421ed6b7313eb53e63d9c8986c47a"
+    },
+    {
+      "path": "miniprogram/miniprogram/services/workspace-layout.ts",
+      "sha": null
+    },
+    {
+      "path": "miniprogram/miniprogram/styles/close-control.wxss",
+      "sha": "af287ee8a85832d00a06b5c9f28891666171906f"
+    },
+    {
+      "path": "miniprogram/miniprogram/travel/services/region-label.ts",
+      "sha": "93425597c97e17298f34c4cd3fc33dce33a90644"
+    },
+    {
+      "path": "miniprogram/miniprogram/travel/trip/index.ts",
+      "sha": "8007148d13ecca9415d27908c76fc33a55d7f1f7"
+    },
+    {
+      "path": "miniprogram/miniprogram/travel/trip/index.wxml",
+      "sha": "9c189e168ffb089257972be52f000d6d8a0b3534"
+    },
+    {
+      "path": "miniprogram/package-lock.json",
+      "sha": "1749b97b13a13aedc5316f90642af80431df1cf8"
+    },
+    {
+      "path": "miniprogram/package.json",
+      "sha": "b9c2d9073d5a2604a8c0359e59319948308cc61b"
+    },
+    {
+      "path": "miniprogram/scripts/build-sharing-clouds.py",
+      "sha": "1260c8fa548f0c0a33f5ca73e8f45a2f39e039c2"
+    },
+    {
+      "path": "miniprogram/scripts/build-ui-artwork-0439.py",
+      "sha": "11c8df93f16f6e836d79deb2031a35e7603a0ae8"
+    },
+    {
+      "path": "miniprogram/scripts/check.mjs",
+      "sha": "08caa159897d058971b629c13ceec52447687472"
+    },
+    {
+      "path": "miniprogram/scripts/floating-note-0458-fixtures.mjs",
+      "sha": "ce0cc41fbff4397e152f701b30790b8b99582a44"
+    },
+    {
+      "path": "miniprogram/scripts/identification-0457-fixtures.mjs",
+      "sha": "3eb602271e64eea6819e050b20f759cfcd4c82d6"
+    },
+    {
+      "path": "miniprogram/scripts/notes-companion-0459-fixtures.mjs",
+      "sha": "a8c7b679cc8839393488c2fcda6298e5db62c326"
+    },
+    {
+      "path": "miniprogram/scripts/package-audit-04113.cjs",
+      "sha": "cede00ccb248d0670f6a6e2446fe7d8ebbd7a30f"
+    },
+    {
+      "path": "miniprogram/scripts/package-badges.py",
+      "sha": "a87473084888db6e72e89c525c3e88f8621e75c2"
+    },
+    {
+      "path": "miniprogram/scripts/release-preflight.mjs",
+      "sha": "38a45cc120296e145b5466b486c5e8420753bf26"
+    },
+    {
+      "path": "miniprogram/scripts/review-phone-layouts.mjs",
+      "sha": "a11d4201bb9de17f6169fc75f3ba3a6299a6fd93"
+    },
+    {
+      "path": "miniprogram/scripts/verify_appearance_art.py",
+      "sha": "a85019478259840c31df5c4bac37f58e9d19ce90"
+    },
+    {
+      "path": "miniprogram/styles/authoring/app.wxss",
+      "sha": "e9705f43e4bbd7eea3c4e37a9823a82433a8003e"
+    },
+    {
+      "path": "miniprogram/styles/authoring/components/choice-sheet/index.wxss",
+      "sha": "a82b792459f6a2bbbe88d01b21e8c76ce7ecd213"
+    },
+    {
+      "path": "miniprogram/styles/authoring/components/field-map/index.wxss",
+      "sha": "0cc050b7d936d8ae8adab3c9dce7c62dcfac4c7e"
+    },
+    {
+      "path": "miniprogram/styles/authoring/components/field-overlay/index.wxss",
+      "sha": "2cfdd94f1fe32a992227fdd06da9e632f6e1122c"
+    },
+    {
+      "path": "miniprogram/styles/authoring/field/backup/index.wxss",
+      "sha": "8f73cb42ed1a4f0ec36b06b25b86ed3a6200f4fe"
+    },
+    {
+      "path": "miniprogram/styles/authoring/field/components/bird-finder/index.wxss",
+      "sha": "4a80223a6004c4c1a0aa278575a2fe4db68cd179"
+    },
+    {
+      "path": "miniprogram/styles/authoring/field/hub/index.wxss",
+      "sha": "c9407df80f5128c99f8e75f8dd5078bb0ca5ec6e"
+    },
+    {
+      "path": "miniprogram/styles/authoring/field/social/index.wxss",
+      "sha": "9a62f8194c195bc038d651491ba66d914c2b21e4"
+    },
+    {
+      "path": "miniprogram/styles/authoring/journal/editor/base.wxss",
+      "sha": "86471594136537f824b13be903825911fefefe1c"
+    },
+    {
+      "path": "miniprogram/styles/authoring/pages/community/index.wxss",
+      "sha": "cb3bb61a7ac89c96fa117e9cf9910a8474c52750"
+    },
+    {
+      "path": "miniprogram/styles/authoring/pages/identify/index.wxss",
+      "sha": "5256d3ad22c8872508bc01f153a3b84cc74dd428"
+    },
+    {
+      "path": "miniprogram/styles/authoring/pages/journal/index.wxss",
+      "sha": "1c1ce19b592d3db5d44ec61ff78d3ddd8f8d2df4"
+    },
+    {
+      "path": "miniprogram/styles/authoring/pages/profile/index.wxss",
+      "sha": "60ae16c8e35bc1f4fdd42ad44c0035a130afa380"
+    },
+    {
+      "path": "miniprogram/styles/authoring/styles/close-control.wxss",
+      "sha": "bbe456a837bd83c65718de7eefcbfac0e8114a8a"
+    },
+    {
+      "path": "miniprogram/tests/community-workbench-0419.test.cjs",
+      "sha": "07fb79591a9bb13cec221a64f6ef0cdb7c57df16"
+    },
+    {
+      "path": "miniprogram/tests/delivery-04113.test.cjs",
+      "sha": "fd3fb62cbe5837bda92f0db35e0f2c76f5f2c188"
+    },
+    {
+      "path": "miniprogram/tests/delivery-0480.test.cjs",
+      "sha": "c9936671400a4ca7dd1a4948e749cb8a08bfa350"
+    },
+    {
+      "path": "miniprogram/tests/experience-0413.test.cjs",
+      "sha": "fccc27e33c10c023323546045226f404cc0517ec"
+    },
+    {
+      "path": "miniprogram/tests/followup-0452.test.cjs",
+      "sha": "7367a79b250e53473e82a00d520a25baf5b17867"
+    },
+    {
+      "path": "miniprogram/tests/followup-0461.test.cjs",
+      "sha": "de585104e83a5ecbd70afdf71aa08b3e70f6f1a0"
+    },
+    {
+      "path": "miniprogram/tests/hotfix-0453.test.cjs",
+      "sha": "dd929d84c1fe537409e271459b4be382f9f38dde"
+    },
+    {
+      "path": "miniprogram/tests/interaction-followup-0416.test.cjs",
+      "sha": "f281e92445eb063c4b88705ee76cc9029f8081cc"
+    },
+    {
+      "path": "miniprogram/tests/interaction-stability-0417.test.cjs",
+      "sha": "a5083fb3202edb9629362ebe996e007593349645"
+    },
+    {
+      "path": "miniprogram/tests/journal-book-0449.test.cjs",
+      "sha": "1dccc944925fa536aa3f65977201f090dc926aea"
+    },
+    {
+      "path": "miniprogram/tests/journal-next.test.cjs",
+      "sha": "02507e14dba58884fd7caa2e90ec71f2f2bec8aa"
+    },
+    {
+      "path": "miniprogram/tests/journal-repair-0450.test.cjs",
+      "sha": "7f26d3b5af158260d8ee193484b3e6a1e06951d4"
+    },
+    {
+      "path": "miniprogram/tests/phone-review-0414.test.cjs",
+      "sha": "0b0c1f1000d856472a994ab45a255bc49c1d2eca"
+    },
+    {
+      "path": "miniprogram/tests/recovery-and-clarity-0439.test.cjs",
+      "sha": "d49325f9ee6d3f8b7814d4991b4f36a093958014"
+    },
+    {
+      "path": "miniprogram/tests/release-preflight.test.cjs",
+      "sha": "2045fe28494f6e017a7d7374791f65393b0a207e"
+    },
+    {
+      "path": "miniprogram/tests/targeted-restoration-0440.test.cjs",
+      "sha": "b7c2542208b0d73d4fec505887d7033f8adafcef"
+    },
+    {
+      "path": "miniprogram/tests/writing-and-drafts-0411.test.cjs",
+      "sha": "0ed6e0a52f5b41dee8ab03275274c1beec236efd"
+    }
+  ]
+}
