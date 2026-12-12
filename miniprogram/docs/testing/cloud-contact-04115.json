@@ -1,0 +1,202 @@
+{
+  "steps": 200,
+  "samplesPerView": 201,
+  "data": {
+    "light": [
+      {
+        "file": "journalArmed-cover-327x327.html",
+        "start": 186,
+        "end": 161,
+        "contact": 75,
+        "firstFull": 56,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-narrow-320x568.html",
+        "start": 185,
+        "end": 183,
+        "contact": 30,
+        "firstFull": 28,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-tall-346x781.html",
+        "start": 212,
+        "end": 201,
+        "contact": 46,
+        "firstFull": 34,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-compact-360x640.html",
+        "start": 189,
+        "end": 187,
+        "contact": 30,
+        "firstFull": 28,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-pura-365x814.html",
+        "start": 217,
+        "end": 206,
+        "contact": 47,
+        "firstFull": 33,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-iphone-393x852.html",
+        "start": 236,
+        "end": 225,
+        "contact": 47,
+        "firstFull": 33,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-android-412x915.html",
+        "start": 215.734375,
+        "end": 193,
+        "contact": 69,
+        "firstFull": 37,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-ultra-430x932.html",
+        "start": 236,
+        "end": 225,
+        "contact": 50,
+        "firstFull": 32,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-fold-717x781.html",
+        "start": 103,
+        "end": 101,
+        "contact": 147,
+        "firstFull": 28,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-land-844x390.html",
+        "start": 127,
+        "end": 102,
+        "contact": 96,
+        "firstFull": 52,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-side-667x375.html",
+        "start": 185,
+        "end": 160,
+        "contact": 73,
+        "firstFull": 54,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-split-375x460.html",
+        "start": 195,
+        "end": 170,
+        "contact": 70,
+        "firstFull": 48,
+        "headingHidden": true
+      }
+    ],
+    "dark": [
+      {
+        "file": "journalArmed-cover-327x327.html",
+        "start": 186,
+        "end": 161,
+        "contact": 75,
+        "firstFull": 56,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-narrow-320x568.html",
+        "start": 185,
+        "end": 183,
+        "contact": 30,
+        "firstFull": 28,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-tall-346x781.html",
+        "start": 212,
+        "end": 201,
+        "contact": 46,
+        "firstFull": 34,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-compact-360x640.html",
+        "start": 189,
+        "end": 187,
+        "contact": 30,
+        "firstFull": 28,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-pura-365x814.html",
+        "start": 217,
+        "end": 206,
+        "contact": 47,
+        "firstFull": 33,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-iphone-393x852.html",
+        "start": 236,
+        "end": 225,
+        "contact": 47,
+        "firstFull": 33,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-android-412x915.html",
+        "start": 215.734375,
+        "end": 193,
+        "contact": 69,
+        "firstFull": 37,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-ultra-430x932.html",
+        "start": 236,
+        "end": 225,
+        "contact": 50,
+        "firstFull": 32,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-fold-717x781.html",
+        "start": 103,
+        "end": 101,
+        "contact": 147,
+        "firstFull": 28,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-land-844x390.html",
+        "start": 127,
+        "end": 102,
+        "contact": 96,
+        "firstFull": 52,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-side-667x375.html",
+        "start": 185,
+        "end": 160,
+        "contact": 73,
+        "firstFull": 54,
+        "headingHidden": true
+      },
+      {
+        "file": "journalArmed-split-375x460.html",
+        "start": 195,
+        "end": 170,
+        "contact": 70,
+        "firstFull": 48,
+        "headingHidden": true
+      }
+    ]
+  }
+}

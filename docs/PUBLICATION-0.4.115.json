@@ -1,0 +1,103 @@
+{
+  "version": "0.4.115",
+  "date": "2026-12-12",
+  "repository": "NoctisBaguette/bird-assistant",
+  "branch_name": "fix/client-delivery-0.4.115-20261212",
+  "sha": "697b727bd98dad4d07f2395209b25b6809aa6b33",
+  "tree": "b5ce1f3760a72b30e8af1b1d0e1c51044ed9ab74",
+  "originalBranch": "fix/client-delivery-0.4.109-20261212",
+  "priorRevision": "b899a1a4c870810080e9fb448302b79d3fbf11bc",
+  "native": {
+    "DevToolsCompile": "pending",
+    "phone": "pending",
+    "experienceUpload": false
+  },
+  "windowsRawMainBytes": 2040901,
+  "testsOnEachCIHost": 2201,
+  "previousDocs": "3c8c82693daa67716181a2e9197842a03bf29824",
+  "pr": {
+    "sha": "697b727bd98dad4d07f2395209b25b6809aa6b33",
+    "base": "10dcf52a3e5b92a8bbf3773521ac28097f1fe45e",
+    "draft": true,
+    "mergeable": true,
+    "url": "https://github.com/bird-assistant/bird-assistant/pull/69"
+  },
+  "workflows": [
+    {
+      "id": 48982185441,
+      "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48982185441",
+      "name": "native-client-ci",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "697b727bd98dad4d07f2395209b25b6809aa6b33",
+      "event": "pull_request",
+      "jobs": [
+        {
+          "id": 150657374397,
+          "name": "windows-verify",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48982185441/job/150657374397",
+          "current": [],
+          "evidence": [
+            "2026-12-12T13:53:48.6769880Z PASS: bundled WeChat WCC compiled 75 WXML files; WCSC compiled 88 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+            "2026-12-12T13:54:21.6309569Z PASS: 2201 passed; 0 failed; 0 cancelled; 0 skipped (2201 tests).",
+            "main: 2040901 bytes / 371 files"
+          ]
+        },
+        {
+          "id": 150657374877,
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48982185441/job/150657374877",
+          "current": [],
+          "evidence": [
+            "2026-12-12T13:53:43.4332567Z PASS: bundled WeChat WCC compiled 75 WXML files; WCSC compiled 88 WXSS files. Full DevTools Compile/device acceptance remains separate.",
+            "2026-12-12T13:54:04.2160102Z PASS: 2201 passed; 0 failed; 0 cancelled; 0 skipped (2201 tests)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48982185457,
+      "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48982185457",
+      "name": "vision-backend-ci",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "697b727bd98dad4d07f2395209b25b6809aa6b33",
+      "event": "pull_request",
+      "jobs": [
+        {
+          "id": 150657374389,
+          "name": "test",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48982185457/job/150657374389",
+          "current": [],
+          "evidence": [
+            "2026-12-12T13:56:16.5185930Z TOTAL                                      11288   1455    87%",
+            "2026-12-12T13:56:16.5186490Z 990 passed, 67 skipped in 105.66s (0:01:45)"
+          ]
+        },
+        {
+          "id": 150657374699,
+          "name": "Real dependency compatibility (CPU only)",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/bird-assistant/bird-assistant/actions/runs/48982185457/job/150657374699",
+          "current": [],
+          "evidence": [
+            "2026-12-12T13:54:24.1275686Z 110 passed in 2.93s"
+          ]
+        }
+      ]
+    }
+  ],
+  "backend": {
+    "passed": 990,
+    "skipped": 67,
+    "coveragePct": 87.11,
+    "cpuPassed": 110
+  }
+}

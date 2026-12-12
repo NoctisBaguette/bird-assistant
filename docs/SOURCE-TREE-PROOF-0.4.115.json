@@ -1,0 +1,281 @@
+{
+  "version": "0.4.115",
+  "parentRelease": "b899a1a4c870810080e9fb448302b79d3fbf11bc",
+  "revision": "697b727bd98dad4d07f2395209b25b6809aa6b33",
+  "tree": "b5ce1f3760a72b30e8af1b1d0e1c51044ed9ab74",
+  "files": 3979,
+  "upstream70": "10dcf52a3e5b92a8bbf3773521ac28097f1fe45e",
+  "filesChanged": 45,
+  "changed": [
+    {
+      "path": "miniprogram/docs/COMMUNITY-0.4.115.jpg",
+      "prior": null,
+      "sha": "664b1e754bbcab88334ff971725109f9dbeffadd",
+      "bytes": 284855
+    },
+    {
+      "path": "miniprogram/docs/COMPARE-0.4.115.jpg",
+      "prior": null,
+      "sha": "8b4cd8e37f666fb7e25bcccd67b3a68f2bbcacd1",
+      "bytes": 243792
+    },
+    {
+      "path": "miniprogram/docs/DELIVERY-0.4.115.md",
+      "prior": null,
+      "sha": "5aa6ab39e303647e203bab876706c28f1ee7765f",
+      "bytes": 4460
+    },
+    {
+      "path": "miniprogram/docs/REMAINING-WORK.md",
+      "prior": "9eb0ebf94d2f0664e201e15032f369df365b9181",
+      "sha": "6ddd71f79fb8a2b3af9786542c24fdfcb96e4a08",
+      "bytes": 9053
+    },
+    {
+      "path": "miniprogram/docs/VERIFICATION-0.4.115.jpg",
+      "prior": null,
+      "sha": "ee61583c547b1d54a365f720b7987a7080cbce4f",
+      "bytes": 198021
+    },
+    {
+      "path": "miniprogram/docs/VERIFICATION-0.4.115.json",
+      "prior": null,
+      "sha": "586df458c4a7e6d39703aa162866b671dc9d7b6c",
+      "bytes": 18514
+    },
+    {
+      "path": "miniprogram/docs/testing/motion-04115.cjs",
+      "prior": null,
+      "sha": "f7708bd8ac5eb3dfed66e72e558e9f48e052a16d",
+      "bytes": 3269
+    },
+    {
+      "path": "miniprogram/docs/testing/replay-04115.cjs",
+      "prior": null,
+      "sha": "a68a930c5b94b16ecdd70c4c18067ff3c2649a0a",
+      "bytes": 2394
+    },
+    {
+      "path": "miniprogram/docs/testing/swipes-04115.cjs",
+      "prior": null,
+      "sha": "15c8a2aaa4a230400264c005af14df76f05f532c",
+      "bytes": 2954
+    },
+    {
+      "path": "miniprogram/docs/testing/window-04115.cjs",
+      "prior": null,
+      "sha": "206e0133d87562884dc1c6f58b26ba0c8b09b436",
+      "bytes": 9061
+    },
+    {
+      "path": "miniprogram/docs/testing/windows-04115.json",
+      "prior": null,
+      "sha": "f03722cb55b400128d000941b73284d66780ab24",
+      "bytes": 3825
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.ts",
+      "prior": "bd4e997235aaa94e23804991a907f6c3068dfae7",
+      "sha": "34fcd5298f4753b2400ac1611f6ae6bb9fb4f511",
+      "bytes": 70606
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.wxml",
+      "prior": "131de8b6210828edae23b81e01c1784cd77ccf66",
+      "sha": "14281f21b7b00d5464d3bc99fc506940ce74ebe6",
+      "bytes": 51835
+    },
+    {
+      "path": "miniprogram/miniprogram/field/social/index.wxss",
+      "prior": "159ac99eb9fe05dec3dc18e74c4933631280a5e0",
+      "sha": "a90beb84eb84104ff5d1ed96c360a85f588d0348",
+      "bytes": 86863
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/editor/base.wxss",
+      "prior": "37fd844cdcfaa24b27e6c4412f1973dfd1de4022",
+      "sha": "12ae7c9ce6e2dfcf837e7f9a094c3d0f689ad13d",
+      "bytes": 99980
+    },
+    {
+      "path": "miniprogram/miniprogram/journal/editor/index.wxml",
+      "prior": "dbe03b02b824195fdd6d6e2baf41286ac13b01e2",
+      "sha": "1cb9448a4bfce036e298c0c9e3b8973196d23229",
+      "bytes": 87006
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/community/index.wxml",
+      "prior": "8b00eb2bd7f5c51eaeba7dbbec5d946880250b33",
+      "sha": "03533a1d44e26ecdb5e3e32e949f925a79b99f0e",
+      "bytes": 25370
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/community/index.wxss",
+      "prior": "cd9499fdbe21a5f90cd53c6bb05683ab049ca4eb",
+      "sha": "53b13d0ef4bc174f81002cd582cbf1c90ef1cc44",
+      "bytes": 38374
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/home/index.wxml",
+      "prior": "57d13d75f5caa9e2bd7f760225677bb90cebaa71",
+      "sha": "ad31109dc21ee131a74966685e4e5b22f67b1bc7",
+      "bytes": 6789
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/identify/index.ts",
+      "prior": "d7e49870935a36c9e78c8ec90e3dcdb711b5e236",
+      "sha": "4c6f9ea7da3b3a8cb93e8d522e02461c35428407",
+      "bytes": 89984
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/identify/index.wxml",
+      "prior": "9bfeb30bc07e558c22b61ed6962fdbad5ab9a266",
+      "sha": "caabe918ad36a12fc3c942e10becca788889968e",
+      "bytes": 43946
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/identify/index.wxss",
+      "prior": "5b848b46c4d45c6209a7478dbd7602c92c592a86",
+      "sha": "c9287178acf9b0d856f69e735baaef89c31efe31",
+      "bytes": 66332
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/journal/index.wxml",
+      "prior": "dfb0ad654afb34ba9b241d2aefd3c82cc3b90b5b",
+      "sha": "2c94d56a84c92711a292cdab64dca53a596d8aa7",
+      "bytes": 18541
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/journal/index.wxss",
+      "prior": "e448e99d58cc7235e8176b10035d5f17614db847",
+      "sha": "d8184c47dddd3e3bedbe3c6d85f51bdaf9f6332c",
+      "bytes": 49629
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/journal/shelf.ts",
+      "prior": "e295de0db839f7513b2944b693eaf02ee471b725",
+      "sha": "eba50bc6ed5ed74ff0dc6c738cb5db561012c39f",
+      "bytes": 47032
+    },
+    {
+      "path": "miniprogram/miniprogram/pages/profile/index.wxss",
+      "prior": "b0787497be491f22346aa00dcd1f21bb3ce2455d",
+      "sha": "7c219dfece10d3ff9d43fb8a9825ceeeab9c7e1a",
+      "bytes": 57227
+    },
+    {
+      "path": "miniprogram/miniprogram/services/build.ts",
+      "prior": "e16076560be5d0cdf1a10e5220f7d3bff1d9920d",
+      "sha": "3f9eb4e54bf912a93bba294418353649b1487418",
+      "bytes": 36
+    },
+    {
+      "path": "miniprogram/miniprogram/services/camera-buffer.ts",
+      "prior": "9e18d9dbe2ce941ceb22ad9e9f1b562fbcfbe96e",
+      "sha": "4f490376e0df540f0a369b37f110292de126d211",
+      "bytes": 12759
+    },
+    {
+      "path": "miniprogram/miniprogram/services/capture-window.ts",
+      "prior": "d5c934b8b9b0f15f61f930c8001df319159e51a4",
+      "sha": "46efa0fc2dc840525860c0f146dc04e191c427fc",
+      "bytes": 5714
+    },
+    {
+      "path": "miniprogram/miniprogram/services/paper-gesture.ts",
+      "prior": "0c279387efcccf13a413d80f342cc1ab01adf5db",
+      "sha": "73bb6d3d26cac6a2a12cde266ad3d0124811c1ad",
+      "bytes": 5536
+    },
+    {
+      "path": "miniprogram/package-lock.json",
+      "prior": "497374abc252ce27f595209c3dcc7c1b10656738",
+      "sha": "10978c6f10933f0bd38f20091b745ae0e6c8ef9a",
+      "bytes": 5957
+    },
+    {
+      "path": "miniprogram/package.json",
+      "prior": "e692844b25fae3b59a76aba86baf05da38c63a04",
+      "sha": "8fb28dfcae670d7eff0ae70326f955ea275255d4",
+      "bytes": 1494
+    },
+    {
+      "path": "miniprogram/scripts/camera-work-04115.cjs",
+      "prior": null,
+      "sha": "326aaaa127d874cae98df29896cfd5c5a68ff154",
+      "bytes": 3032
+    },
+    {
+      "path": "miniprogram/scripts/delivery-0498-fixtures.mjs",
+      "prior": "100536692c29b161c6ba233297f61f8a045901a9",
+      "sha": "c9f6e5e45f73d986e965a93977e7cd13d882453b",
+      "bytes": 3841
+    },
+    {
+      "path": "miniprogram/scripts/review-phone-layouts.mjs",
+      "prior": "ab213412bbd2a189d6bcab3c3721d50f3c34d230",
+      "sha": "32e38b68bd937edc62d835fb2a18add57daa9322",
+      "bytes": 173102
+    },
+    {
+      "path": "miniprogram/styles/authoring/field/social/index.wxss",
+      "prior": "7899bd27d2aa2f7e98818238d472f7d5a414d660",
+      "sha": "8ddb19d0c6e88dce1e07eb53e4f480f397b09683",
+      "bytes": 88136
+    },
+    {
+      "path": "miniprogram/styles/authoring/journal/editor/base.wxss",
+      "prior": "acfd9ac197ef78b0fb87507d9bd2557c574ad5c7",
+      "sha": "11fe63d2ab800c90b70109701522a7f4e611e2f2",
+      "bytes": 102472
+    },
+    {
+      "path": "miniprogram/styles/authoring/pages/community/index.wxss",
+      "prior": "cb3bb61a7ac89c96fa117e9cf9910a8474c52750",
+      "sha": "6e8902400cc247b7416943780497922d36cad2da",
+      "bytes": 39600
+    },
+    {
+      "path": "miniprogram/styles/authoring/pages/identify/index.wxss",
+      "prior": "651c4ee2ab940931c006260ed2e5aa0c3257374c",
+      "sha": "96d6d5d4eced2f22ce97521f8a3f58d455d4edd8",
+      "bytes": 68491
+    },
+    {
+      "path": "miniprogram/styles/authoring/pages/journal/index.wxss",
+      "prior": "bc0c1f8beb224a9dad243c458f628c20e2c22f8e",
+      "sha": "cacaa5f3a0691c9a2eb2dd69e4849a294c90929c",
+      "bytes": 52057
+    },
+    {
+      "path": "miniprogram/styles/authoring/pages/profile/index.wxss",
+      "prior": "60ae16c8e35bc1f4fdd42ad44c0035a130afa380",
+      "sha": "d51ac3768f555f988c6b88ecf92164aa3508c76c",
+      "bytes": 59149
+    },
+    {
+      "path": "miniprogram/tests/capture-and-layout-0422.test.cjs",
+      "prior": "cf6a0e344de1e5e573d68d0f35c217a966275b25",
+      "sha": "e5fa45200189dc0df71f7937aa0abde1ef2acd2f",
+      "bytes": 12245
+    },
+    {
+      "path": "miniprogram/tests/delivery-04113.test.cjs",
+      "prior": "fd3fb62cbe5837bda92f0db35e0f2c76f5f2c188",
+      "sha": "6a410dfc78964bbc321a59502ca846ad76fbd9f4",
+      "bytes": 10030
+    },
+    {
+      "path": "miniprogram/tests/phone-interactions-04115.test.cjs",
+      "prior": null,
+      "sha": "5b13df5999ba41ac722a9671626a75b7cc3072fc",
+      "bytes": 5890
+    },
+    {
+      "path": "miniprogram/tests/targeted-restoration-0440.test.cjs",
+      "prior": "b7c2542208b0d73d4fec505887d7033f8adafcef",
+      "sha": "51300d36cb13a540a3fc9ef111e177293d5095be",
+      "bytes": 13044
+    }
+  ]
+}

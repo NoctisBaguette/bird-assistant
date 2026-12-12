@@ -1,13 +1,13 @@
-# 羽迹 0.4.114 · 多窗口与交互验收
+# 羽迹 0.4.115 · 手帐手势与相机控制
 
-2026 年 12 月 12 日。本轮整合团队主分支 [#70](https://github.com/bird-assistant/bird-assistant/pull/70)，保留 iOS VK 取景回退、采样与编码更新。适配短屏、横屏、分屏、键盘遮挡、手帐与地图操作。[草稿 PR #69](https://github.com/bird-assistant/bird-assistant/pull/69) 的标题仍显示旧版号，请按提交哈希核对。临时合并结果与候选文件树一致。当前尚未合入团队主分支，未部署或上传体验版。
+2026 年 12 月 12 日。已更新[草稿 PR #69](https://github.com/bird-assistant/bird-assistant/pull/69)，保留团队 [#70](https://github.com/bird-assistant/bird-assistant/pull/70) 的 iOS 取景回退与编码处理。标题仍标为 0.4.112，请以最新提交为准。尚未合并、上传或部署。
 
-[本轮说明](../../docs/client-delivery-0.4.114-20261212.md) · [交付回执](../../docs/PUBLICATION-0.4.114.json) · [文件核对](../../docs/SOURCE-TREE-PROOF-0.4.114.json) · [测试记录](VERIFICATION-0.4.114.json) · [历史交接](https://github.com/NoctisBaguette/bird-assistant/blob/13646645a13a3a39cbfc179c67e2680274d08b70/docs/NEXT-STEPS.md)
+[交付回执](../../docs/PUBLICATION-0.4.115.json) · [文件核对](../../docs/SOURCE-TREE-PROOF-0.4.115.json) · [变更说明](DELIVERY-0.4.115.md) · [上划演示](JOURNAL-0.4.115.mp4) · [相机对比](COMPARE-0.4.115.jpg) · [测量记录](VERIFICATION-0.4.115.json)
 
-- [固定候选分支](https://github.com/NoctisBaguette/bird-assistant/tree/fix/client-delivery-0.4.114-20261212) 对应[提交 b899a1a4c870810080e9fb448302b79d3fbf11bc](https://github.com/NoctisBaguette/bird-assistant/commit/b899a1a4c870810080e9fb448302b79d3fbf11bc)。
-- [客户端 CI](https://github.com/bird-assistant/bird-assistant/actions/runs/48971124511) 在 Linux 与 Windows 各通过 2,190 项测试，编译 75 个 WXML 和 88 个 WXSS 文件。
-- [后端 CI](https://github.com/bird-assistant/bird-assistant/actions/runs/48971124541) 通过 990 项，跳过 67 项，覆盖率 87.11%。另有 110 项 CPU 依赖测试通过，客户端与 HTTP 后端联调通过。
-- 12 个逻辑窗口、38 种状态、两套主题共 912 次浏览器投影，均未触发本轮检查规则。真机兼容性、原生手势、识别流畅度和外部服务仍需单独验收。
+- [固定候选分支](https://github.com/NoctisBaguette/bird-assistant/tree/fix/client-delivery-0.4.115-20261212) 对应[提交 697b727bd98dad4d07f2395209b25b6809aa6b33](https://github.com/NoctisBaguette/bird-assistant/commit/697b727bd98dad4d07f2395209b25b6809aa6b33)。
+- [客户端](https://github.com/bird-assistant/bird-assistant/actions/runs/48982185441) 在 Linux 和 Windows 各通过 2,201 项测试，编译 75 个 WXML 和 88 个 WXSS。
+- [后端](https://github.com/bird-assistant/bird-assistant/actions/runs/48982185457) 通过 990 项，跳过 67 项，覆盖率 87.11%。另有 110 项 CPU 依赖测试通过。
+- 团队客户端共 1,056 次浏览器投影，48 组手帐滚动测试，24 组云层接触测试。演示使用固定时间轴与示例数据，真机体验待验收。
 
 ## 更新方法
 
@@ -20,12 +20,12 @@
     $root = Invoke-BirdGit rev-parse --show-toplevel
     Set-Location $root
     if (@(Invoke-BirdGit status --porcelain).Count) { throw '请保留本机修改并停止更新。' }
-    $sha = 'b899a1a4c870810080e9fb448302b79d3fbf11bc'
-    Invoke-BirdGit fetch https://github.com/NoctisBaguette/bird-assistant.git fix/client-delivery-0.4.114-20261212
+    $sha = '697b727bd98dad4d07f2395209b25b6809aa6b33'
+    Invoke-BirdGit fetch https://github.com/NoctisBaguette/bird-assistant.git fix/client-delivery-0.4.115-20261212
     if ((Invoke-BirdGit rev-parse FETCH_HEAD) -ne $sha) { throw '源码 SHA 不符。' }
     Invoke-BirdGit switch --detach $sha
     Set-Location (Join-Path $root 'miniprogram')
-    if ((node -p "require('./package.json').version") -ne '0.4.114') { throw '版本不符。' }
+    if ((node -p "require('./package.json').version") -ne '0.4.115') { throw '版本不符。' }
     npm ci
     if ($LASTEXITCODE) { throw '安装失败。' }
     foreach ($task in 'setup','verify','preflight') {
@@ -35,16 +35,16 @@
     if (@(Invoke-BirdGit status --porcelain).Count) { throw '发现改动，请保留并检查。' }
     node -e "const c=require('./project.config.json');process.exit(/^wx[0-9a-f]{16}$/i.test(c.appid||'')?0:1)"
     if ($LASTEXITCODE) { throw '请核对原有 AppID 和本机配置。' }
-    Write-Host '0.4.114 源码检查完成，继续开发者工具完整编译。'
+    Write-Host '0.4.115 源码检查完成，继续开发者工具完整编译。'
 }
 ```
 
 ## 本轮验收
 
-1. 编译并重扫代码质量。Windows 原始主包文件共 2,028,149 字节，需复核实际打包大小、1.5 MiB 目标、媒体总量和跨分包依赖。
-2. 从 320 × 568、较长竖屏和横屏开始，切换深浅色，核对地图工具栏、找鸟、最后一条搜索结果和面板吸附。短屏下手帐四个操作都应可见。
-3. 用临时手帐测试长按上划云雾、滚动到分享末项、下划取消、删除留在原页与三秒恢复。旋转时松开手指不得误开或删除其他手帐。徽章、分享和群设置面板打开时检查底层滚动。
-4. 测试私聊、群聊长草稿，反复打开和收起键盘，核对输入框、发送按钮和回复目标。检查变焦末项、相机暂停恢复、快速切页和返回。若卡顿，保留首次错误、路由及最后一步操作。
-5. 本轮暂缓手机预览。后续验收 iOS VK 取景和兼容回退，华为及其他安卓设备的输入法、安全区、前后台切换、快门、帧率和麦克风。
+1. 在微信开发者工具完整编译并确认版本号。Windows 原始主包文件共 2,040,901 字节。复扫实际打包体积、媒体、跨分包引用与未依赖文件，记录明细。
+2. 用临时手帐长按缓慢上划。封面接触雾边前标题应被云层完全盖住。通过两种方式打开分享，滚到末项再返回，确认背景静止。编辑器分享也需复测。
+3. 下划打开删除确认，确认期间封面保持隐藏。取消应回到原封面。删除后相邻封面滑入，三秒内可恢复。检查最后一本与空书架。
+4. 检查讨论首帖间距、私信三项连续切换以及不同照片上的日历、签到卡片与文字。短屏和深色下检查键盘、徽章与群设置的滚动隔离。
+5. 在识别页切换变焦、画面与声音线索。记录原生缩放、快门位置、横竖屏变化、前后台与录像切换。分开评估快速模式、等候模式和实时识别的帧率、发热与耗电。模拟器单倍率不能代表真机。
 
-[原始清单与历次记录](REMAINING-WORK.md)继续保留。当前 R1141–R1146，下一编号 **R1147**。
+[原始清单与历次记录](REMAINING-WORK.md)保留。当前 R1147–R1152，下一编号 R1153。
