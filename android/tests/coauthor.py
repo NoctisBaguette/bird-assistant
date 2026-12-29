@@ -170,7 +170,8 @@ def run(b,w,h,dark):
       v.images.length===(innerWidth===393?2:1)&&!JSON.stringify(v).includes('隐去此处')&&!JSON.stringify(v).includes('未授权的手帐名')&&
       !JSON.stringify(v).includes('staged/'))""")
     assert p.input_value('#discussionText').endswith('隐去此处')
-    assert p.locator('.quill-warning').count()>=2
+    warnings=p.locator('#postChecks').inner_text()
+    assert all(t in warnings for t in ('一只','两只','不确定性')),warnings
     shot('proposal')
     p.fill('#suggestBody','疑似两只白鹭，能帮忙辨认吗？')
     action('放入草稿')

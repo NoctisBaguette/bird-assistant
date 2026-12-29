@@ -160,17 +160,33 @@ function paperBuffer(face){
 function paperJpeg(face,quality){
  return face.tagName==='IMG'?face.src:face.toDataURL('image/jpeg',quality);
 }
+// Give WebView a chance to handle touches while it encodes a proof or AI thumbnail.
+async function encodePaper(canvas,quality){
+ if(!canvas.toBlob||!window.FileReader)return canvas.toDataURL('image/jpeg',quality);
+ return new Promise((resolve,reject)=>{
+  const fail=()=>reject(Error('图片编码失败，请稍后重试'));
+  canvas.toBlob(blob=>{
+   if(!blob)return fail();
+   const reader=new FileReader();
+   reader.onerror=reader.onabort=fail;
+   reader.onload=()=>resolve(reader.result);
+   reader.readAsDataURL(blob);
+  },'image/jpeg',quality);
+ });
+}
 async function showPaper(face,buffer,quality=.95){
  if(face===buffer)return;
  if(face.tagName==='CANVAS'){
   face.getContext('2d').drawImage(buffer,0,0);
   return;
  }
- const url=buffer.toDataURL('image/jpeg',quality);
- if(!url.startsWith('data:image/jpeg;base64,'))throw Error('无法生成页面预览');
+
  // A layout proof is decoded offscreen, then swapped in after a revision check.
  // Skip a mounted face removed during decode, but allow a staged one to load.
  const staged=!face.isConnected,token=face.decodeToken=Symbol();
+ const url=await encodePaper(buffer,quality);
+ if(face.decodeToken!==token||!staged&&!face.isConnected)return;
+ if(!url.startsWith('data:image/jpeg;base64,'))throw Error('无法生成页面预览');
  const image=new Image();
  await new Promise((resolve,reject)=>{
   image.onload=resolve;image.onerror=reject;image.src=url;

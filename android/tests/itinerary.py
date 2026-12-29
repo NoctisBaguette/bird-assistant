@@ -42,6 +42,7 @@ with sync_playwright() as pw:
         p.fill('.ad-input textarea','private-question')
         tap('ad:ask');p.wait_for_selector('.ad-turn')
         assert ev("requests.length===1&&requests[0].startMinute===27&&requests[0].latitude===40")
+        assert ev("!JSON.stringify(data.fieldTrips).includes('40.01234')&&!data.fieldTrips[0].turns[0].conditions")
         tap('ad:toggle')
         p.fill('#ft-time','08:45')
         tap('ad:keep,0')

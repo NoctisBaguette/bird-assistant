@@ -109,12 +109,16 @@ const Layout=(()=>{
   }catch(e){if(live(s)&&n===s.pending){$('#proof').removeAttribute('aria-busy');note(e.message||'预览失败，请换一种版式。');}}
  }
  async function thumb(src){
-  const image=new Image();
-  await new Promise((ok,no)=>{image.onload=ok;image.onerror=()=>no(Error('照片暂不可读，请重新选择。'));image.src=src;});
+  let image;
+  if(src.startsWith('staged/')||src.startsWith('data:')){
+   // Ephemeral post attachments and flattened pages must not enter the book cache.
+   image=new Image();
+   await new Promise((ok,no)=>{image.onload=ok;image.onerror=()=>no(Error('照片暂不可读，请重新选择。'));image.src=src;});
+  }else image=await P.loadCanvasImage(null,src);
   const c=document.createElement('canvas'),k=Math.min(1,960/Math.max(image.naturalWidth,image.naturalHeight));
   c.width=Math.max(1,Math.round(image.naturalWidth*k));c.height=Math.max(1,Math.round(image.naturalHeight*k));
   c.getContext('2d').drawImage(image,0,0,c.width,c.height);
-  const url=c.toDataURL('image/jpeg',.78);
+  const url=await encodePaper(c,.78);
   if(!url.startsWith('data:image/jpeg;')||url.length>1398100)throw Error('无法生成缩图，请换一张照片。');
   return url;
  }
