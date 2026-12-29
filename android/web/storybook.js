@@ -99,10 +99,12 @@ const StoryBook=(()=>{
  }
  function brief(s,picks,prompt,detail){
   const ids=picks.map(p=>p.id),limit=budget(s.leaf,ids);
-  const plan={ratio:s.ratio,style:s.leaf.style,detailPages:detail,captionMaxChars:16,titleMaxChars:14,
+  const plan={ratio:s.ratio,width:900,height:s.ratio==='3:4'?1200:s.ratio==='1:1'?900:675,style:s.leaf.style,
+   keepOriginalPhotos:true,keepSavedName:true,allowedStyles:['nature','magazine','minimal'],allowedVariants:[1,2,3],
+   variants:'1 主图，2 末图领衔，3 均衡。除非要求改变，沿用初始纸张和风格。',detailPages:detail,captionMaxChars:16,titleMaxChars:14,
    photos:picks.map((p,i)=>({id:'p'+i,aspect:+(p.iw/p.ih).toFixed(3),
     shape:p.iw>p.ih?'landscape':p.iw<p.ih?'portrait':'square'}))};
-  return {version:1,requestId:'journal-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),
+  return {version:1,requestId:'journal-'+Date.now().toString(36)+'-'+(Math.random().toString(36).slice(2)+'000000').slice(0,6),
    purpose:'照片手帐',maxChars:limit,images:[],prompt:JSON.stringify({
     instructions:prompt||'根据姿态、朝向和留白选择主图与阅读顺序。把清楚可见的细节自然地写成手记。',
     layoutPlan:plan,evidenceMode:picks.length?'selected_images':'text_only',

@@ -63,8 +63,31 @@ with sync_playwright() as pw:
               });
             }''')
         else:p.check('#planDetail')
+        if w==393:
+            ev('''()=>{
+               const send=SocialUI.call;
+               window.realSend=send;
+               SocialUI.call=async(op,v)=>{const result=await send(op,v);delete result.imageReceipt;return result;};
+            }''')
+            tap('plan.ask')
+            p.wait_for_function("()=>$('#planNote').textContent.includes('不符')")
+            assert ev("!$('#planAnswer b')&&data.books[0].version===1")
+            ev('''()=>{
+               SocialUI.call=async(op,v)=>new Promise(resolve=>{
+                 window.delayed=()=>realSend(op,v).then(resolve);
+               });
+            }''')
+            tap('plan.ask')
+            p.wait_for_function("()=>!!window.delayed")
+            shot('waiting')
+            tap('plan.ask')
+            assert ev("$('#planNote').textContent.includes('已停止')&&!$('#planWords').disabled")
+            ev("delayed()")
+            p.wait_for_timeout(120)
+            assert ev("!$('#planAnswer b')&&data.books[0].version===1")
+            ev("()=>{calls.length=0;SocialUI.call=realSend;}")
         tap('plan.ask');ready()
-        assert ev("""calls.length===1&&calls[0].op==='journalAI'&&calls[0].v.images.length===2&&
+        assert ev("""calls.length===1&&calls[0].op==='journalAI'&&calls[0].v.owner==='owner'&&calls[0].v.images.length===2&&
           JSON.parse(calls[0].v.prompt).layoutPlan.detailPages&&
           !/私人|未公开|jpg|latitude|src/.test(calls[0].v.prompt)""")
         assert ev('data.books[0]')==before

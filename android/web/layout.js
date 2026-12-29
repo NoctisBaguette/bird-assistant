@@ -44,6 +44,7 @@ const Layout=(()=>{
  function invalidate(s){
   if(!s.answer)return;
   s.answer=null;s.detail=null;s.mode=null;s.dirty=false;
+  s.options.classList.remove('plan-alert');
   s.root.querySelectorAll('.plan-variants button').forEach((b,i)=>b.setAttribute('aria-pressed',i===0));
   $('#planAnswer').textContent='';s.options.classList.remove('suggested');
   note('要求或照片已更改，请重新生成。');
@@ -134,12 +135,13 @@ const Layout=(()=>{
   const multi=detail&&caps;
   const lead=result.design.lead&&s.photos.findIndex(p=>p.id===result.design.lead)+1;
   const ideas=[lead?'主图 · 照片 '+lead:'',({side:'图文分栏',columns:'并排',stack:'上下'})[result.design.layout]].filter(Boolean);
-  $('#planAnswer').innerHTML='<div class="pairs">'+(s.photos.length?button('design','只排版'):'')+button('words','采用图文')+'</div>'+
+  $('#planAnswer').innerHTML='<div class="pairs">'+(s.photos.length?button('design','只排版'):'')+button('words',multi?'仅封面图文':'采用图文')+'</div>'+
    (multi?button('book','预览封面和内页','primary top'):'')+
    '<div class="plan-review"><b>'+esc(result.title||'文字建议')+'</b><small>'+esc(ideas.join(' · '))+'</small><p>'+esc(result.body)+'</p>'+
    '<details><summary>修改文字与图注</summary>'+title+body+caps+button('proof','更新预览','secondary top')+'</details></div>';
   $('#planAnswer').oninput=()=>{
    s.pending++;s.choice=null;s.dirty=true;s.detail=null;
+   s.root.classList.remove('book-proof');
    $('[data-act="sd:plan.apply"]').disabled=true;
    $('#planPages').hidden=true;$('#proof').removeAttribute('aria-busy');
    note('文字已修改，请点「更新预览」。');
@@ -147,6 +149,7 @@ const Layout=(()=>{
  }
  function offer(s,mode){
   const {result,ids,directions}=s.answer;
+  s.options.classList.remove('plan-alert');
   const words=mode!=='design';
   s.pending++;s.choice=null;$('[data-act="sd:plan.apply"]').disabled=true;
   s.mode=mode;s.dirty=true;s.detail=null;$('#planPages').hidden=true;
@@ -174,13 +177,28 @@ const Layout=(()=>{
   note(detail?'封面及 '+detail.changed.length+' 个内页可逐页核对，应用后可一起撤销。':words?'仅更新本页概述和图注，手帐名称不变。':P.managedPage(leaf)?'仅应用版式，保留原文。':'自由画布保留手动图层，按建议重排照片。');
   preview(s,leaf,detail);
  }
+ function waiting(s,active){
+  s.root.classList.toggle('thinking',active);
+  s.root.setAttribute('aria-busy',String(active));
+  s.root.parentNode.querySelector('.assist-open').disabled=active;
+  s.root.querySelectorAll('.plan-photos button,textarea,input,.plan-variants button,.ratio,#planAnswer button').forEach(b=>b.disabled=active);
+  $('[data-act="sd:plan.ask"] span').textContent=active?'停止等待':s.answer?'重新生成':'生成建议';
+  if(!active)s.request=null;
+ }
+ function stop(s){
+  const sent=s.sent;
+  waiting(s,false);
+  note(sent?'已停止等待，已发送的请求可能仍计入额度。':'已停止准备照片，尚未发送。');
+  s.options.classList.add('plan-alert');s.options.scrollTop=0;
+  preview(s,s.leaf);
+ }
  async function ask(s){
   if(!SocialUI.own()){
    if(!online){online=true;native.permission(true);}
    release();
    return SocialUI.act('account');
   }
-  const ask=$('[data-act="sd:plan.ask"]'),prompt=$('#planWords').value.trim();
+  const prompt=$('#planWords').value.trim();
   const picks=s.photos.filter((_,i)=>$('[data-act="sd:plan.p'+i+'"]').getAttribute('aria-pressed')==='true');
   if(!picks.length&&!prompt)return note('请选择照片或填写要求。');
   const ids=picks.map(p=>p.id),detail=!!(picks.length&&$('#planDetail')&&$('#planDetail').checked);
@@ -191,45 +209,51 @@ const Layout=(()=>{
   s.answer=null;s.detail=null;s.dirty=false;s.composition=s.leaf;
   $('#planAnswer').textContent='';$('#planPages').hidden=true;
   s.options.classList.remove('suggested');
-  ask.disabled=true;s.root.querySelectorAll('.plan-photos button,textarea,input,.plan-variants button,.ratio,#planAnswer button').forEach(b=>b.disabled=true);
-  note('正在整理画面和图注…');s.root.classList.add('thinking');
-  s.root.parentNode.querySelector('.assist-open').disabled=true;
+  s.options.classList.add('plan-alert');s.options.scrollTop=0;
+  s.root.classList.remove('book-proof');
+  const token=s.request=Symbol(),active=()=>live(s)&&s.request===token;
+  s.sent=false;
+  waiting(s,true);note('正在整理画面和图注…');
   try{
    for(let i=0;i<picks.length;i++){
     note('正在准备缩图 '+(i+1)+' / '+picks.length);
     images.push({id:'p'+i,label:'照片 '+(i+1),dataUrl:await thumb(picks[i].src)});
-    if(!live(s))return;
+    if(!active())return;
    }
-   if(!live(s))return;
+   if(!active())return;
    if(owner!==SocialUI.memberId())throw Error('账号已切换，请重新生成。');
    note('千问正在整理画面与图注，概述上限 '+payload.maxChars+' 字。');
-   const raw=await SocialUI.call('journalAI',payload);
-   if(!live(s))return;
+   s.sent=true;
+   const raw=await SocialUI.call('journalAI',{...payload,owner});
+   if(!active())return;
    if(owner!==SocialUI.memberId())throw Error('账号已切换，请重新生成。');
-   if(raw&&raw.imageReceipt&&JSON.stringify(raw.imageReceipt)!==JSON.stringify(images.map(p=>p.id)))throw Error('返回照片与本次选择不符，已保留原稿。');
+   if(images.length&&(!raw||JSON.stringify(raw.imageReceipt)!==JSON.stringify(images.map(p=>p.id))))throw Error('返回照片与本次选择不符，已保留原稿。');
    const result=P.parseJournalSuggestion(raw,payload),map=id=>ids[images.findIndex(row=>row.id===id)];
+   if(detail&&(!result.captions||result.captions.length!==ids.length))throw Error('逐图说明不完整，请重新生成或取消内页选项。');
    if(result.design.lead)result.design.lead=map(result.design.lead);
    for(const item of [...(result.design.prints||[]),...(result.captions||[])])item.id=map(item.id);
    const directions=P.photoDirections(prompt,ids);
    if(directions.tilt===0)for(const item of result.design.prints||[])item.rotation=0;
    s.answer={result,ids,directions,detail,owner};
    review(s);
-   ask.querySelector('span').textContent='重新生成';
+   s.options.classList.remove('plan-alert');
    s.options.classList.add('suggested');
    offer(s,detail&&result.captions&&result.captions.length?'book':s.photos.length?'design':'words');
    s.options.scrollTop=0;
   }catch(e){
-   if(live(s))note(e.message||({403:'请用已授权手帐的连接码重新连接。',429:'生成次数已达上限，稍后再试。',503:'千问服务尚未启用，可先用本机排版。',404:'服务端需要升级。'})[e]||'生成失败，可以重试或使用本机排版。');
-  }finally{if(live(s)){ask.disabled=false;s.root.classList.remove('thinking');
-   s.root.parentNode.querySelector('.assist-open').disabled=false;
-   if(s.choice)$('[data-act="sd:plan.apply"]').disabled=false;s.root.querySelectorAll('.plan-photos button,textarea,input,.plan-variants button,.ratio,#planAnswer button').forEach(b=>b.disabled=false);}}
+   if(active()){
+    note(e.message||Coauthor.explain(e)||'生成失败，可以重试或使用本机排版。');
+    s.options.classList.add('plan-alert');s.options.scrollTop=0;
+    if(!s.answer)preview(s,s.leaf);
+   }
+  }finally{if(active())waiting(s,false);}
  }
  function act(arg){
   const s=current;
   if(!s||!live(s))return;
   const i=+arg.slice(1);
   try{
-   if(s.root.classList.contains('thinking'))return;
+   if(s.request)return arg==='ask'?stop(s):undefined;
    if(s.answer&&s.answer.owner!==SocialUI.memberId()){
     invalidate(s);return note('账号已切换，请重新生成。');
    }
@@ -259,6 +283,7 @@ const Layout=(()=>{
    }
    if(arg[0]==='v'){
     const leaf=i?local(s,i):s.leaf;
+    s.options.classList.remove('plan-alert');
     s.dirty=false;
     s.root.querySelectorAll('.plan-variants button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
     s.root.querySelectorAll('#planAnswer button').forEach(b=>b.setAttribute('aria-pressed',false));

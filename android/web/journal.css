@@ -529,3 +529,11 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;
 .suggested #planAnswer{order:-2}
 .suggested #planNote{order:-1}
 @media(orientation:portrait) and (max-height:700px){.book-proof .plan-preview{height:25vh}.book-proof .plan-variants{margin:2px 0}}
+/* Keep network progress and retry information in the visible scroll region. */
+.plan-options.plan-alert{display:flex;flex-direction:column}
+.plan-options.plan-alert>*{flex:none}
+.plan-alert #planNote{order:-3;padding:9px 11px;border-radius:12px;background:var(--paper)}
+.thinking .plan-preview{position:relative}
+.thinking .plan-preview:after{content:"";position:absolute;bottom:0;left:0;width:42%;height:4px;border-radius:3px;background:#d9ebae;animation:plan-wait 1.15s ease-in-out infinite alternate}
+@keyframes plan-wait{from{transform:translateX(0)}to{transform:translateX(138%)}}
+@media(prefers-reduced-motion:reduce){.thinking .plan-preview:after{animation:none;width:100%}}
