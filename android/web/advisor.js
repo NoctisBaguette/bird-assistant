@@ -235,7 +235,8 @@ const Advisor=(()=>{
  function save(f){
   const s=f.s;if(!me()||s.owner!==me())return;
   const item={owner:s.owner,id:s.id,where:s.where,goal:s.goal,birds:s.birds.map(b=>({id:b.id,name:b.name})),hours:s.hours,time:s.time,date:s.date,radius:s.radius,
-   point:FieldForm.point(s.point,1),turns:s.turns.slice(-6),signature:s.signature};
+   // The exact origin is needed only to restore a live turn to the local form.
+   point:FieldForm.point(s.point,1),turns:s.turns.slice(-6).map(({conditions,...rest})=>rest),signature:s.signature};
   const keep=[item,...(data.fieldTrips||[]).filter(r=>r.id!==s.id)].slice(0,20);
   // Bound this optional device history independently of journal and media data.
   let size=0;
@@ -277,7 +278,7 @@ const Advisor=(()=>{
    if(!r||!r.turn||!r.answer&&!r.brief)throw Error();
    if(r.start&&r.start.slice(11,16)!==s.time)throw 422;
    s.applied={where:s.where,goal:s.goal,point:s.point.slice(),date:s.date,time:s.time,radius:s.radius,hours:s.hours};
-   s.turns.push({question,answer:r,origin:FieldForm.point(s.point,1),saved:Date.now(),condition:description(s)});s.turns=s.turns.slice(-6);
+   s.turns.push({question,answer:r,conditions:s.applied,origin:FieldForm.point(s.point,1),saved:Date.now(),condition:description(s)});s.turns=s.turns.slice(-6);
    s.retry='';f.input.value='';f.input.oninput();save(f);paint(f);
    const last=f.get('.ad-turn:last-child');
    if(last){f.body.scrollTop+=last.getBoundingClientRect().top-f.body.getBoundingClientRect().top-8;FieldPages.motion(last,1);}
@@ -348,7 +349,7 @@ const Advisor=(()=>{
    case 'guide':return FieldPages.bird(BirdIndex.find(f.guides[i].id)||f.guides[i]);
    case 'keep':case 'save':{
     sync(f);
-    if(!FieldForm.timeValue(f.body)){s.cond=true;header(f);f.body.scrollTop=0;return;}
+    if(cmd==='save'&&!FieldForm.timeValue(f.body)){s.cond=true;header(f);f.body.scrollTop=0;return;}
     const turn=cmd==='keep'&&s.turns[i];
     if(cmd==='keep'&&(!turn||s.owner!==me()))return;
     // Conditions can be edited while an older answer is still on screen.
