@@ -50,8 +50,18 @@ function btn(action,label,cls='primary',ico){
 function circle(action,k,label,fill=false){
  return `<button aria-label="${label}" class="round" data-act="${esc(action)}">${icon(k,23,fill)}</button>`;
 }
+// Only list previews use reduced copies. Editors and exports always use the original.
+function tileSource(src){
+ return native.photoTiles&&/^local\/[a-f0-9-]{36}\.(jpg|png|webp)$/.test(src)?'tile/'+src.slice(6):src;
+}
+document.addEventListener('error',e=>{
+ const el=e.target;
+ if(el.tagName!=='IMG')return;
+ const src=el.getAttribute('src')||'';
+ if(/^tile\/[a-f0-9-]{36}\.(jpg|png|webp)$/.test(src))el.src='local/'+src.slice(5);
+},true);
 function row(action,title,small='',k='',photo='',saved=false){
- return `<button data-act="${esc(action)}" class="cell">${photo?`<img src="${esc(photo)}" loading="lazy" decoding="async" alt="">`:k?icon(k):''}<div class="body">${esc(title)}${small?`<small>${esc(small)}</small>`:''}</div>${saved?'<span class="saved" aria-label="已收藏">'+icon('mark',18,true)+'</span>':''}${icon('right',16)}</button>`;
+ return `<button data-act="${esc(action)}" class="cell">${photo?`<img src="${esc(tileSource(photo))}" loading="lazy" decoding="async" alt="">`:k?icon(k):''}<div class="body">${esc(title)}${small?`<small>${esc(small)}</small>`:''}</div>${saved?'<span class="saved" aria-label="已收藏">'+icon('mark',18,true)+'</span>':''}${icon('right',16)}</button>`;
 }
 function bar(title,extra=''){return `<div class="bar">${circle('back','back','返回')}<h2>${esc(title)}</h2><span>${extra}</span></div>`;}
 function section(title,extra=''){return `<div class="section"><h2>${esc(title)}</h2>${extra}</div>`;}

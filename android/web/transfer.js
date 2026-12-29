@@ -90,7 +90,7 @@ const Transfer=(()=>{
   }
   function trip(t){
    check(t&&Array.isArray(t.done)&&t.done.length<100&&t.done.every(x=>typeof x==='boolean'));
-   return {where:text(t.where),date:text(t.date),point:point(t.point),goal:text(t.goal),done:t.done};
+   return {...Itinerary.options(t),where:text(t.where),date:text(t.date),point:point(t.point),goal:text(t.goal),done:t.done};
   }
   check(incoming.format===1&&Array.isArray(incoming.stars));
   const out={format:1,stars:incoming.stars.filter(i=>Number.isInteger(i)&&i>=0&&i<birds.length),

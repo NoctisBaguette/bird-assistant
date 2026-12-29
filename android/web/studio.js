@@ -94,7 +94,7 @@ const Studio=(()=>{
    '<div class="kit-pair">'+select('bookStyle','风格',['自然手记','摄影杂志','简约图鉴'],startForm.style)+select('bookRatio','画幅',ratioList,startForm.ratio)+'</div>'+
    b('gallery','从相册添加','secondary top','image')+
    (rows.length?section('选择照片','<small id="kit-count">'+albumSelection.length+' / 6</small>')+
-    '<div class="kit-picks">'+rows.map((r,i)=>'<button data-act="sd:check.'+i+'" aria-pressed="'+albumSelection.includes(r.id)+'"><img loading="lazy" src="'+esc(r.photo)+'"><span>'+esc(r.name)+'</span></button>').join('')+'</div>':'')+
+    '<div class="kit-picks">'+rows.map((r,i)=>'<button data-act="sd:check.'+i+'" aria-pressed="'+albumSelection.includes(r.id)+'"><img loading="lazy" decoding="async" src="'+esc(tileSource(r.photo))+'"><span>'+esc(r.name)+'</span></button>').join('')+'</div>':'')+
    b('create','开始创作','primary top','edit'));
  }
  function create(){
