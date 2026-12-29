@@ -106,10 +106,9 @@ function home(entering){
  +section('出门前看看')+`<div class="box">${row('guide','查鸟种','中文名、英文名或学名','search')}${row('plan','出行清单',data.plan?data.plan.where+' · '+data.plan.done.filter(Boolean).length+'/4 项准备就绪':'选好时间和目的地','list')}</div>`;
 }
 function focus(){
- return head()+`<div class="intro"><div class="eyebrow">离线识别</div><h1>刚才那只，叫什么？</h1><p>实时取景会标出鸟儿。拍下照片后，再挑一只核对鸟种。</p></div>`+row('photo:live','实时识别','本机多目标追踪与关注区筛选','focus')+choices()+'<div class="rec-inputs">'+btn('photo:video','选帧识别','','video')+btn('photo:record','现场录音','','mic')+btn('photo:audio','导入录音','','storage')+btn('manual','手动记录','','edit')+'</div>'+
- '<div class="enc-entry-card">'+row('enc:open','相遇对照','多图（最多 4 张）+ 鸟鸣跨模态复核与独立报告','compare')+'</div>'+resume()
- +section('用样片试一试')+`<div class="pairs">${sample('mandarin-water','湖上的鸳鸯')+sample('common-kingfisher','枝头的翠鸟')}</div>
- <div class="notice">在本机比对 964 种鸟类，默认不上传。登录后，可在取景器单独开启云端辅助，也可选择照片复核或 BirdNET 鸟鸣识别。</div>`;
+ return head()+Recognition.hub()+resume()+
+ section('用样片试一试')+'<div class="pairs">'+sample('mandarin-water','湖上的鸳鸯')+sample('common-kingfisher','枝头的翠鸟')+'</div>'+
+ '<div class="notice">本机可比对 964 种鸟，默认不上传。云端辅助、照片复核和 BirdNET 鸟鸣识别需登录后单独授权。</div>';
 }
 let exactSpecies='';
 function matchingRecords(){
@@ -164,6 +163,7 @@ function detail(){
  return bar('手帐详情',circle('fav','mark',r.fav?'取消珍藏':'珍藏',r.fav))+
  `${paperFace('journal',1080,1440)}`+SoundEvidence.summary(r,true)+
  `<div class="pairs">${btn('export','导出与分享','primary','share')+btn('modify','编辑记录','secondary','edit')}</div>`+
+ Recognition.saved(r)+
  btn('sd:record','用这条观察制作手帐','secondary top','journal')+
  CloudRecords.saveLink(r)+
  (r.point?row('geo:show','地图位置',r.place,'pin'):'')+
@@ -595,6 +595,7 @@ function removeDraft(){
 function commit(){
  if(page!=='edit'||!saveForm())return;
  const d=Object.assign({},data.draft);
+ if('ranks' in d)d.identification=Recognition.evidence(d);
  delete d.centerRanks;delete d.located;delete d.onlinePhoto;
  if(d.sound){d.sound=Object.assign({},d.sound);delete d.sound.online;}
  if(!d.date||d.date>dateNow())return toast('请填写有效的观察日期。');
@@ -806,7 +807,10 @@ window.receive=(type,value)=>{
  if(type.startsWith('mapReq'))return Atlas.mapResult(type,value);
  if(type==='perms'){if(page==='privacy')render();toast('权限状态已更新');return;}
  if(Encounter.handleNative(type,value))return;
- if(type.startsWith('onlineRec')&&(Recognition.onlineResult(type,value)||SoundEvidence.onlineResult(type,value)))return;
+ if(type.startsWith('onlineRec')){
+  if(!Recognition.onlineResult(type,value))SoundEvidence.onlineResult(type,value);
+  return;
+ }
  if(SoundEvidence.result(type,value))return;
  if(type==='region')return Recognition.region(value);
  if(type.startsWith('book'))return Reading.result(type,value);
